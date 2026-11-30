@@ -1,0 +1,35 @@
+---
+title: "Cours 10 — L’influence sociale et le conformisme"
+pagetitle: "Cours 10 — L’influence sociale et le conformisme"
+description: "Conformisme, acquiescement, obéissance et polarisation de groupe."
+open-graph:
+  title: "PSY1703 — Psychologie sociale — Cours 10 — L’influence sociale et le conformisme"
+  image: "https://media1.ledevoir.com/images_galerie/originale_3037982_2269274/image.jpg"
+twitter-card:
+  title: "PSY1703 — Psychologie sociale — Cours 10 — L’influence sociale et le conformisme"
+  image: "https://media1.ledevoir.com/images_galerie/originale_3037982_2269274/image.jpg"
+---
+
+**1er décembre 2026** · Lecture : chapitre 11 du manuel de Vallerand.
+
+::: {.callout-note title="Première version"}
+Diapositives de la séance du 1er décembre 2026.
+:::
+
+[Ouvrir les diapositives](diapositives.qmd){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+
+## À retenir
+
+- Distinguer le conformisme, l’acquiescement et l’obéissance.
+- Expliquer les mécanismes qui font suivre un groupe ou accepter une demande.
+- Distinguer la polarisation idéologique de la polarisation affective.
+
+## Pour participer
+
+Apportez un appareil chargé pour Wooclap et les quiz évalués obligatoires. Le quiz 8 porte sur le cours 9 et le chapitre 10 : 8 questions, 10 minutes, 1,25 %. Les huit meilleurs quiz sur neuf comptent pour 10 %.
+
+## Après le cours
+
+Prochaine lecture : chapitre 13. Le quiz 9 du 8 décembre porte sur le cours 10 et le chapitre 11.
+
+[Guide d’étude de l’examen 3](../../examens/03/guide.qmd)

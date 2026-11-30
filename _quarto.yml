@@ -66,6 +66,8 @@ website:
             href: examens/02/index.qmd
           - text: "9 · Les comportements d’aide"
             href: cours/09/index.qmd
+          - text: "10 · L’influence sociale et le conformisme"
+            href: cours/10/index.qmd
           - text: "Examen 3 — 15 décembre"
             href: examens/03/index.qmd
   page-footer:

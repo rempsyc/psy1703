@@ -1,7 +1,7 @@
 ---
 title: "Guide d’étude — Examen 3"
 subtitle: "Cours 9, 10 et 12 et chapitres 10, 11 et 13"
-date: "2026-11-25"
+date: "2026-11-30"
 date-format: "D MMMM YYYY"
 ---
 
@@ -54,6 +54,8 @@ Les huit questions à développement très court seront réparties entre les tro
 
 **Cours 9 et chapitre 10**
 
+Pour commencer la relecture, comparez les motivations de l’aide, puis reprenez les étapes de la décision d’aider et les études sur l’effet du passant.
+
 - Comportement d’aide, altruisme, motivations altruiste et égoïste.
 - Normes de réciprocité, d’équité, de responsabilité sociale et de justice. Modèles, modelage et messages.
 - Effet du passant, diffusion de la responsabilité, ignorance pluraliste et crainte d’être jugé.
@@ -74,11 +76,39 @@ Les huit questions à développement très court seront réparties entre les tro
 
 **Cours 10 et chapitre 11**
 
+Pour commencer la relecture, comparez le conformisme, l’acquiescement et l’obéissance. Revoyez ensuite ce qui change d’une condition à l’autre dans les études de Sherif, d’Asch et de Milgram, puis l’ordre des demandes dans les stratégies d’acquiescement.
+
+Cette liste sera ajustée après la séance du 1er décembre selon la matière effectivement présentée.
+
+- Influence sociale, conformisme, acquiescement et obéissance. Reconnaitre le déclencheur dans une situation.
+- Uniformité, indépendance, déviance et anticonformisme.
+- Effet autocinétique, formation d’une norme et normalisation. Étude des estimations du déplacement lumineux : comparaison et résultat général.
+- Influence de l’information et influence des normes; conformisme public et privé.
+- Acquiescement, identification et intériorisation dans les formes de conformisme; mécanismes et persistance.
+- Expérience du jugement des lignes : comparaison, résultat général, unanimité, présence d’un allié et taille de la majorité.
+- Saillance des normes, normes descriptives et injonctives. Études des déchets et applications à une conduite de groupe.
+- Culture et adhésion aux normes; facteurs de personnalité et contexte des différences selon le sexe.
+- Influence minoritaire : révélation, incubation, conversion et innovation. Conditions favorables et étude des diapositives bleues et vertes.
+- Influence des réseaux sociaux et des indices sociaux visibles en ligne.
+- Attention insouciante. Étude de la photocopieuse et importance de la demande et de sa justification.
+- Principes de réciprocité, d’appréciation et de similarité, de preuve sociale, d’autorité, de rareté, de cohérence et d’engagement.
+- Stratégies d’acquiescement : pied dans la porte, porte-au-nez, amorçage et « Ce n’est pas tout! ». Reconnaitre la séquence des demandes et les mécanismes proposés.
+- Perception de soi et engagement dans l’acceptation d’une demande. Différences individuelles dans l’utilisation des techniques d’acquiescement.
+- Expérience d’obéissance : situation, comportement mesuré et résultat général.
+- Conditions qui modulent l’obéissance : figure d’autorité, personne participante, victime, relations entre ces personnes et environnement.
+- Progression des actes, information normative, responsabilité attribuée et possibilité de réfléchir dans l’obéissance.
+- Reprises de l’expérience d’obéissance, variantes et comportements effectivement mesurés; apport des neurosciences à sa compréhension.
+- Polarisation de groupe : tendance initiale, déplacement après discussion, arguments persuasifs et comparaison sociale.
+- Polarisation idéologique et polarisation affective. Endogroupe et exogroupe. Reconnaitre la dimension qui change dans une situation.
+- Appliquer les distinctions et expliquer une modification de situation, comme dans l’atelier.
+
 ## Bloc 3 — Groupes, relations intergroupes et préjugés
 
 **Cours 12 et chapitre 13**
 
-Les listes de notions des blocs 2 et 3 seront complétées après les séances des 1er et 8 décembre.
+Pour commencer la relecture du chapitre, repérez les distinctions entre stéréotypes, préjugés et discrimination, puis les processus qui interviennent dans les relations entre groupes.
+
+La liste du bloc 3 sera complétée lors de la préparation du cours 12; les listes seront réconciliées avec la matière effectivement présentée après les séances.
 
 ## Une méthode de préparation
 

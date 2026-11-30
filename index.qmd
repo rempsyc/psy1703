@@ -8,12 +8,12 @@ Bienvenue sur le site des diapositives du cours **PSY1703-04 — Psychologie soc
 
 ## Prochaine séance
 
-### Cours 9 — Les comportements d’aide
+### Cours 10 — L’influence sociale et le conformisme
 
-**Mardi 24 novembre 2026 · 13 h 15**<br>
+**Mardi 1er décembre 2026 · 13 h 15**<br>
 **Campus de Rimouski · Local J462**
 
-[Voir la page du cours 9](cours/09/index.qmd){.btn .btn-primary .btn-lg}
+[Voir la page du cours 10](cours/10/index.qmd){.btn .btn-primary .btn-lg}
 
 ## Comment utiliser ce site
 
