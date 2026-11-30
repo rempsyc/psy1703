@@ -177,10 +177,16 @@ Devant les autres, Pénélope dit qu’elle doute du rendez-vous. En privé, ell
 **Sa réponse publique change. Son jugement privé reste le même.**
 :::
 ::: {.column width="33%"}
-![](assets/meme-deux-boutons.jpg){fig-alt="Mème Deux boutons : un personnage hésite devant deux boutons." height="325"}
+```{=html}
+<figure class="c10-meme-boutons">
+  <img src="assets/meme-deux-boutons.jpg" alt="Un personnage hésite entre deux boutons : dire que je doute ou confirmer l’heure.">
+  <span class="c10-meme-choix c10-meme-douter" aria-hidden="true">Dire que<br>je doute</span>
+  <span class="c10-meme-choix c10-meme-confirmer" aria-hidden="true">Confirmer<br>l’heure</span>
+</figure>
+```
 
 ::: {.credit}
-Douter à voix haute ou confirmer ce que j’ai entendu? · [Two Buttons](https://imgflip.com/meme/Two-Buttons)
+[Jake Clark · Two Buttons](https://imgflip.com/meme/Two-Buttons)
 :::
 :::
 ::::
@@ -241,15 +247,15 @@ Laisser choisir A, B ou C individuellement. Réponse B. Annoncer qu’une majori
 ## Le conformisme dans l’expérience d’Asch
 
 ```{=html}
-<iframe width="1450" height="540" src="https://www.youtube.com/embed/Otr4Lfh5Qm8?rel=0" title="L’expérience de conformisme d’Asch" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/7AyM2PH3_Qk?rel=0" title="L’expérience de conformisme d’Asch" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
 ```
 
 ::: {.credit}
-Sprouts Deutschland · Présentation de l’expérience en allemand · [Ouvrir la vidéo](https://www.youtube.com/watch?v=Otr4Lfh5Qm8).
+Démonstration en anglais · 4 min 11 s · [Ouvrir sur YouTube](https://www.youtube.com/watch?v=7AyM2PH3_Qk).
 :::
 
 ::: {.notes}
-Vidéo candidate repérée en ligne; vérifier lecture, durée et sous-titres avant la séance. Repli immédiatement utilisable : raconter le protocole de la diapo précédente et passer à la figure. Demander de repérer la réponse publique et l’unanimité. La vidéo sert à se représenter la situation; la source des résultats est l’article d’Asch, pas cette présentation.
+Avant de lancer la vidéo, demander de repérer le moment où le groupe donne unanimement une réponse erronée, puis d’observer la réponse donnée à voix haute par la personne testée. Au débreffage, revenir sur ce que change le fait de répondre devant le groupe. Présenter ensuite les résultats tirés de l’article d’Asch. Utiliser le lien YouTube sous le lecteur au besoin.
 :::
 
 ## Le conformisme et la majorité unanime

@@ -24,3 +24,38 @@
 .c10-target { height: 145px; }
 .c10-a { height: 110px; }
 .c10-c { height: 180px; }
+
+.reveal figure.c10-meme-boutons {
+  position: relative;
+  width: 330px;
+  max-width: 100%;
+  margin: 0;
+}
+
+.reveal figure.c10-meme-boutons img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.reveal .c10-meme-choix {
+  position: absolute;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  color: #181818;
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.05;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.reveal .c10-meme-douter {
+  top: 14.6%;
+  left: 28%;
+}
+
+.reveal .c10-meme-confirmer {
+  top: 10.9%;
+  left: 57%;
+}
