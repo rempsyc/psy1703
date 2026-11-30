@@ -8,20 +8,26 @@
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.8.26">
+  <meta name="generator" content="quarto-1.11.9">
 
   <meta name="author" content="Rémi Thériault">
   <title>PSY1703 — Psychologie sociale – Cours 10 — L’influence sociale et le conformisme</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -125,94 +131,49 @@
     }
   </style>
   <script>
-
   // Conserver le lien demandé avant l’activation automatique du mode défilement.
-
   (() => {
-
     const initialHash = window.location.hash;
-
     if (!initialHash || initialHash === '#' || initialHash === '#/') return;
-
     let interacted = false;
-
     for (const event of ['pointerdown', 'touchstart', 'wheel', 'keydown']) {
-
       window.addEventListener(event, () => { interacted = true; }, { once: true, passive: true });
-
     }
-
     function restoreRequestedSlide() {
-
       const deck = window.Reveal;
-
       if (interacted || !deck || !deck.isScrollView()) return;
-
       let indices;
-
       let target;
-
       const numeric = initialHash.match(/^#\/(\d+)(?:\/(\d+))?(?:\/(\d+))?$/);
-
       if (numeric) {
-
         const base = deck.getConfig().hashOneBasedIndex ? 1 : 0;
-
         indices = { h: Number(numeric[1]) - base, v: Number(numeric[2] || base) - base };
-
         target = Array.from(document.querySelectorAll('.slides section[data-index-h]')).find(
-
           slide => Number(slide.dataset.indexH) === indices.h && Number(slide.dataset.indexV || 0) === indices.v
-
         );
-
       } else {
-
         let id;
-
         try { id = decodeURIComponent(initialHash.replace(/^#\/?/, '').split('/')[0]); }
-
         catch (_) { return; }
-
         target = document.getElementById(id)?.closest('.slides section');
-
         if (!target) return;
-
         indices = deck.getIndices(target);
-
       }
-
       const page = target?.closest('.scroll-page');
-
       const viewport = deck.getViewportElement();
-
       if (!page || !viewport) return;
-
       // Viser la page réelle : le calcul proportionnel de Reveal peut tomber
-
       // dans la page précédente après l’arrondi et le scroll-snap.
-
       viewport.scrollTop += page.getBoundingClientRect().top - viewport.getBoundingClientRect().top;
-
     }
-
     window.addEventListener('load', () => {
-
       // Attendre le layout final et la restauration de position de Reveal.
-
       const restore = () => requestAnimationFrame(() => requestAnimationFrame(restoreRequestedSlide));
-
       if (window.Reveal?.isReady()) restore();
-
       else window.Reveal?.on('ready', restore);
-
     }, { once: true });
-
   })();
-
   </script>
-
-  <meta name="robots" content="noindex">
 <meta property="og:title" content="PSY1703 — Psychologie sociale — Cours 10 — L’influence sociale et le conformisme">
 <meta property="og:description" content="Diapositives — Cours 10 — L’influence sociale et le conformisme · PSY1703, psychologie sociale · UQAR.">
 <meta property="og:image" content="https://media1.ledevoir.com/images_galerie/originale_3037982_2269274/image.jpg">
@@ -380,8 +341,27 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 </script>
-<p>Connexion Wooclap pendant la séance.</p>
-
+<div class="columns">
+<div class="column" style="width:58%;">
+<p>Scannez le <strong>code QR</strong>, ou ouvrez <a href="https://app.wooclap.com/JHJJMBZ" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : JHJJMBZ</strong></p>
+<p>Utilisez votre identifiant UQAR selon les consignes.</p>
+</div><div class="column" style="width:42%;">
+<p><a href="https://app.wooclap.com/JHJJMBZ" target="_blank" rel="noopener noreferrer"><img data-src="assets/qr-quiz08.png" alt="Code QR Wooclap JHJJMBZ pour le quiz 8" width="380"></a></p>
+</div></div>
+<aside class="notes">
+<p>Vérifier la connexion institutionnelle et l’identification UQAR avant de lancer les dix minutes. Rappeler la pondération des huit meilleurs quiz sur neuf.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="quiz-et-examen-quoi-préparer" class="slide level2">
 <h2>Quiz et examen — quoi préparer?</h2>
@@ -392,7 +372,19 @@ document.addEventListener("DOMContentLoaded", () => {
 <p>Cours <strong>9, 10 et 12</strong> · Chapitres <strong>10, 11 et 13</strong>.</p>
 <p>32 QCM + 8 réponses courtes · 56 points · <strong>50 % cours / 50 % manuel</strong>.</p>
 <p>Cours 11 annulé · Chapitre 12 facultatif, hors des lectures évaluées.</p>
-
+<aside class="notes">
+<p>Rappeler que le quiz terminé portait sur l’aide. La polarisation est de la matière du cours; le chapitre 12 ne devient pas obligatoire. Pour l’examen : carte étudiante, matériel d’écriture et identifiant UQAR. Mesures individuelles confirmées applicables.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="plan-de-la-séance" class="slide level2">
 <h2>Plan de la séance</h2>
@@ -402,36 +394,42 @@ document.addEventListener("DOMContentLoaded", () => {
 <li><strong>L’obéissance et la polarisation de groupe</strong></li>
 </ol>
 <p><strong>Pour commencer :</strong> qu’est-ce qui nous fait suivre les autres?</p>
-
-</section>
-<section id="ouverture" class="slide level2">
-<h2>L’influence des pairs</h2>
-<p>Mariane tient à l’image qu’elle projette devant Mathieu.</p>
-<p><strong>Avant l’extrait</strong> — Que pourrait-elle changer dans son apparence pour faire bonne impression?</p>
-<p><strong>Pendant</strong> — Repérez ce qu’elle change et les indices qui permettraient de comprendre son choix.</p>
-
+<aside class="notes">
+<p>Partir de situations fictives, sans demander de confidences. Nous pouvons discuter d’un cas plutôt que raconter une expérience personnelle. Les concepts serviront à lire une pression et à organiser une décision en équipe. Les questions de compréhension peuvent être posées en classe ou au forum Moodle du cours.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="ramdam-influence" class="slide level2">
-<h2>L’influence des pairs dans Ramdam</h2>
-<iframe id="ramdam-influence-player" width="1450" height="540" src="https://www.youtube.com/embed/nKnpox67Ytc?rel=0&amp;start=5&amp;end=55" title="Ramdam — Une gang de malades" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+<h2>L’autorité en classe dans Ramdam</h2>
+<iframe id="ramdam-influence-player" width="1450" height="540" src="https://www.youtube.com/embed/c0KQaxZeZRA?rel=0&amp;start=165&amp;end=290" title="Ramdam — Modèle et rebelle" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
 <div style="margin-top:12px">
-<button type="button" onclick="document.getElementById('ramdam-influence-player').src='https://www.youtube.com/embed/nKnpox67Ytc?rel=0&amp;start=5&amp;end=55&amp;autoplay=1'" style="font:inherit;font-size:26px;padding:8px 18px;cursor:pointer">Rejouer</button>
+<button type="button" onclick="document.getElementById('ramdam-influence-player').src='https://www.youtube.com/embed/c0KQaxZeZRA?rel=0&amp;start=165&amp;end=290&amp;autoplay=1'" style="font:inherit;font-size:26px;padding:8px 18px;cursor:pointer">Rejouer</button>
 </div>
 <div class="credit">
-<p>Ramdam · saison 1, épisode 14 · <em>Une gang de malades</em> · 0:05–0:55 · <a href="https://www.youtube.com/watch?v=nKnpox67Ytc&amp;t=5s" target="_blank" rel="noopener noreferrer">Ouvrir la vidéo</a>.</p>
+<p>Ramdam · saison 3, épisode 38 · <em>Modèle et rebelle</em> · 2:45–4:50 · <a href="https://www.youtube.com/watch?v=c0KQaxZeZRA&amp;t=165s" target="_blank" rel="noopener noreferrer">Ouvrir la vidéo</a>.</p>
 </div>
-
-</section>
-<section id="lentraide" class="slide level2">
-<h2>L’entraide</h2>
-<iframe id="ramdam-entraide" width="1450" height="540" src="https://www.youtube.com/embed/tATPusr2qtU?start=0&amp;end=91&amp;rel=0" title="Ramdam — Surprise, surprise… : l’entraide" allow="autoplay; fullscreen; encrypted-media" allowfullscreen=""></iframe>
-<div style="margin-top:12px">
-<button type="button" onclick="document.getElementById('ramdam-entraide').src='https://www.youtube.com/embed/tATPusr2qtU?start=0&amp;end=91&amp;autoplay=1&amp;rel=0'" style="font:inherit;font-size:26px;padding:8px 18px;cursor:pointer">Rejouer</button>
-</div>
-<div class="credit">
-<p>Ramdam · saison 1, épisode 39 · <em>Surprise, surprise…</em> · 0:18–1:27 · <a href="https://www.youtube.com/watch?v=tATPusr2qtU&amp;t=18s" target="_blank" rel="noopener noreferrer">Ouvrir la vidéo</a>.</p>
-</div>
-
+<aside class="notes">
+<p>Lancer l’extrait à 2:45 pour ouvrir la matière. Au débreffage, donner le contexte au besoin : Sélina veut accompagner sa mère à l’échographie et Pénélope était présente quand le rendez-vous a été évoqué. Arrêter à 4:50 si je passe par YouTube. La prof rapproche Sélina de Manolo, puis impose une retenue et une copie. Sélina invoque l’échographie et demande à Pénélope de confirmer. Demander ce qu’on a réellement entendu de Pénélope, puis ce qui pourrait rendre une intervention difficile. La peur d’une sanction ou du regard des pairs est une hypothèse à discuter. Repli : raconter la consigne, la demande de confirmation et l’absence de confirmation claire. Annoncer que les variantes qui suivent sont inventées.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="linfluence-sociale" class="slide level2">
 <h2>L’influence sociale</h2>
@@ -439,8 +437,20 @@ document.addEventListener("DOMContentLoaded", () => {
 <div class="mecanisme">
 Autrui devient un repère → je réévalue ce que je pense ou fais → ma réponse peut changer.
 </div>
-<p>Mariane anticipe le regard de Mathieu même lorsqu’il est absent.</p>
-
+<p><strong>Dans les variantes fictives qui suivent</strong>, Pénélope doit décider si elle confirme publiquement la version de Sélina.</p>
+<aside class="notes">
+<p>Faire proposer un repère social qui pourrait peser sur la prise de parole de Pénélope. L’influence peut aider à apprendre une règle utile ou conduire à écarter un jugement personnel. Manuel p.&nbsp;331–332 et glossaire p.&nbsp;443; formulations pédagogiques originales. Le conformisme peut concerner l’influence d’une personne ou d’un groupe, réel ou imaginé.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="le-conformisme-lacquiescement-et-lobéissance" class="slide level2">
 <h2>Le conformisme, l’acquiescement et l’obéissance</h2>
@@ -454,28 +464,40 @@ Autrui devient un repère → je réévalue ce que je pense ou fais → ma répo
 <tr class="header">
 <th>Processus</th>
 <th>Définition courte</th>
-<th>Même activité scolaire</th>
+<th>Variantes autour de Pénélope</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Conformisme</strong></td>
 <td>Modifier sa réponse sous l’influence d’une personne ou d’un groupe.</td>
-<td>Mariane vote comme les autres sans demande.</td>
+<td>Elle voulait confirmer. Voyant les autres se taire, elle se tait aussi.</td>
 </tr>
 <tr class="even">
 <td><strong>Acquiescement</strong></td>
 <td>Modifier sa conduite en réponse à une demande.</td>
-<td>Simon lui demande de tenir un kiosque; elle accepte.</td>
+<td>Sélina lui demande de confirmer. Elle le fait.</td>
 </tr>
 <tr class="odd">
 <td><strong>Obéissance</strong></td>
 <td>Modifier sa conduite en réponse à un ordre d’une autorité.</td>
-<td>La responsable lui ordonne de fermer le kiosque.</td>
+<td>La prof lui ordonne d’attendre son tour. Pénélope attend.</td>
 </tr>
 </tbody>
 </table>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;331–332 et figure 11.1; définitions reformulées. Le changement s’explique ici par trois déclencheurs distincts : groupe, demande, ordre. Faire repérer ce déclencheur avant de nommer le concept. Une personne peut obéir sans partager l’opinion de l’autorité; un accord de conduite ne prouve pas un accord privé.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="le-conformisme-et-les-réponses-au-groupe" class="slide level2">
 <h2>Le conformisme et les réponses au groupe</h2>
@@ -489,38 +511,50 @@ Autrui devient un repère → je réévalue ce que je pense ou fais → ma répo
 <tr class="header">
 <th>Notion</th>
 <th>Définition courte</th>
-<th>Mariane et le choix de couleur</th>
+<th>Pénélope et la prise de parole</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Uniformité</strong></td>
 <td>Réponses semblables, sans pression nécessaire.</td>
-<td>Elle aimait déjà le noir, comme les autres.</td>
+<td>Comme les autres, elle comptait déjà garder le silence.</td>
 </tr>
 <tr class="even">
 <td><strong>Conformisme</strong></td>
 <td>Réponse modifiée sous l’influence d’autrui.</td>
-<td>Elle passe du bleu au noir après le vote du groupe.</td>
+<td>Elle comptait parler. Elle se tait en voyant le groupe se taire.</td>
 </tr>
 <tr class="odd">
 <td><strong>Indépendance</strong></td>
 <td>Maintien de ses idées malgré la pression.</td>
-<td>Elle garde le bleu et explique sa préférence.</td>
+<td>Elle confirme le rendez-vous malgré le silence des autres.</td>
 </tr>
 <tr class="even">
 <td><strong>Anticonformisme</strong></td>
 <td>Opposition systématique à la position du groupe.</td>
-<td>Elle choisit le bleu parce que les autres veulent le noir.</td>
+<td>Elle parle uniquement pour faire le contraire des autres.</td>
 </tr>
 <tr class="odd">
 <td><strong>Déviance</strong></td>
 <td>Écart aux règles admises dans le groupe.</td>
-<td>Elle vend malgré la règle de fermeture à 16 h.</td>
+<td>Elle intervient sans lever la main malgré la règle de classe.</td>
 </tr>
 </tbody>
 </table>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;332–333; glossaire p.&nbsp;437, 440, 443 et 449. Faire distinguer « même réponse » et « réponse changée à cause des autres ». La ressemblance seule n’établit pas le conformisme. L’indépendance s’appuie sur son propre jugement; dans l’anticonformisme, la réponse du groupe continue de dicter le choix, mais à l’inverse. La déviance décrit ici un écart à une règle; elle ne dit pas à elle seule ce qui l’a motivé. Traiter deux contrastes à l’oral plutôt que lire chaque case. Revenir à la décision de parler pour distinguer le déclencheur et le résultat.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="linfluence-normative-et-informationnelle" class="slide level2">
 <h2>L’influence normative et informationnelle</h2>
@@ -534,24 +568,36 @@ Autrui devient un repère → je réévalue ce que je pense ou fais → ma répo
 <tr class="header">
 <th>Influence</th>
 <th>Ce que l’on cherche</th>
-<th>Mariane dans le comité</th>
+<th>Pénélope dans la classe</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Normative</strong></td>
 <td>Être accepté, éviter la désapprobation.</td>
-<td>Elle vote pour les chandails noirs pour éviter les moqueries.</td>
+<td>Elle garde le silence pour éviter les moqueries.</td>
 </tr>
 <tr class="even">
 <td><strong>Informationnelle</strong></td>
 <td>Trouver une réponse juste à partir d’autrui.</td>
-<td>Elle suit Simon parce qu’il connait les contraintes de l’imprimeur.</td>
+<td>Elle hésite à confirmer l’heure après qu’un groupe d’élèves lui montre un message où figure une autre heure.</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Approbation attendue → suivre le groupe</strong> · <strong>Incertitude → se fier à autrui</strong></p>
-
+<aside class="notes">
+<p>Demander pourquoi le même silence peut avoir deux motifs. Le détail décisif est la raison exprimée : peur des moqueries ou confiance dans une information. Ces mécanismes peuvent coexister. Repère : Deutsch et Gerard, 1955, doi:10.1037/h0046408. Transfert : en stage, demander une explication factuelle plutôt que se fier seulement à l’unanimité.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="le-conformisme-public-et-privé" class="slide level2">
 <h2>Le conformisme public et privé</h2>
@@ -559,15 +605,27 @@ Autrui devient un repère → je réévalue ce que je pense ou fais → ma répo
 <p><strong>Conformisme privé :</strong> changer personnellement d’opinion après avoir entendu autrui.</p>
 <div class="columns">
 <div class="column" style="width:67%;">
-<p>Mariane dit « noir » au vote, puis choisit encore « bleu » dans un vote individuel confidentiel.</p>
-<p><strong>Son vote public change. Sa préférence privée reste la même.</strong></p>
+<p>Devant les autres, Pénélope dit qu’elle doute du rendez-vous. En privé, elle se dit toujours certaine qu’il était prévu après l’école.</p>
+<p><strong>Sa réponse publique change. Son jugement privé reste le même.</strong></p>
 </div><div class="column" style="width:33%;">
 <p><img data-src="assets/meme-deux-boutons.jpg" alt="Mème Deux boutons : un personnage hésite devant deux boutons." height="325"></p>
 <div class="credit">
-<p>Dire « noir » devant le groupe ou dire « bleu »? · <a href="https://imgflip.com/meme/Two-Buttons" target="_blank" rel="noopener noreferrer">Two Buttons</a></p>
+<p>Douter à voix haute ou confirmer ce que j’ai entendu? · <a href="https://imgflip.com/meme/Two-Buttons" target="_blank" rel="noopener noreferrer">Two Buttons</a></p>
 </div>
 </div></div>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;334; glossaire p.&nbsp;439. La confidentialité est un détail du cas. Comparer avec une variante où Pénélope revoit réellement son jugement parce que le groupe lui présente une information crédible. Demander quelle observation départage les deux réponses. Les influences normative et informationnelle peuvent coexister : ne pas confondre un mécanisme et le caractère public ou privé de la réponse.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lacquiescement-lidentification-et-lintériorisation" class="slide level2">
 <h2>L’acquiescement, l’identification et l’intériorisation</h2>
@@ -581,29 +639,41 @@ Autrui devient un repère → je réévalue ce que je pense ou fais → ma répo
 <tr class="header">
 <th>Forme de conformisme</th>
 <th>Mécanisme</th>
-<th>Mariane porte le chandail du comité…</th>
+<th>Pénélope attend son tour de parole…</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Acquiescement</strong></td>
 <td>Obtenir une récompense ou éviter une sanction.</td>
-<td>pour éviter les remarques; seule, elle l’enlève.</td>
+<td>pour éviter les remarques de ses camarades.</td>
 </tr>
 <tr class="even">
 <td><strong>Identification</strong></td>
 <td>Ressembler à une personne ou à un groupe valorisé.</td>
-<td>pour ressembler à la responsable qu’elle admire.</td>
+<td>pour faire comme une élève qu’elle admire.</td>
 </tr>
 <tr class="odd">
 <td><strong>Intériorisation</strong></td>
 <td>Intégrer une position compatible avec ses valeurs.</td>
-<td>parce qu’elle adhère à l’objectif de solidarité.</td>
+<td>parce qu’elle tient à laisser chaque personne finir.</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Même conduite visible, raisons et persistance différentes.</strong></p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;334–335; glossaire p.&nbsp;443. Chez Kelman, « acquiescement » désigne ici une acceptation publique liée à ses conséquences. Plus loin, le même terme désigne la réponse à une demande explicite : annoncer cette différence de contexte. Identification : le changement dépend de la relation valorisée; intériorisation : il s’intègre aux valeurs de la personne et peut persister sans la source. L’intériorisation est la forme la plus stable dans ce modèle; ne pas présenter les trois formes comme trois étapes obligatoires. Demander ce qui arriverait si Pénélope changeait de groupe.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="la-formation-dune-norme-létude-de-sherif" class="slide level2">
 <h2>La formation d’une norme — L’étude de Sherif</h2>
@@ -613,7 +683,19 @@ Autrui devient un repère → je réévalue ce que je pense ou fais → ma répo
 Estimations différentes → convergence en groupe → repère conservé ensuite.
 </div>
 <p>La <strong>normalisation</strong> est la formation d’un repère commun par convergence des jugements.</p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;332–334; résumé p.&nbsp;356; effet autocinétique au glossaire p.&nbsp;441. Le stimulus est fixe, l’impression de mouvement est réelle pour la personne. Le groupe n’a pas de réponse évidente à vérifier. Faire prédire si les estimations vont rester dispersées ou se rapprocher; donner ensuite le profil observé, sans nombres inventés. Le retour à une estimation individuelle montre que la norme de groupe peut rester le repère. Contraster avec Asch : une réponse perceptive claire y entre en conflit avec la majorité. Transfert : dans un nouveau stage, les conduites des collègues peuvent servir de repère quand la règle n’est pas encore connue.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="asch-prediction" class="slide level2">
 <h2>Le jugement des lignes</h2>
@@ -635,7 +717,19 @@ Estimations différentes → convergence en groupe → repère conservé ensuite
 <p>Dans l’expérience, les étudiants répondent à voix haute, chacun leur tour.</p>
 <p>Les autres personnes ont reçu la consigne de donner ensemble une mauvaise réponse. La personne étudiée l’ignore.</p>
 <p><strong>Prédiction :</strong> que change cette majorité unanime dans une tâche pourtant simple?</p>
-
+<aside class="notes">
+<p>Laisser choisir A, B ou C individuellement. Réponse B. Annoncer qu’une majorité fictive répondrait C dans cet exemple, puis demander ce qui rendrait le désaccord plus difficile à exprimer à voix haute. Faire choisir mentalement « presque aucun changement », « davantage d’erreurs » ou « erreurs presque systématiques ». Fermer les prédictions avant le résultat. Situer la mesure : proportion de réponses erronées aux essais où la majorité se trompe, pas proportion de personnes entièrement conformistes. Source primaire : Asch, 1955, Opinions and Social Pressure, p.&nbsp;31–35.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="le-conformisme-dans-lexpérience-dasch" class="slide level2">
 <h2>Le conformisme dans l’expérience d’Asch</h2>
@@ -643,7 +737,19 @@ Estimations différentes → convergence en groupe → repère conservé ensuite
 <div class="credit">
 <p>Sprouts Deutschland · Présentation de l’expérience en allemand · <a href="https://www.youtube.com/watch?v=Otr4Lfh5Qm8" target="_blank" rel="noopener noreferrer">Ouvrir la vidéo</a>.</p>
 </div>
-
+<aside class="notes">
+<p>Vidéo candidate repérée en ligne; vérifier lecture, durée et sous-titres avant la séance. Repli immédiatement utilisable : raconter le protocole de la diapo précédente et passer à la figure. Demander de repérer la réponse publique et l’unanimité. La vidéo sert à se représenter la situation; la source des résultats est l’article d’Asch, pas cette présentation.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="le-conformisme-et-la-majorité-unanime" class="slide level2">
 <h2>Le conformisme et la majorité unanime</h2>
@@ -651,47 +757,99 @@ Estimations différentes → convergence en groupe → repère conservé ensuite
 <div class="credit">
 <p>Résultats redessinés en R · <a href="https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf" target="_blank" rel="noopener noreferrer">Asch (1955)</a> · Valeurs exactes non à mémoriser.</p>
 </div>
-
+<aside class="notes">
+<p>Comparer aux prédictions. L’unanimité peut déplacer une réponse même quand la tâche est simple. La plupart des réponses demeurent correctes; le résultat ne signifie pas que tout le monde suit toujours. Lire l’unité : réponses aux essais critiques. Le repère sans pression est présenté comme une borne inférieure à 1 %, pas comme une valeur exacte connue.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lunanimité-et-la-taille-de-la-majorité" class="slide level2">
 <h2>L’unanimité et la taille de la majorité</h2>
 <p><strong>Unanimité brisée → plus facile de donner une réponse différente.</strong></p>
 <p><strong>Taille de la majorité :</strong> l’augmentation de la pression n’est pas proportionnelle au nombre de personnes.</p>
-<p>Dans le comité, Simon exprime un désaccord avant le vote de Mariane : elle n’est plus seule à s’écarter du groupe.</p>
-
+<p>Un élève dit qu’il est plausible que Sélina ait un rendez-vous. Pénélope n’est plus seule à pouvoir remettre en question la version de la prof.</p>
+<aside class="notes">
+<p>Asch, 1955 : un partenaire qui rompt l’unanimité réduit les réponses conformes; les gains liés à la taille se stabilisent rapidement. Manuel p.&nbsp;335–338, figure 11.3, sans réutilisation de son image. La présence d’un allié réduit le conformisme même lorsque son désaccord n’est pas identique au nôtre. Transfert : inviter des avis indépendants avant d’afficher un consensus. Ne pas présenter un nombre de personnes comme une loi universelle.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="les-normes-descriptives-et-injonctives" class="slide level2">
 <h2>Les normes descriptives et injonctives</h2>
 <p>Une <strong>norme descriptive</strong> indique ce que les autres font.</p>
 <p>Une <strong>norme injonctive</strong> indique ce que les autres approuvent ou attendent.</p>
 <table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Au comité</th>
+<th>En classe</th>
 <th>Type de repère</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>« La plupart arrivent dix minutes en retard. »</td>
+<td>« Quand la prof donne sa version, les autres élèves se taisent. »</td>
 <td>Conduite observée</td>
 </tr>
 <tr class="even">
-<td>« Nous tenons à commencer à l’heure. »</td>
+<td>« Ici, on s’attend à ce que chacun puisse donner sa version. »</td>
 <td>Attente exprimée</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Une norme devient plus influente quand la situation la rend saillante.</strong></p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;335–338 et 344–345. Saillance : la norme est mise au premier plan de l’attention. Dans l’étude des déchets, voir quelqu’un jeter un déchet peut signaler ce qui se fait; voir quelqu’un ramasser peut rappeler ce qui est approuvé. Faire expliquer comment le silence visible peut devenir un repère pour le prochain témoin. Les normes ne sont pas seulement injonctives : une conduite observée peut informer sans approbation. Lecture : culture d’adhésion aux normes, confiance en soi, besoin d’affiliation, autoritarisme et contexte des comparaisons selon le sexe; aucune règle générale hommes/femmes à inférer. Transfert : rendre visible une pratique utile et l’attente qui l’accompagne.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="linfluence-de-la-minorité" class="slide level2">
 <h2>L’influence de la minorité</h2>
 <p>L’<strong>influence minoritaire</strong> est un changement de jugement suscité par une position défendue par une minorité.</p>
 <p><strong>Cohérence du point de vue + ouverture dans la discussion → examen des arguments.</strong></p>
-<p>Sélina défend une impression réutilisable pour le kiosque. Elle garde le même objectif, explique ses raisons et accepte de discuter des modalités.</p>
+<p>Sélina propose qu’on entende une personne qui était présente avant de décider d’une sanction. Elle maintient ce principe et accepte que le témoignage soit recueilli après le cours.</p>
 <p><strong>Être cohérent ne signifie pas refuser toute discussion.</strong></p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;339–340; glossaire p.&nbsp;440 et 443. Définir conversion : adoption parfois progressive et privée d’un point de vue minoritaire. Faire distinguer constance du principe et rigidité des moyens. Le chapitre souligne aussi la confiance, l’accord sur d’autres questions et le contexte de crédibilité; ces nuances font partie de la lecture. Le cas est une application inventée, pas un résultat de recherche. Transfert : proposer une autre procédure au travail en expliquant une raison stable, puis en discutant de sa mise en œuvre.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="linfluence-minoritaire-létude-des-diapositives" class="slide level2">
 <h2>L’influence minoritaire — L’étude des diapositives</h2>
@@ -701,40 +859,105 @@ Estimations différentes → convergence en groupe → repère conservé ensuite
 <div class="fragment">
 <p><strong>Résultat :</strong> la minorité cohérente produit davantage de réponses « vert ». Les changements peuvent aussi se manifester ensuite en privé.</p>
 </div>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;339–340. Recueillir la prédiction, puis avancer pour révéler le fragment de résultat. Le résultat central compare une minorité cohérente, une minorité incohérente et une situation témoin. Le test individuel ultérieur de nuances bleu–vert révèle un déplacement qui n’apparait pas toujours dans la réponse publique immédiate. Débreffer : un faible accord public ne suffit pas à conclure à une absence d’influence. Ne pas demander les pourcentages, le nombre de diapositives ou les noms. Distinguer le jugement des couleurs de l’étude des lignes d’Asch.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="ronde-1" class="slide level2">
 <h2>Connectez-vous à Wooclap</h2>
-<p><strong>Activités formatives et propositions de pause</strong></p>
-<p>Ouvrez <a href="https://app.wooclap.com" target="_blank" rel="noopener noreferrer">Wooclap</a> et entrez le code annoncé en classe.</p>
-<p><strong>Code et QR de l’évènement à compléter avant la séance.</strong></p>
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : LOHITMO</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les propositions de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer"><img data-src="assets/wooclap-activites-qr.png" alt="Code QR Wooclap LOHITMO" width="300"></a></p>
+</div></div>
 <p><strong>Ronde 1 — Le groupe comme repère</strong></p>
 <p><a href="#/pause-1" class="btn btn-primary">Reprendre à la pause</a></p>
-
+<aside class="notes">
+<p>Trois questions, environ huit minutes avec débreffage. Réponses et explications dans les archives suivantes. Le lien saute uniquement les questions de consultation. En cas de problème de connexion, lire les trois QCM et recueillir des choix individuels sur papier.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="r1-q1-mariane-choisit-les-chandails-noirs-pour-éviter-les-moqueries-du-comité.-quel-mécanisme-explique-ce-choix" class="slide level2">
-<h2>R1-Q1 — Mariane choisit les chandails noirs pour éviter les moqueries du comité. Quel mécanisme explique ce choix?</h2>
+<section id="ronde-1-q1.-pénélope-voulait-confirmer-le-rendez-vous.-elle-se-tait-pour-éviter-les-moqueries-des-autres-élèves.-quel-mécanisme-explique-sa-réaction" class="slide level2">
+<h2>Ronde 1 — Q1. Pénélope voulait confirmer le rendez-vous. Elle se tait pour éviter les moqueries des autres élèves. Quel mécanisme explique sa réaction?</h2>
 <p><strong>A.</strong> Influence informationnelle</p>
 <p><strong>B.</strong> Influence normative</p>
 <p><strong>C.</strong> Obéissance</p>
 <p><strong>D.</strong> Polarisation de groupe</p>
-
+<aside class="notes">
+<p>Bonne réponse : B. La conséquence sociale anticipée est le rejet, sans ordre ni argument technique. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="r1-q2-simon-ignore-quel-papier-convient-à-laffiche.-il-suit-lavis-de-sélina-qui-a-testé-les-papiers-sur-limprimante.-quel-mécanisme-explique-son-choix" class="slide level2">
-<h2>R1-Q2 — Simon ignore quel papier convient à l’affiche. Il suit l’avis de Sélina, qui a testé les papiers sur l’imprimante. Quel mécanisme explique son choix?</h2>
+<section id="ronde-1-q2.-pénélope-croit-que-le-rendez-vous-est-après-lécole.-deux-élèves-lui-montrent-un-message-indiquant-quil-a-été-déplacé-au-lendemain.-elle-revoit-son-jugement.-quel-mécanisme-explique-ce-changement" class="slide level2">
+<h2>Ronde 1 — Q2. Pénélope croit que le rendez-vous est après l’école. Deux élèves lui montrent un message indiquant qu’il a été déplacé au lendemain. Elle revoit son jugement. Quel mécanisme explique ce changement?</h2>
 <p><strong>A.</strong> Influence normative</p>
 <p><strong>B.</strong> Obéissance</p>
 <p><strong>C.</strong> Influence informationnelle</p>
 <p><strong>D.</strong> Porte-au-nez</p>
-
+<aside class="notes">
+<p>Bonne réponse : C. Pénélope utilise une information jugée pertinente pour résoudre son incertitude. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="r1-q3-dans-une-tâche-de-jugement-une-personne-donne-une-réponse-différente-de-la-majorité-avant-le-tour-de-mariane.-quel-facteur-vient-de-changer" class="slide level2">
-<h2>R1-Q3 — Dans une tâche de jugement, une personne donne une réponse différente de la majorité avant le tour de Mariane. Quel facteur vient de changer?</h2>
+<section id="ronde-1-q3.-avant-que-pénélope-réponde-un-élève-est-le-premier-à-contredire-la-version-que-toute-la-classe-soutenait.-quel-facteur-vient-de-changer" class="slide level2">
+<h2>Ronde 1 — Q3. Avant que Pénélope réponde, un élève est le premier à contredire la version que toute la classe soutenait. Quel facteur vient de changer?</h2>
 <p><strong>A.</strong> L’unanimité du groupe</p>
 <p><strong>B.</strong> La taille de la demande</p>
 <p><strong>C.</strong> La présence d’un ordre</p>
 <p><strong>D.</strong> Le cout caché</p>
-
+<aside class="notes">
+<p>Bonne réponse : A. Le groupe n’apparait plus unanime; la taille totale peut rester identique. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="pause-1" class="slide level2">
 <h2>Pause — 10 minutes</h2>
@@ -876,19 +1099,48 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <p>Proposez une chanson ou une photo de votre animal de compagnie.</p>
-<p><strong>Activités formatives et propositions de pause</strong></p>
-<p>Ouvrez <a href="https://app.wooclap.com" target="_blank" rel="noopener noreferrer">Wooclap</a> et entrez le code annoncé en classe.</p>
-<p><strong>Code et QR de l’évènement à compléter avant la séance.</strong></p>
-
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : LOHITMO</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les propositions de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer"><img data-src="assets/wooclap-activites-qr.png" alt="Code QR Wooclap LOHITMO" width="300"></a></p>
+</div></div>
+<aside class="notes">
+<p>Annoncer oralement l’heure de retour. Dans Wooclap : question ouverte, réponses multiples, J’aime et images activés, dix minutes, modération désactivée. Vérifier le contenu avant projection. Tirage indépendant habituel. Le minuteur local reste utilisable sans Wooclap. Au retour, donner les consignes de l’atelier puis lancer ses dix minutes actives.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="atelier-consignes" class="slide level2">
 <h2>Atelier — Distinguer les pressions</h2>
 <p><strong>Équipes de trois ou quatre · Une personne porte-parole</strong></p>
-<p>Le comité prépare une vente de chandails.</p>
-<p><strong>A.</strong> Mariane préfère le bleu. Après les moqueries du groupe, elle vote noir.</p>
-<p><strong>B.</strong> Simon demande à Sélina de coller une affiche. Elle accepte. Le lendemain, il lui demande de tenir le kiosque tout l’après-midi.</p>
-<p><strong>C.</strong> La responsable ordonne à Mathieu de fermer le kiosque à 16 h. Il le ferme malgré son désaccord.</p>
-
+<p>Trois variantes fictives de la même scène. Pénélope sait que le rendez-vous était prévu.</p>
+<p><strong>A.</strong> Elle voulait le confirmer. La classe se tait et deux élèves se moquent d’une personne qui contredit la prof. Pénélope se tait pour éviter leurs moqueries.</p>
+<p><strong>B.</strong> Sélina demande à Pénélope de confirmer le rendez-vous à la prof. Pénélope accepte et le confirme.</p>
+<p><strong>C.</strong> La prof ordonne à Pénélope d’attendre son tour. Pénélope voudrait répondre tout de suite, mais elle attend.</p>
+<aside class="notes">
+<p>Trois minutes de consignes avec la diapo suivante. Traiter chaque variante comme une situation indépendante. Vérifier que les équipes cherchent l’indice du déclencheur avant de nommer le concept. Les trois catégories générales ont été définies avant la pause. Accommodement de proximité; ne pas imposer de récit personnel. Vérifier que chacun comprend qu’il faut analyser les cas, et non envoyer un message aux personnages.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="atelier-travail" class="slide level2">
 <h2>Atelier — Les productions attendues</h2>
@@ -1031,11 +1283,23 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 <ol type="1">
 <li><strong>Cas A, B et C.</strong> Pour chacun, nommez la forme d’influence et relevez l’indice qui vous a guidés.</li>
-<li><strong>Cas A seulement.</strong> Changez un détail pour que Mariane choisisse le noir parce qu’elle apprend quelque chose d’utile.</li>
-<li><strong>En équipe.</strong> Proposez une façon de recueillir les avis avant une décision. Dites ce que ce geste changerait.</li>
+<li><strong>Cas A seulement.</strong> Changez un détail pour que Pénélope se taise parce qu’elle reçoit une information qui la fait douter.</li>
+<li><strong>En équipe.</strong> Proposez un geste que la prof pourrait faire pour permettre à Pénélope de donner sa version. Dites ce que ce geste changerait.</li>
 </ol>
-<p><strong>Au partage</strong>, la personne porte-parole lit le détail modifié et explique pourquoi il change le choix de Mariane.</p>
-
+<p><strong>Au partage</strong>, la personne porte-parole lit le détail modifié et explique pourquoi il change le choix de Pénélope.</p>
+<aside class="notes">
+<p>Lancer le minuteur seulement quand les questions de consigne sont réglées. Dix minutes pleines, sans débreffage anticipé. À cinq minutes, inviter à passer aux productions 2 et 3. Vérifier que chaque équipe sait quoi modifier dans le cas A et prépare une phrase pour expliquer le changement. Pour le partage, demander à la personne porte-parole de lire seulement le détail modifié et d’expliquer son effet.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="atelier-debreffage" class="slide level2">
 <h2>Atelier — Débreffage et transfert</h2>
@@ -1055,73 +1319,166 @@ document.addEventListener("DOMContentLoaded", () => {
 <tbody>
 <tr class="odd">
 <td>A</td>
-<td>Conformisme; influence normative</td>
-<td>Éviter les moqueries du groupe</td>
+<td>Conformisme, influence normative</td>
+<td>Éviter les moqueries des autres élèves</td>
 </tr>
 <tr class="even">
 <td>B</td>
 <td>Acquiescement</td>
-<td>Accepter les demandes de Simon</td>
+<td>Confirmer à la suite de la demande de Sélina</td>
 </tr>
 <tr class="odd">
 <td>C</td>
 <td>Obéissance</td>
-<td>Suivre l’ordre de la responsable</td>
+<td>Attendre son tour comme l’ordonne la prof</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Variante A :</strong> Mariane choisit le noir après que le groupe lui montre qu’il reste lisible sur le tissu choisi.</p>
-<p><strong>Transfert :</strong> écrire un avis individuel avant le tour de table.</p>
-
+<p><strong>Variante A :</strong> les autres élèves montrent à Pénélope un message où le rendez-vous est indiqué à une autre heure. Elle hésite à confirmer ce qu’elle croyait savoir.</p>
+<p><strong>Geste de l’enseignante :</strong> demander à chaque témoin ce qu’il a entendu avant d’annoncer sa propre conclusion.</p>
+<aside class="notes">
+<p>Après les dix minutes, recueillir deux variantes de A avant de projeter cette diapo. Demander à chaque personne porte-parole de lire le détail modifié et d’expliquer son effet. Pendant les neuf minutes de partage et de débreffage, compléter le diagnostic des trois cas et discuter d’une action de transfert. Faire expliquer comment une invitation explicite à donner sa version facilite la prise de parole. En stage, essayer : « J’ai un élément qui pourrait aider à vérifier ce point. » B prépare l’étude des demandes en plusieurs étapes. Faire essayer une phrase factuelle qui ouvre un espace pour parler en stage.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="acquiescement" class="slide level2">
 <h2>L’acquiescement</h2>
 <p>L’<strong>acquiescement</strong> est un changement de comportement en réponse à une demande d’autrui.</p>
 <p><strong>Demande → décision d’accepter → comportement demandé</strong></p>
-<p>Simon demande : « Peux-tu tenir le kiosque pendant une heure? » Sélina accepte.</p>
+<p>Sélina demande à Pénélope : « Peux-tu confirmer que tu étais là quand ma mère en a parlé? » Pénélope accepte.</p>
 <p><strong>Qu’est-ce qui change quand la demande arrive en plusieurs étapes?</strong></p>
-
+<aside class="notes">
+<p>Revenir au cas B. Faire repérer la demande explicite et le geste accepté. Une demande peut être légitime; le concept décrit comment elle obtient une réponse. Les techniques suivantes sont expliquées p.&nbsp;342–348 et résumées au tableau 11.1 du manuel.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lattention-insouciante-et-les-demandes-familières" class="slide level2">
 <h2>L’attention insouciante et les demandes familières</h2>
 <p>L’<strong>attention insouciante</strong> est un traitement automatique fondé sur des indices familiers plutôt que sur un examen approfondi.</p>
-<p>Simon entend une petite demande accompagnée de « parce que… » et accepte avant d’en examiner la raison.</p>
+<p>Pénélope accepte de passer un mot à la prof après avoir entendu « parce que… », avant même d’examiner la raison.</p>
 <div class="mecanisme">
 Indice familier → réponse habituelle → faible examen de la demande.
 </div>
 <p><strong>Si la demande devient couteuse, la qualité de la raison prend davantage d’importance.</strong></p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;341–342; glossaire p.&nbsp;438. Étude de la photocopieuse : petite demande de passer avant autrui, sans raison, avec une vraie raison ou avec une justification qui répète simplement le but de photocopier. Pour la petite demande, une justification pauvre peut suffire; pour une demande plus importante, ce profil ne tient pas de la même manière. Demander ce que la personne aurait à examiner pour sortir du pilote automatique : cout, priorité et contenu réel de la raison. Le mot « parce que » n’est pas une formule qui fonctionne toujours.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="le-pied-dans-la-porte-et-la-porte-au-nez" class="slide level2">
-<h2>Le pied dans la porte et la porte-au-nez</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Technique</th>
-<th>Séquence</th>
-<th>Exemple au kiosque</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Pied dans la porte</strong></td>
-<td>Petite demande acceptée → demande plus grande</td>
-<td>Coller une affiche, puis tenir le kiosque tout l’après-midi.</td>
-</tr>
-<tr class="even">
-<td><strong>Porte-au-nez</strong></td>
-<td>Grande demande refusée → demande réduite</td>
-<td>Tenir le kiosque deux jours; après le refus, demander une heure.</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Engagement initial</strong> · <strong>Concession apparente</strong></p>
-
+<section id="pied-dans-la-porte" class="slide level2">
+<h2>Le pied dans la porte</h2>
+<div class="columns">
+<div class="column" style="width:64%;">
+<p><strong>Une petite demande acceptée peut faciliter un deuxième oui.</strong></p>
+<p><strong>1.</strong> Sélina demande à Pénélope de confirmer l’heure par écrit. Pénélope accepte.</p>
+<p><strong>2.</strong> Sélina lui demande ensuite de l’accompagner à une rencontre avec la prof.</p>
+<div class="mecanisme">
+Premier oui → engagement → accepter la suite peut sembler cohérent.
+</div>
+</div><div class="column" style="width:36%;">
+<p><img data-src="assets/pied-dans-la-porte.jpg" alt="Une chaussure empêche une porte entrouverte de se refermer." height="435"></p>
+<div class="credit">
+<p><a href="https://commons.wikimedia.org/wiki/File:Foot_in_the_door.jpg" target="_blank" rel="noopener noreferrer">Siobhan Leachman · CC0</a></p>
+</div>
+</div></div>
+<div class="credit">
+<p><a href="https://doi.org/10.1037/h0023552" target="_blank" rel="noopener noreferrer">Expérience originale</a> · <a href="https://www.canal-u.tv/chaines/les-amphis-de-france-5/regards-sur-la-psychologie-sociale-experimentale/les-effets-d-une" target="_blank" rel="noopener noreferrer">Vidéo facultative en français · <em>Le billet perdu</em> (5 min 42 s)</a></p>
+</div>
+<aside class="notes">
+<p>Variante fictive. Faire nommer ce que le premier oui engage et ce que la deuxième demande ajoute. Dans l’expérience classique, une petite requête liée à la sécurité routière précède une demande d’installer un grand panneau. La perception de soi est un mécanisme proposé : après un premier geste libre, je peux me voir comme une personne qui appuie la cause. Au transfert, faire réévaluer le cout du second engagement. La vidéo de Canal-U montre une procédure apparentée avec une demande de renseignement suivie d’une occasion d’aider. Le compliment et la présence éventuelle d’un témoin invitent à préciser ce qui change entre les conditions.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="porte-au-nez" class="slide level2">
+<h2>La porte-au-nez</h2>
+<div class="columns">
+<div class="column" style="width:64%;">
+<p><strong>Une grande demande refusée peut faciliter un oui à une demande réduite.</strong></p>
+<p><strong>1.</strong> Sélina demande à Pénélope d’assister à toute la rencontre. Pénélope refuse.</p>
+<p><strong>2.</strong> Sélina lui demande ensuite de confirmer seulement l’heure par écrit.</p>
+<div class="mecanisme">
+Premier refus → demande réduite → elle peut être perçue comme une concession.
+</div>
+</div><div class="column" style="width:36%;">
+<p><img data-src="assets/porte-fermee.jpg" alt="Une porte d’entrée en bois est fermée." height="435"></p>
+<div class="credit">
+<p><a href="https://commons.wikimedia.org/wiki/File:Wooden_Front_door.jpg" target="_blank" rel="noopener noreferrer">Lileak · CC0</a></p>
+</div>
+</div></div>
+<div class="credit">
+<p><a href="https://doi.org/10.1037/h0076284" target="_blank" rel="noopener noreferrer">Expérience originale</a> · <a href="https://www.jove.com/fr/science-education/v/11062/persuasion-strategies-foot-in-the-door-door-in-the-face-techniques" target="_blank" rel="noopener noreferrer">Vidéo facultative sur les deux techniques · JoVE</a></p>
+</div>
+<aside class="notes">
+<p>Variante fictive. Faire nommer le premier refus, puis la réduction de la demande. Dans l’expérience classique, l’engagement de longue durée est suivi d’une demande d’accompagner des jeunes au zoo une fois. La réciprocité des concessions est une explication proposée. Faire comparer la demande réduite à ce qu’on accepterait si elle avait été présentée d’emblée. Si JoVE demande un accès institutionnel, utiliser les deux séquences affichées.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="porte-au-nez-bd" class="slide level2">
+<h2>La porte-au-nez en bande dessinée</h2>
+<a href="https://miro.medium.com/v2/1*GPOMfRCNJ1ldIdrBoniE5Q.png" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la bande dessinée dans un nouvel onglet">
+  <img src="https://miro.medium.com/v2/1*GPOMfRCNJ1ldIdrBoniE5Q.png" alt="Calvin formule deux demandes extravagantes que sa mère refuse. Il demande ensuite un biscuit, et elle refuse aussi." style="display:block;width:1450px;height:auto;max-width:100%;max-height:660px;object-fit:contain;margin:0 auto">
+</a>
+<div class="credit">
+<p>Bill Watterson · <em>Calvin et Hobbes</em> · <a href="https://miro.medium.com/v2/1*GPOMfRCNJ1ldIdrBoniE5Q.png" target="_blank" rel="noopener noreferrer">Image</a></p>
+</div>
+<aside class="notes">
+<p>Laisser lire la BD. Calvin formule deux demandes extravagantes, puis demande un biscuit. Faire repérer la réduction de la demande et le fait que sa mère refuse aussi le biscuit. Demander pourquoi la stratégie peut échouer quand le premier écart paraît calculé.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lamorçage-et-ce-nest-pas-tout" class="slide level2">
 <h2>L’amorçage et « Ce n’est pas tout! »</h2>
@@ -1142,17 +1499,29 @@ Indice familier → réponse habituelle → faible examen de la demande.
 <tr class="odd">
 <td><strong>Amorçage</strong></td>
 <td>Accord obtenu → révélation de couts cachés</td>
-<td>Mathieu accepte « une heure au kiosque », puis apprend qu’il doit aussi acheter le matériel.</td>
+<td>Pénélope accepte de rester cinq minutes pour témoigner, puis apprend qu’elle devra attendre la fin des retenues.</td>
 </tr>
 <tr class="even">
 <td><strong>Ce n’est pas tout!</strong></td>
 <td>Offre initiale → amélioration avant la réponse</td>
-<td>Un chandail est offert à 20 $; avant la réponse, on ajoute un sac.</td>
+<td>À la vente de l’école, un cahier est offert à 5 $. Avant la réponse, on ajoute un crayon.</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Accord maintenu malgré le cout</strong> · <strong>Offre perçue comme plus avantageuse</strong></p>
-
+<aside class="notes">
+<p>Le mot amorçage désigne ici une technique d’acquiescement, différente de l’amorçage cognitif étudié auparavant. Pour « Ce n’est pas tout! », le destinataire n’a pas encore refusé : c’est ce qui distingue la séquence de la porte-au-nez. Tableau 11.1 vérifié directement.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="les-principes-de-lacquiescement" class="slide level2">
 <h2>Les principes de l’acquiescement</h2>
@@ -1166,29 +1535,41 @@ Indice familier → réponse habituelle → faible examen de la demande.
 <tr class="header">
 <th>Principe</th>
 <th>Définition courte</th>
-<th>Dans la vente de chandails</th>
+<th>Dans les variantes autour de Sélina</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Réciprocité</strong></td>
 <td>Rendre un avantage ou une concession reçue.</td>
-<td>« Il m’a remplacée; je lui dois un service. »</td>
+<td>« Sélina m’a prêté ses notes. Je lui rends service. »</td>
 </tr>
 <tr class="even">
 <td><strong>Appréciation et similarité</strong></td>
 <td>Accepter plus facilement une demande d’une personne appréciée ou semblable.</td>
-<td>« Nous avons les mêmes gouts; je lui fais confiance. »</td>
+<td>« J’aime travailler avec Sélina. Je vais l’accompagner. »</td>
 </tr>
 <tr class="odd">
 <td><strong>Preuve sociale</strong></td>
 <td>Prendre la conduite d’autrui comme indication de la réponse appropriée.</td>
-<td>« Tous les autres se sont inscrits au kiosque. »</td>
+<td>« Les autres témoins ont accepté de donner leur version. »</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Un indice social peut orienter l’accord avant l’examen de la demande.</strong></p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;342–345; glossaire p.&nbsp;437, 446–447. Faire nommer la raison de l’accord dans chaque phrase. Appréciation : sympathie, familiarité, compliments et similarité peuvent compter. Preuve sociale : relier à l’incertitude et aux normes, sans transformer la popularité d’un choix en preuve de sa qualité. Revenir aux variantes autour de la prise de parole. Les réseaux sociaux rendent visibles certains de ces indices : avis, personnes semblables et mentions J’aime. Le chapitre distingue les contextes en ligne et hors ligne; ne pas présumer des effets identiques.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="la-cohérence-lautorité-et-la-rareté" class="slide level2">
 <h2>La cohérence, l’autorité et la rareté</h2>
@@ -1202,29 +1583,41 @@ Indice familier → réponse habituelle → faible examen de la demande.
 <tr class="header">
 <th>Principe</th>
 <th>Définition courte</th>
-<th>Dans la vente de chandails</th>
+<th>Dans les variantes autour de Sélina</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Cohérence et engagement</strong></td>
 <td>Maintenir une conduite compatible avec un accord déjà pris.</td>
-<td>« J’ai commencé à aider; je continue. »</td>
+<td>« J’ai déjà accepté de vérifier l’heure. Je vais aussi la confirmer. »</td>
 </tr>
 <tr class="even">
 <td><strong>Autorité</strong></td>
 <td>Accorder du poids à une source jugée légitime ou experte.</td>
-<td>« La responsable le recommande. »</td>
+<td>« La direction recommande de recueillir les deux versions. »</td>
 </tr>
 <tr class="odd">
 <td><strong>Rareté</strong></td>
 <td>Donner de la valeur à ce qui semble peu disponible.</td>
-<td>« Il ne reste que deux places. »</td>
+<td>« Il reste un seul rendez-vous avec la direction cette semaine. »</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Revoir le besoin, les raisons et les conditions réelles avant de dire oui.</strong></p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;341–342 et 345–348, encadré 11.2 pour l’application des principes. Le principe d’autorité peut intervenir dans une demande sans ordre : l’obéissance étudiée ensuite exige l’ordre d’une autorité. Pour le pied dans la porte, la théorie de la perception de soi explique comment un premier geste libre peut devenir « je suis une personne serviable », puis orienter le geste suivant. Pour l’amorçage, l’accord précède l’annonce des couts cachés : proposer « J’avais accepté ces conditions; avec les nouvelles, je dois revoir ma réponse ». Les techniques ne garantissent pas l’acceptation. Lecture : différences de personnalité dans l’usage des techniques, p.&nbsp;349, sans diagnostic d’une personne à partir d’un geste.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="obeissance" class="slide level2">
 <h2>L’obéissance à l’autorité</h2>
@@ -1232,8 +1625,20 @@ Indice familier → réponse habituelle → faible examen de la demande.
 <div class="mecanisme">
 Autorité reconnue → ordre reçu → conduite exécutée, même en présence d’un désaccord.
 </div>
-<p>Au kiosque, la responsable ordonne la fermeture. Mathieu ferme malgré son désaccord.</p>
-
+<p>Dans une variante, la prof ordonne à Pénélope d’attendre son tour. Pénélope attend, même si elle souhaite intervenir.</p>
+<aside class="notes">
+<p>Source de définition : figure 11.1. Distinguer la légitimité perçue de l’expertise : on peut se fier à un conseil informé sans recevoir d’ordre. Une règle d’organisation peut être utile; la question suivante porte sur une situation où l’ordre entre en conflit avec la réaction de la personne.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lexpérience-de-milgram-la-situation" class="slide level2">
 <h2>L’expérience de Milgram — La situation</h2>
@@ -1241,7 +1646,19 @@ Autorité reconnue → ordre reçu → conduite exécutée, même en présence d
 <p>À chaque erreur de l’« élève », l’expérimentateur leur demande d’augmenter un choc électrique annoncé.</p>
 <p>L’élève est un membre de l’équipe; les chocs ne lui sont pas réellement administrés. La personne participante ne le sait pas.</p>
 <p><strong>Prédiction :</strong> la plupart iront-ils jusqu’au dernier bouton annoncé?</p>
-
+<aside class="notes">
+<p>Recueillir une prédiction individuelle avant le résultat. Mesure : niveau maximal atteint avant le refus de continuer. Ne pas présenter la condition publiée en 1963 comme celle de toutes les variantes : dans cette condition, les coups sur le mur puis le silence constituent les réactions de l’élève. Pas de mise en scène trompeuse en classe. Source : Milgram, 1963, p.&nbsp;371–378.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="video-milgram" class="slide level2">
 <h2>Les relances de l’autorité chez Milgram</h2>
@@ -1250,7 +1667,19 @@ Autorité reconnue → ordre reçu → conduite exécutée, même en présence d
 <div class="credit">
 <p><em>Le Jeu de la mort</em> · France Télévisions et Radio Télévision Suisse · extrait en français, environ 2 min · <a href="https://www.youtube.com/watch?v=mxf7G0WEJ20" target="_blank" rel="noopener noreferrer">Ouvrir la vidéo</a>.</p>
 </div>
-
+<aside class="notes">
+<p>Après la prédiction, présenter ce montage documentaire sur les travaux de Milgram. Prévenir que le passage montre un participant en détresse et met en scène des chocs simulés. Demander quel signe indique que la personne hésite, puis ce qui se passe quand l’expérimentateur maintient la consigne. Distinguer la poursuite du geste et l’approbation de ce qu’on demande. Garder le résultat de la condition publiée en 1963 pour la diapo suivante. Sans lecture, décrire une hésitation et la relance de l’expérimentateur, puis reprendre la prédiction.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lobéissance-dans-lexpérience-de-milgram" class="slide level2">
 <h2>L’obéissance dans l’expérience de Milgram</h2>
@@ -1260,7 +1689,19 @@ Autorité reconnue → ordre reçu → conduite exécutée, même en présence d
 <div class="credit">
 <p><a href="https://doi.org/10.1037/h0040525" target="_blank" rel="noopener noreferrer">Milgram (1963)</a> · Nombres exacts non à mémoriser.</p>
 </div>
-
+<aside class="notes">
+<p>Comparer à la prédiction. Le résultat mesure une conduite dans cette situation, pas l’adhésion privée à l’ordre ni un trait immuable. Le malaise observé ne garantit pas l’arrêt. Faire distinguer obéir et approuver. En contexte professionnel : un désaccord ressenti doit devenir une parole ou une action observable pour interrompre une procédure.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="les-conditions-qui-modulent-lobéissance" class="slide level2">
 <h2>Les conditions qui modulent l’obéissance</h2>
@@ -1287,7 +1728,19 @@ Autorité reconnue → ordre reçu → conduite exécutée, même en présence d
 </tbody>
 </table>
 <p><strong>Voir la conséquence et voir un refus possible changent la situation.</strong></p>
-
+<aside class="notes">
+<p>Tableau 11.2 et figure 11.5 du manuel consultés directement. Décrire les comparaisons sans faire apprendre les pourcentages. Demander quelle modification correspond à un soutien au désaccord dans une équipe. Ne pas mélanger cette liste de variantes avec la condition 1963 présentée avant. Distinguer proximité de la victime et proximité de l’autorité.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="les-mécanismes-de-lobéissance" class="slide level2">
 <h2>Les mécanismes de l’obéissance</h2>
@@ -1322,22 +1775,106 @@ Autorité reconnue → ordre reçu → conduite exécutée, même en présence d
 </tbody>
 </table>
 <p><strong>Un désaccord ressenti doit devenir un geste pour interrompre l’action.</strong></p>
-
+<aside class="notes">
+<p>Manuel p.&nbsp;353–354. Les quatre repères du chapitre sont l’intégration de la tâche dans une séquence progressive, l’information normative, la possibilité de nier ou déplacer la responsabilité et la possibilité de réfléchir. Faire le lien avec le pied dans la porte sans dire que ce mécanisme explique seul les résultats. Les répliques et variantes sont abordées p.&nbsp;354–356, dont l’arrêt à 150 V dans certaines reprises : ne pas appeler ce résultat une obéissance au voltage maximal original. Le chapitre examine aussi des corrélats de personnalité; ils ne remplacent pas l’analyse des conditions. Transfert au cas suivant : quelle étape de vérification rend l’arrêt concret?</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="stanford-situation" class="slide level2">
+<h2>La prison de Stanford — La situation</h2>
+<p>En 1971, des volontaires sont répartis au hasard entre les rôles de <strong>gardien</strong> et de <strong>prisonnier</strong> dans une prison simulée.</p>
+<p>L’équipe cherche à comprendre comment ces rôles et cette situation influencent leur conduite.</p>
+<p><strong>Prédiction</strong> — Deux personnes assignées au même rôle agiraient-elles de la même façon si elles recevaient des consignes différentes?</p>
+<aside class="notes">
+<p>Situer l’étude en quelques phrases. Philip Zimbardo dirige l’étude et tient aussi le rôle de surintendant. Recueillir une prédiction. Inviter à garder en tête le rôle assigné et les attentes que l’équipe communique aux gardiens.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="video-stanford" class="slide level2">
-<h2>La prison de Stanford et les consignes aux gardiens</h2>
-<p><strong>Les chercheurs ont donné des consignes aux gardiens. Cela complique l’interprétation de l’effet du rôle.</strong></p>
+<h2>La prison de Stanford</h2>
+<p><strong>Pendant le reportage</strong> — Repérez un indice du rôle joué par les chercheurs.</p>
 <iframe width="1450" height="540" src="https://www.youtube.com/embed/dxTwjZTaRn8?rel=0" title="Retour sur l’expérience de la prison de Stanford" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
 <div class="credit">
 <p><em>Découverte</em> · Radio-Canada · en français, 3 min 32 s · <a href="https://www.youtube.com/watch?v=dxTwjZTaRn8" target="_blank" rel="noopener noreferrer">Ouvrir la vidéo</a>.</p>
 </div>
-
+<aside class="notes">
+<p>Si le lecteur ne démarre pas, ouvrir le lien sous la vidéo ou résumer le rôle des chercheurs avant de passer au débreffage.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="stanford-debreffage" class="slide level2">
+<h2>Stanford — Le rôle et les consignes</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ce qui varie dans l’étude</th>
+<th>Ce que cela peut changer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Le rôle assigné</strong></td>
+<td>Les gardiens disposent d’un pouvoir sur les prisonniers.</td>
+</tr>
+<tr class="even">
+<td><strong>Les attentes de l’équipe</strong></td>
+<td>Les gardiens reçoivent des consignes sur la façon de traiter les prisonniers.</td>
+</tr>
+</tbody>
+</table>
+<div class="mecanisme">
+Le rôle et les consignes varient ensemble. L’étude ne permet donc pas d’isoler l’effet du rôle.
+</div>
+<aside class="notes">
+<p>Revenir à la prédiction. Faire proposer une comparaison où le rôle reste le même et les consignes diffèrent. Rappeler que la conduite des gardiens variait d’une personne à l’autre. L’étude a été interrompue au sixième jour. Faire le lien avec le stage : que communiquent les responsables sur ce qu’ils attendent d’une personne dans son rôle? <a href="https://doi.org/10.1037/amp0000401" target="_blank" rel="noopener noreferrer">Analyse des archives par Le Texier</a> et <a href="https://pubmed.ncbi.nlm.nih.gov/31380665/" target="_blank" rel="noopener noreferrer">Haslam et al.</a>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lautorité-et-la-possibilité-de-sarrêter" class="slide level2">
 <h2>L’autorité et la possibilité de s’arrêter</h2>
 <div class="columns">
 <div class="column" style="width:63%;">
-<p><strong>En stage</strong>, la responsable demande à Simon de transmettre un document. Il remarque qu’il contient le dossier d’une autre personne.</p>
+<p><strong>En stage</strong>, la responsable dit à Pénélope de transmettre un document. Elle remarque qu’il contient le dossier d’une autre personne.</p>
 <ol type="1">
 <li>Nommer l’erreur.</li>
 <li>Suspendre l’envoi et demander une vérification.</li>
@@ -1349,7 +1886,19 @@ Autorité reconnue → ordre reçu → conduite exécutée, même en présence d
 <p>« On l’envoie quand même? » · <a href="https://imgflip.com/memetemplate/This-Is-Fine" target="_blank" rel="noopener noreferrer">This Is Fine — KC Green</a></p>
 </div>
 </div></div>
-
+<aside class="notes">
+<p>Application pédagogique, pas une procédure universelle de stage. Faire préciser le comportement qui change : l’envoi est suspendu. Éviter « ajuster sa façon de faire » sans action. Demander comment l’équipe peut rendre les vérifications attendues et le signalement facile. Ne pas conclure que les expériences de Milgram prouvent l’efficacité de cette procédure précise.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="pause-2" class="slide level2">
 <h2>Pause — 10 minutes</h2>
@@ -1491,23 +2040,74 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <p>Proposez une chanson ou une photo de votre animal de compagnie.</p>
-<p><strong>Activités formatives et propositions de pause</strong></p>
-<p>Ouvrez <a href="https://app.wooclap.com" target="_blank" rel="noopener noreferrer">Wooclap</a> et entrez le code annoncé en classe.</p>
-<p><strong>Code et QR de l’évènement à compléter avant la séance.</strong></p>
-
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : LOHITMO</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les propositions de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer"><img data-src="assets/wooclap-activites-qr.png" alt="Code QR Wooclap LOHITMO" width="300"></a></p>
+</div></div>
+<aside class="notes">
+<p>Annoncer oralement l’heure de retour. Dans Wooclap : question ouverte, réponses multiples, J’aime et images activés, dix minutes, modération désactivée. Vérifier le contenu avant projection. Tirage indépendant habituel. Le minuteur local reste utilisable sans Wooclap. Au retour : polarisation, puis ronde 2.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="polarisation-ideologique-affective" class="slide level2">
+<h2>La polarisation idéologique et affective</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Ce qui s’écarte</th>
+<th>Exemple autour de la retenue de Sélina</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Idéologique</strong></td>
+<td>Les <strong>positions sur l’enjeu</strong> s’éloignent.</td>
+<td>Un camp veut abolir la retenue. L’autre veut la durcir.</td>
+</tr>
+<tr class="even">
+<td><strong>Affective</strong></td>
+<td>L’écart de <strong>sympathie</strong> entre l’endogroupe et l’exogroupe augmente.</td>
+<td>Les avis sur la retenue restent stables. Les élèves se méfient davantage de l’autre camp.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Deux mesures : l’avis sur la retenue et les sentiments envers chaque camp.</strong></p>
+<aside class="notes">
+<p>Même conflit, deux variables. Définir l’endogroupe comme le groupe auquel on appartient et l’exogroupe comme l’autre groupe. Ces dimensions peuvent évoluer ensemble ou séparément. On transpose ici la distinction politique à une situation scolaire fictive. En politique, on peut mesurer une position sur un enjeu et utiliser un thermomètre de sentiments pour chaque parti. <a href="https://doi.org/10.1093/poq/nfs038" target="_blank" rel="noopener noreferrer">Iyengar, Sood et Lelkes</a>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="polarisation" class="slide level2">
-<h2>La polarisation de groupe</h2>
-<p>La <strong>polarisation de groupe</strong> est l’accentuation, après discussion, de la tendance initiale des membres.</p>
-<div class="mecanisme">
-Tendance initiale → échanges surtout dans ce sens → position plus extrême.
-</div>
-<p>Le comité veut déjà limiter les dépenses. Après discussion, chacun appuie une limite encore plus stricte.</p>
-<p><strong>Le déplacement peut aller vers la prudence ou vers le risque.</strong></p>
-
-</section>
-<section id="les-mécanismes-de-la-polarisation" class="slide level2">
-<h2>Les mécanismes de la polarisation</h2>
+<h2>Les mécanismes de la polarisation idéologique</h2>
+<p><strong>Sur la retenue</strong>, la discussion renforce la position initiale des élèves qui s’y opposent. C’est un exemple de <strong>polarisation de groupe</strong> qui porte sur une opinion.</p>
 <table class="caption-top">
 <colgroup>
 <col style="width: 50%">
@@ -1516,63 +2116,329 @@ Tendance initiale → échanges surtout dans ce sens → position plus extrême.
 <thead>
 <tr class="header">
 <th>Mécanisme</th>
-<th>Ce qui se passe dans le comité</th>
+<th>Exemple chez les élèves opposés à la retenue</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Arguments persuasifs</strong></td>
-<td>Chacun apporte une nouvelle raison de réduire le budget; les raisons s’accumulent dans le même sens.</td>
+<td>Plusieurs raisons de juger la retenue excessive s’ajoutent.</td>
 </tr>
 <tr class="even">
 <td><strong>Comparaison sociale</strong></td>
-<td>Les membres constatent que la prudence est valorisée et veulent paraitre au moins aussi prudents que les autres.</td>
+<td>La solidarité avec Sélina est valorisée. On veut se montrer au moins aussi solidaire que les autres.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Informations échangées</strong> + <strong>Position recherchée dans le groupe</strong></p>
-
+<p><strong>Si les positions des deux camps s’éloignent, l’écart idéologique augmente.</strong></p>
+<aside class="notes">
+<p>Manuel p.&nbsp;384 et glossaire p.&nbsp;441. Les arguments persuasifs et la comparaison sociale expliquent ici un déplacement d’opinion après discussion. La polarisation de groupe peut être observée au sein d’un seul groupe. Pour établir que l’écart idéologique augmente, comparer l’évolution des positions des deux camps. Le déplacement peut aller vers la prudence ou vers le risque. Repères : Moscovici, Chatel et Zavalloni (1968), Burnstein et Vinokur (1977), Myers (1978).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="mecanismes-polarisation-affective" class="slide level2">
+<h2>Les mécanismes de la polarisation affective</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mécanisme</th>
+<th>Exemple entre les deux camps d’élèves</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Identification au groupe</strong></td>
+<td>On accorde plus facilement sa confiance aux élèves de son propre camp.</td>
+</tr>
+<tr class="even">
+<td><strong>Perceptions de l’autre groupe</strong></td>
+<td>On entend les réactions les plus dures de l’autre camp et on les croit représentatives de tous ses membres.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L’écart peut grandir par attachement à son camp, par hostilité envers l’autre, ou par les deux.</strong></p>
+<aside class="notes">
+<p>Faire proposer deux explications possibles de la méfiance entre les groupes dans la variante de Sélina. Une étiquette de camp peut influencer la confiance, y compris dans une situation étrangère au débat. Les perceptions du groupe adverse peuvent aussi être déformées. Garder un langage probabiliste dans ce cas fictif. <a href="https://doi.org/10.1111/ajps.12152" target="_blank" rel="noopener noreferrer">Indices partisans et décisions, Iyengar et Westwood</a> et <a href="https://doi.org/10.1086/697253" target="_blank" rel="noopener noreferrer">perceptions partisanes, Ahler et Sood</a>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="la-discussion-et-les-avis-indépendants" class="slide level2">
 <h2>La discussion et les avis indépendants</h2>
-<p><strong>Avant :</strong> chaque membre écrit sa proposition de budget et une raison.</p>
-<p><strong>Pendant :</strong> comparer les raisons; chercher aussi une information qui pourrait modifier la décision.</p>
-<p><strong>Après :</strong> chacun reprend position individuellement et explique ce qui a changé.</p>
-<p><strong>Question de transfert :</strong> quelle étape rend visible un déplacement plutôt qu’un simple accord public?</p>
-
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mesurer individuellement</th>
+<th>Avant et après la discussion</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>La position</strong></td>
+<td>À quel point la retenue te semble-t-elle justifiée?</td>
+</tr>
+<tr class="even">
+<td><strong>Les sentiments</strong></td>
+<td>À quel point fais-tu confiance aux élèves de chacun des deux camps?</td>
+</tr>
+</tbody>
+</table>
+<p><strong>En équipe, qu’est-ce que ces deux réponses permettent de distinguer?</strong></p>
+<aside class="notes">
+<p>Faire comparer une opposition plus forte à la retenue avec une confiance plus faible envers l’autre camp. Demander à quel moment il est utile d’écrire son avis avant de le partager. Appliquer la méthode à une décision en équipe ou en stage, sans collecte de préférences politiques.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="recherche-polarisation-contexte" class="slide level2">
+<h2>La polarisation affective dans mes recherches</h2>
+<p><strong>Une lecture peut-elle réduire l’écart de sympathie entre deux camps politiques?</strong></p>
+<p>À NYU, avec Jay Van Bavel et mes collègues, j’ai utilisé des <strong>simulations par IA</strong> pour présélectionner des lectures parmi 26 ouvrages.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Présélection par simulation</th>
+<th>Essai pilote prévu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Comparer des chapitres et choisir des finalistes.</td>
+<td>Assigner des lecteurs à différentes conditions et mesurer leurs réactions.</td>
+</tr>
+</tbody>
+</table>
+<div class="credit">
+<p><a href="https://www.powerofusnewsletter.com/p/can-ai-help-us-find-the-books-that" target="_blank" rel="noopener noreferrer">Thériault, Packer et Van Bavel · <em>The Power of Us</em></a></p>
+</div>
+<aside class="notes">
+<p>Rappeler le défi : un essai auprès de personnes ne peut pas facilement comparer tous les chapitres. Nous avons examiné 26 ouvrages de non-fiction, dont des ouvrages témoins. Les simulations ont orienté le choix. La lisibilité, la durée et d’autres critères entraient aussi dans la grille de sélection. Les deux chapitres finalistes sont comparés dans le pilote décrit dans le billet à un chapitre témoin sur la nutrition et à une pause sur téléphone. Les groupes de lecture y reçoivent aussi un résumé vidéo et une réflexion guidée.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="recherche-polarisation-devis" class="slide level2">
+<h2>Le devis des simulations</h2>
+<p>Les modèles simulent des profils <strong>démocrates</strong> et <strong>républicains</strong> aux États-Unis.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Avant</th>
+<th>Lecture simulée</th>
+<th>Après</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Évaluer la sympathie envers son parti et l’autre parti.</td>
+<td>Soumettre <strong>un chapitre à la fois</strong>.</td>
+<td>Réévaluer la sympathie envers les deux partis.</td>
+</tr>
+</tbody>
+</table>
+<div class="mecanisme">
+Un écart plus petit après la lecture rend le chapitre plus prometteur pour un essai auprès de lecteurs.
+</div>
+<aside class="notes">
+<p>L’écart est la différence entre les deux notes de sympathie. Une baisse peut venir d’une meilleure évaluation de l’autre camp ou d’un changement dans l’évaluation de son camp. Les chapitres sont traités indépendamment. Nous avons comparé les classements produits par plusieurs modèles. Cinq convergeaient assez pour établir le classement principal. Les rangs aident à choisir les lectures à tester. Les effets chez de vrais lecteurs restent la question de l’essai humain. Avant de montrer les figures, demander pourquoi il est utile de comparer les classements de plusieurs modèles.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="polarisation-consensus" class="slide level2" data-menu-title="Les livres les mieux classés par consensus" aria-label="Les livres les mieux classés par consensus">
+<h2></h2>
+<p><img src="assets/polarisation-livres-consensus.png" alt="Classement moyen des 26 livres selon cinq modèles. Un rang plus bas est préférable. Le nombre dans chaque point indique combien de modèles classent le livre parmi leurs cinq premiers." style="display:block;height:800px;max-width:100%;object-fit:contain;margin:0 auto"></p>
+<aside class="notes">
+<p>Le classement général retient le consensus de cinq modèles. Facing the Fracture et Lovingkindness figurent parmi les ouvrages les mieux classés. Vers la gauche, le rang moyen est meilleur. Les chiffres dans les cercles indiquent combien de modèles placent le livre parmi leurs cinq premiers. Une grille plus large incluant notamment la lisibilité a ensuite retenu les deux livres comme finalistes pour un test auprès de lecteurs.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="polarisation-par-parti" class="slide level2" data-menu-title="Le classement des livres selon le parti" aria-label="Le classement des livres selon le parti">
+<h2></h2>
+<p><img src="assets/polarisation-livres-parti.png" alt="Classements moyens des mêmes livres pour les profils démocrates simulés en bleu et républicains simulés en rouge. Chaque trait relie les rangs du même livre." style="display:block;height:800px;max-width:100%;object-fit:contain;margin:0 auto"></p>
+<aside class="notes">
+<p>Faire lire les deux points d’une même ligne. Le bleu et le rouge représentent les profils démocrates et républicains simulés. La longueur du trait représente un écart de rang pour le même livre. Comparer par exemple Facing the Fracture et God Is a Conservative. Le graphe compare des priorités de sélection selon les modèles. L’effet de la lecture auprès de vrais lecteurs relève d’un essai distinct.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="polarisation-recherche" class="slide level2" data-menu-title="Le classement des chapitres de Lovingkindness" aria-label="Le classement des chapitres de Lovingkindness">
+<h2></h2>
+<p><img src="assets/polarisation-livre-chapitres.png" alt="Classements moyens de onze chapitres de Lovingkindness, par profil démocrate simulé en bleu et républicain simulé en rouge. Le chapitre 6 arrive en tête pour les deux profils." style="display:block;height:800px;max-width:100%;object-fit:contain;margin:0 auto"></p>
+<aside class="notes">
+<p>Faire repérer le point bleu et le point rouge du chapitre 6, Breaking Open the Loving Heart. Les chapitres ont été examinés séparément. Dans le billet, les deux finalistes à tester auprès de vrais lecteurs sont ce chapitre et le chapitre 4 de Facing the Fracture. Faire proposer une mesure de transfert : évaluer les sentiments envers les deux camps avant et après une lecture assignée au hasard.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="ronde-2" class="slide level2">
 <h2>Connectez-vous à Wooclap</h2>
-<p><strong>Activités formatives et propositions de pause</strong></p>
-<p>Ouvrez <a href="https://app.wooclap.com" target="_blank" rel="noopener noreferrer">Wooclap</a> et entrez le code annoncé en classe.</p>
-<p><strong>Code et QR de l’évènement à compléter avant la séance.</strong></p>
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : LOHITMO</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les propositions de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/LOHITMO" target="_blank" rel="noopener noreferrer"><img data-src="assets/wooclap-activites-qr.png" alt="Code QR Wooclap LOHITMO" width="300"></a></p>
+</div></div>
 <p><strong>Ronde 2 — Demandes, ordres et discussion</strong></p>
 <p><a href="#/synthese" class="btn btn-primary">Reprendre à la synthèse</a></p>
-
+<aside class="notes">
+<p>Trois questions et débreffage, huit minutes. Faire expliquer le détail temporel du pied dans la porte, l’ordre de l’autorité et l’augmentation de la méfiance entre les deux groupes d’élèves. Repli papier identique à la ronde 1.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="r2-q1-simon-obtient-que-mariane-colle-une-affiche-puis-lui-demande-de-tenir-le-kiosque-tout-laprès-midi.-quelle-technique-décrit-cette-séquence" class="slide level2">
-<h2>R2-Q1 — Simon obtient que Mariane colle une affiche, puis lui demande de tenir le kiosque tout l’après-midi. Quelle technique décrit cette séquence?</h2>
+<section id="ronde-2-q4.-sélina-obtient-que-pénélope-confirme-le-rendez-vous-par-écrit-puis-lui-demande-de-laccompagner-à-une-rencontre-avec-la-prof.-quelle-technique-décrit-cette-séquence" class="slide level2">
+<h2>Ronde 2 — Q4. Sélina obtient que Pénélope confirme le rendez-vous par écrit, puis lui demande de l’accompagner à une rencontre avec la prof. Quelle technique décrit cette séquence?</h2>
 <p><strong>A.</strong> Porte-au-nez</p>
 <p><strong>B.</strong> Amorçage</p>
 <p><strong>C.</strong> Pied dans la porte</p>
 <p><strong>D.</strong> Ce n’est pas tout!</p>
-
+<aside class="notes">
+<p>Bonne réponse : C. Une petite demande acceptée précède une demande plus importante. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="r2-q2-une-responsable-ordonne-à-simon-de-poursuivre-la-saisie-malgré-une-erreur-quil-vient-de-signaler.-il-continue.-quel-processus-décrit-sa-conduite" class="slide level2">
-<h2>R2-Q2 — Une responsable ordonne à Simon de poursuivre la saisie malgré une erreur qu’il vient de signaler. Il continue. Quel processus décrit sa conduite?</h2>
+<section id="ronde-2-q5.-la-prof-ordonne-à-pénélope-dattendre-son-tour.-pénélope-voudrait-répondre-tout-de-suite-mais-elle-attend.-quel-processus-décrit-sa-conduite" class="slide level2">
+<h2>Ronde 2 — Q5. La prof ordonne à Pénélope d’attendre son tour. Pénélope voudrait répondre tout de suite, mais elle attend. Quel processus décrit sa conduite?</h2>
 <p><strong>A.</strong> Conformisme</p>
 <p><strong>B.</strong> Obéissance</p>
 <p><strong>C.</strong> Polarisation</p>
 <p><strong>D.</strong> Influence minoritaire</p>
-
+<aside class="notes">
+<p>Bonne réponse : B. La conduite répond à un ordre d’une personne en position d’autorité. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="r2-q3-un-comité-plutôt-favorable-à-limiter-les-dépenses-devient-après-discussion-encore-plus-favorable-à-cette-limitation.-quel-phénomène-décrit-ce-changement" class="slide level2">
-<h2>R2-Q3 — Un comité plutôt favorable à limiter les dépenses devient, après discussion, encore plus favorable à cette limitation. Quel phénomène décrit ce changement?</h2>
-<p><strong>A.</strong> Normalisation</p>
-<p><strong>B.</strong> Porte-au-nez</p>
-<p><strong>C.</strong> Acquiescement</p>
-<p><strong>D.</strong> Polarisation de groupe</p>
-
+<section id="ronde-2-q6.-une-partie-de-la-classe-appuie-la-retenue-de-sélina.-les-autres-sy-opposent.-après-le-débat-leurs-avis-sur-la-retenue-restent-les-mêmes-mais-chaque-groupe-se-méfie-davantage-de-lautre.-quel-phénomène-observe-t-on" class="slide level2">
+<h2>Ronde 2 — Q6. Une partie de la classe appuie la retenue de Sélina. Les autres s’y opposent. Après le débat, leurs avis sur la retenue restent les mêmes, mais chaque groupe se méfie davantage de l’autre. Quel phénomène observe-t-on?</h2>
+<p><strong>A.</strong> Polarisation idéologique</p>
+<p><strong>B.</strong> Influence minoritaire</p>
+<p><strong>C.</strong> Normalisation</p>
+<p><strong>D.</strong> Polarisation affective</p>
+<aside class="notes">
+<p>Bonne réponse : D. Après le débat, les avis sur la retenue restent stables et la méfiance envers l’autre groupe augmente. Faire relever ce qui a changé et demander ce qu’il faudrait observer pour parler de polarisation idéologique. Archive formative, présentée dans Wooclap pendant la ronde.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="synthese" class="slide level2">
 <h2>L’influence sociale — Synthèse</h2>
@@ -1607,7 +2473,19 @@ Tendance initiale → échanges surtout dans ce sens → position plus extrême.
 </tbody>
 </table>
 <p><strong>En équipe : repérer le déclencheur, le mécanisme et le comportement qui change.</strong></p>
-
+<aside class="notes">
+<p>Demander un transfert au choix : relation, achat, comité ou stage. Une phrase suffit, sans exemple personnel. Revenir à Pénélope : une même réponse publique peut découler de la réaction des pairs, d’une demande ou d’un ordre, selon la situation. Conclure avec ce que l’on peut observer et ce qui exigerait une information supplémentaire.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="quiz-et-examen-quoi-préparer-1" class="slide level2">
 <h2>Quiz et examen — quoi préparer?</h2>
@@ -1619,7 +2497,19 @@ Tendance initiale → échanges surtout dans ce sens → position plus extrême.
 <p>32 QCM + 8 réponses courtes · 56 points · <strong>50 % cours / 50 % manuel</strong>.</p>
 <p>Cours 11 annulé · Chapitre 12 facultatif, hors des lectures évaluées.</p>
 <p><strong>Prochaine lecture : chapitre 13 — Les relations intergroupes et les préjugés.</strong></p>
-
+<aside class="notes">
+<p>Cours 12 le 8 décembre; appréciations d’enseignement maintenues. Le chapitre 12 reste facultatif. Indiquer le guide d’étude de l’examen 3 comme repère cumulatif. Après la séance, ajuster le périmètre selon la matière réellement présentée. Ne pas ajouter de promesse de répartition des développements par cours.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 
 
 </section>
@@ -1658,7 +2548,7 @@ Tendance initiale → échanges surtout dans ce sens → position plus extrême.
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Menu des diapositives"},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -1913,7 +2803,8 @@ Tendance initiale → échanges surtout dans ce sens → position plus extrême.
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -1922,8 +2813,69 @@ Tendance initiale → échanges surtout dans ce sens → position plus extrême.
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -1937,6 +2889,7 @@ Tendance initiale → échanges surtout dans ce sens → position plus extrême.
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;
