@@ -1,0 +1,828 @@
+---
+search: false
+include-in-header:
+  text: |
+    <meta name="robots" content="noindex">
+title: "Psychologie sociale"
+subtitle: "Cours 10 — L’influence sociale et le conformisme"
+author: "Rémi Thériault"
+institute: "UQAR — PSY1703-04"
+date: 2026-12-01
+date-format: "[1er] MMMM YYYY"
+lang: fr-CA
+title-image: "https://media1.ledevoir.com/images_galerie/originale_3037982_2269274/image.jpg"
+title-image-alt: "Vue aérienne de la foule formant un arbre humain au parc Jeanne-Mance à Montréal, le 22 avril 2012."
+title-image-position: "50% 50%"
+title-image-fit: contain
+title-image-source: "https://media1.ledevoir.com/images_galerie/originale_3037982_2269274/image.jpg"
+title-image-credit: "Jour de la Terre, Montréal · 22 avril 2012 · Jacques Nadeau, Le Devoir"
+format:
+  revealjs:
+    theme: [simple, ../../_themes/slides.scss]
+    css: [../../_themes/title-photo.css, assets/cours10.css]
+    template-partials: [../../_templates/title-slide.html]
+    title-slide-attributes:
+      class: image-title
+    slide-number: c/t
+    show-slide-number: all
+    transition: fade
+    background-transition: fade
+    center: false
+    width: 1600
+    height: 900
+    margin: 0.08
+    navigation-mode: linear
+    controls: true
+    progress: true
+    history: true
+    hash: true
+    menu: true
+    overview: true
+    footer: "PSY1703 — Psychologie sociale · Automne 2026"
+    embed-resources: false
+pagetitle: "Cours 10 — L’influence sociale et le conformisme"
+description: "Diapositives — Cours 10 — L’influence sociale et le conformisme · PSY1703, psychologie sociale · UQAR."
+open-graph:
+  title: "PSY1703 — Psychologie sociale — Cours 10 — L’influence sociale et le conformisme"
+  description: "Diapositives — Cours 10 — L’influence sociale et le conformisme · PSY1703, psychologie sociale · UQAR."
+  site-name: "PSY1703 — Psychologie sociale"
+  image: "https://media1.ledevoir.com/images_galerie/originale_3037982_2269274/image.jpg"
+  image-alt: "Vue aérienne de la foule formant un arbre humain au parc Jeanne-Mance à Montréal, le 22 avril 2012."
+twitter-card:
+  title: "PSY1703 — Psychologie sociale — Cours 10 — L’influence sociale et le conformisme"
+  description: "Diapositives — Cours 10 — L’influence sociale et le conformisme · PSY1703, psychologie sociale · UQAR."
+  image: "https://media1.ledevoir.com/images_galerie/originale_3037982_2269274/image.jpg"
+  image-alt: "Vue aérienne de la foule formant un arbre humain au parc Jeanne-Mance à Montréal, le 22 avril 2012."
+  card-style: summary_large_image
+---
+
+## Quiz de lecture 8 — 1,25 %
+
+**Cours 9 et chapitre 10 · 8 questions · 10 minutes · Travail individuel**
+
+{{< include ../_minuterie.qmd >}}
+
+{{< include _connexion-quiz.qmd >}}
+
+::: {.notes}
+Vérifier la connexion et l’identification UQAR avant de lancer dix minutes. Le QR fourni mène à JHJJMBZ. Vérifier la connexion institutionnelle avant la séance. Les questions évaluées et leur clé restent dans Box, jamais dans les notes Reveal. Huit meilleurs quiz sur neuf : 10 %.
+:::
+
+## Quiz et examen — quoi préparer?
+
+**Quiz 9 · 8 décembre · 1,25 %**
+
+Cours 10 et chapitre 11.
+
+8 questions · 10 minutes · Les **8 meilleurs quiz sur 9 : 10 %**.
+
+**Examen 3 · 15 décembre · 35 % · 120 minutes maximum**
+
+Cours **9, 10 et 12** · Chapitres **10, 11 et 13**.
+
+32 QCM + 8 réponses courtes · 56 points · **50 % cours / 50 % manuel**.
+
+Cours 11 annulé · Chapitre 12 facultatif, hors des lectures évaluées.
+
+::: {.notes}
+Rappeler que le quiz terminé portait sur l’aide. La polarisation est de la matière du cours; le chapitre 12 ne devient pas obligatoire. Pour l’examen : carte étudiante, matériel d’écriture et identifiant UQAR. Mesures individuelles confirmées applicables.
+:::
+
+## Plan de la séance
+
+1. **Le conformisme et les influences du groupe**
+2. **L’acquiescement et les demandes successives**
+3. **L’obéissance et la polarisation de groupe**
+
+**Pour commencer :** qu’est-ce qui nous fait suivre les autres?
+
+::: {.notes}
+Partir de situations fictives, sans demander de confidences. Nous pouvons discuter d’un cas plutôt que raconter une expérience personnelle. Les concepts serviront à lire une pression et à organiser une décision en équipe. Les questions de compréhension peuvent être posées en classe ou au forum Moodle du cours.
+:::
+
+## L’influence des pairs {#ouverture}
+
+Mariane tient à l’image qu’elle projette devant Mathieu.
+
+**Avant l’extrait** — Que pourrait-elle changer dans son apparence pour faire bonne impression?
+
+**Pendant** — Repérez ce qu’elle change et les indices qui permettraient de comprendre son choix.
+
+::: {.notes}
+Recueillir une prédiction sans demander de récit personnel. Dans le résumé de l’épisode, Mariane tient à l’image qu’elle projette à l’école et à l’attention de Mathieu. Donner ce contexte avant de lancer le passage. Demander de distinguer ce qu’on voit à l’écran du motif que l’on propose.
+:::
+
+## L’influence des pairs dans Ramdam {#ramdam-influence}
+
+```{=html}
+<iframe id="ramdam-influence-player" width="1450" height="540" src="https://www.youtube.com/embed/nKnpox67Ytc?rel=0&amp;start=5&amp;end=55" title="Ramdam — Une gang de malades" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<div style="margin-top:12px">
+<button type="button" onclick="document.getElementById('ramdam-influence-player').src='https://www.youtube.com/embed/nKnpox67Ytc?rel=0&amp;start=5&amp;end=55&amp;autoplay=1'" style="font:inherit;font-size:26px;padding:8px 18px;cursor:pointer">Rejouer</button>
+</div>
+```
+
+::: {.credit}
+Ramdam · saison 1, épisode 14 · *Une gang de malades* · 0:05–0:55 · [Ouvrir la vidéo](https://www.youtube.com/watch?v=nKnpox67Ytc&t=5s).
+:::
+
+::: {.notes}
+Montrer de 0:05 à 0:55. Dans YouTube, arrêter manuellement à 0:55. On voit Mariane en noir changer son maquillage, puis être vue dans cette tenue. Demander ce que l’extrait permet d’observer, puis ce qu’il faudrait lui demander pour distinguer un gout personnel de l’approbation qu’elle anticipe. Transfert : dans une équipe ou un stage, quel indice montrerait que des personnes modifient leur façon d’agir pour être acceptées? Si le lecteur ne démarre pas, décrire le geste et reprendre la question. Annoncer que les situations du comité de vente qui suivent sont inventées.
+:::
+
+## L’entraide {#lentraide}
+
+```{=html}
+<iframe id="ramdam-entraide" width="1450" height="540" src="https://www.youtube.com/embed/tATPusr2qtU?start=0&amp;end=91&amp;rel=0" title="Ramdam — Surprise, surprise… : l’entraide" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>
+<div style="margin-top:12px">
+<button type="button" onclick="document.getElementById('ramdam-entraide').src='https://www.youtube.com/embed/tATPusr2qtU?start=0&amp;end=91&amp;autoplay=1&amp;rel=0'" style="font:inherit;font-size:26px;padding:8px 18px;cursor:pointer">Rejouer</button>
+</div>
+```
+
+::: {.credit}
+Ramdam · saison 1, épisode 39 · *Surprise, surprise…* · 0:18–1:27 · [Ouvrir la vidéo](https://www.youtube.com/watch?v=tATPusr2qtU&t=18s).
+:::
+
+::: {.notes}
+Avant de lancer : « Sélina veut vendre des copies de l’album de l’école et verser la moitié des recettes au comité qui finance la classe-neige, une sortie scolaire d’hiver. Elle a de la difficulté à graver le disque. Que pourrait faire Manolo pour l’aider? » Recueillir une ou deux prédictions. Pendant la scène, repérer ce qu’il offre de faire et comment Sélina réagit. Après : il vérifie le branchement et propose de graver les CD. Sélina accepte de lui confier le travail. Décrire l’offre avant de discuter de ses motivations. Que faudrait-il entendre ou observer pour savoir ce qui l’amène à aider? Distinguer l’offre montrée de la suite de l’épisode. Transfert : « Dans un travail d’équipe, comment vérifier si la personne veut qu’on lui montre la marche à suivre, qu’on le fasse ensemble ou qu’on prenne la tâche en charge? » Si le lecteur ne démarre pas, ouvrir le lien à 0:18 ou raconter l’offre et la réponse de Sélina.
+:::
+
+
+## L’influence sociale
+
+L’**influence sociale** est un changement de jugement, d’opinion ou de comportement lié à autrui, présent ou imaginé.
+
+<div class="mecanisme">Autrui devient un repère → je réévalue ce que je pense ou fais → ma réponse peut changer.</div>
+
+Mariane anticipe le regard de Mathieu même lorsqu’il est absent.
+
+::: {.notes}
+Faire préciser le repère social dans le cas : ce qu’elle croit que Mathieu apprécie. L’influence peut aider à apprendre une règle utile ou conduire à écarter un jugement personnel. Manuel p. 331–332 et glossaire p. 443; formulations pédagogiques originales. Le conformisme peut concerner l’influence d’une personne ou d’un groupe, réel ou imaginé.
+:::
+
+## Le conformisme, l’acquiescement et l’obéissance
+
+| Processus | Définition courte | Même activité scolaire |
+|---|---|---|
+| **Conformisme** | Modifier sa réponse sous l’influence d’une personne ou d’un groupe. | Mariane vote comme les autres sans demande. |
+| **Acquiescement** | Modifier sa conduite en réponse à une demande. | Simon lui demande de tenir un kiosque; elle accepte. |
+| **Obéissance** | Modifier sa conduite en réponse à un ordre d’une autorité. | La responsable lui ordonne de fermer le kiosque. |
+
+::: {.notes}
+Manuel p. 331–332 et figure 11.1; définitions reformulées. Le changement s’explique ici par trois déclencheurs distincts : groupe, demande, ordre. Faire repérer ce déclencheur avant de nommer le concept. Une personne peut obéir sans partager l’opinion de l’autorité; un accord de conduite ne prouve pas un accord privé.
+:::
+
+## Le conformisme et les réponses au groupe
+
+| Notion | Définition courte | Mariane et le choix de couleur |
+|---|---|---|
+| **Uniformité** | Réponses semblables, sans pression nécessaire. | Elle aimait déjà le noir, comme les autres. |
+| **Conformisme** | Réponse modifiée sous l’influence d’autrui. | Elle passe du bleu au noir après le vote du groupe. |
+| **Indépendance** | Maintien de ses idées malgré la pression. | Elle garde le bleu et explique sa préférence. |
+| **Anticonformisme** | Opposition systématique à la position du groupe. | Elle choisit le bleu parce que les autres veulent le noir. |
+| **Déviance** | Écart aux règles admises dans le groupe. | Elle vend malgré la règle de fermeture à 16 h. |
+
+::: {.notes}
+Manuel p. 332–333; glossaire p. 437, 440, 443 et 449. Faire distinguer « même réponse » et « réponse changée à cause des autres ». La ressemblance seule n’établit pas le conformisme. L’indépendance s’appuie sur son propre jugement; dans l’anticonformisme, la réponse du groupe continue de dicter le choix, mais à l’inverse. La déviance décrit ici un écart à une règle; elle ne dit pas à elle seule ce qui l’a motivé. Traiter deux contrastes à l’oral plutôt que lire chaque case. Revenir à la fermeture du kiosque pour distinguer le déclencheur et le résultat.
+:::
+
+## L’influence normative et informationnelle
+
+| Influence | Ce que l’on cherche | Mariane dans le comité |
+|---|---|---|
+| **Normative** | Être accepté, éviter la désapprobation. | Elle vote pour les chandails noirs pour éviter les moqueries. |
+| **Informationnelle** | Trouver une réponse juste à partir d’autrui. | Elle suit Simon parce qu’il connait les contraintes de l’imprimeur. |
+
+**Approbation attendue → suivre le groupe** · **Incertitude → se fier à autrui**
+
+::: {.notes}
+Demander pourquoi le même vote peut avoir deux motifs. Le détail décisif est la raison exprimée : peur des moqueries ou confiance dans une information. Ces mécanismes peuvent coexister. Repère : Deutsch et Gerard, 1955, doi:10.1037/h0046408. Transfert : en stage, demander une explication factuelle plutôt que se fier seulement à l’unanimité.
+:::
+
+## Le conformisme public et privé
+
+**Conformisme public :** afficher une réponse conforme sans être convaincu intérieurement.
+
+**Conformisme privé :** changer personnellement d’opinion après avoir entendu autrui.
+
+:::: {.columns}
+::: {.column width="67%"}
+Mariane dit « noir » au vote, puis choisit encore « bleu » dans un vote individuel confidentiel.
+
+**Son vote public change. Sa préférence privée reste la même.**
+:::
+::: {.column width="33%"}
+![](assets/meme-deux-boutons.jpg){fig-alt="Mème Deux boutons : un personnage hésite devant deux boutons." height="325"}
+
+::: {.credit}
+Dire « noir » devant le groupe ou dire « bleu »? · [Two Buttons](https://imgflip.com/meme/Two-Buttons)
+:::
+:::
+::::
+
+::: {.notes}
+Manuel p. 334; glossaire p. 439. La confidentialité est un détail du cas. Contraster avec une Mariane qui choisit ensuite le noir même seule parce que les raisons techniques l’ont convaincue. Demander quelle observation départage les deux réponses. Les influences normative et informationnelle peuvent coexister : ne pas confondre un mécanisme et le caractère public ou privé de la réponse.
+:::
+
+## L’acquiescement, l’identification et l’intériorisation
+
+| Forme de conformisme | Mécanisme | Mariane porte le chandail du comité… |
+|---|---|---|
+| **Acquiescement** | Obtenir une récompense ou éviter une sanction. | pour éviter les remarques; seule, elle l’enlève. |
+| **Identification** | Ressembler à une personne ou à un groupe valorisé. | pour ressembler à la responsable qu’elle admire. |
+| **Intériorisation** | Intégrer une position compatible avec ses valeurs. | parce qu’elle adhère à l’objectif de solidarité. |
+
+**Même conduite visible, raisons et persistance différentes.**
+
+::: {.notes}
+Manuel p. 334–335; glossaire p. 443. Chez Kelman, « acquiescement » désigne ici une acceptation publique liée à ses conséquences. Plus loin, le même terme désigne la réponse à une demande explicite : annoncer cette différence de contexte. Identification : le changement dépend de la relation valorisée; intériorisation : il s’intègre aux valeurs de la personne et peut persister sans la source. L’intériorisation est la forme la plus stable dans ce modèle; ne pas présenter les trois formes comme trois étapes obligatoires. Demander ce qui arriverait si la responsable quittait le comité.
+:::
+
+## La formation d’une norme — L’étude de Sherif
+
+Dans l’obscurité, un point lumineux fixe **semble bouger** : c’est l’**effet autocinétique**.
+
+Les personnes estiment son déplacement, d’abord seules, puis en groupe, puis seules à nouveau.
+
+<div class="mecanisme">Estimations différentes → convergence en groupe → repère conservé ensuite.</div>
+
+La **normalisation** est la formation d’un repère commun par convergence des jugements.
+
+::: {.notes}
+Manuel p. 332–334; résumé p. 356; effet autocinétique au glossaire p. 441. Le stimulus est fixe, l’impression de mouvement est réelle pour la personne. Le groupe n’a pas de réponse évidente à vérifier. Faire prédire si les estimations vont rester dispersées ou se rapprocher; donner ensuite le profil observé, sans nombres inventés. Le retour à une estimation individuelle montre que la norme de groupe peut rester le repère. Contraster avec Asch : une réponse perceptive claire y entre en conflit avec la majorité. Transfert : dans un nouveau stage, les conduites des collègues peuvent servir de repère quand la règle n’est pas encore connue.
+:::
+
+## Le jugement des lignes {#asch-prediction}
+
+**Individuellement** — Quelle ligne a la même longueur que la cible?
+
+<div class="c10-lines" role="img" aria-label="Une ligne cible. A est plus courte, B a la même longueur, C est plus longue.">
+  <div><span class="c10-mark c10-target"></span>Cible</div>
+  <div><span class="c10-mark c10-a"></span>A</div>
+  <div><span class="c10-mark c10-target"></span>B</div>
+  <div><span class="c10-mark c10-c"></span>C</div>
+</div>
+
+Dans l’expérience, les étudiants répondent à voix haute, chacun leur tour.
+
+Les autres personnes ont reçu la consigne de donner ensemble une mauvaise réponse. La personne étudiée l’ignore.
+
+**Prédiction :** que change cette majorité unanime dans une tâche pourtant simple?
+
+::: {.notes}
+Laisser choisir A, B ou C individuellement. Réponse B. Annoncer qu’une majorité fictive répondrait C dans cet exemple, puis demander ce qui rendrait le désaccord plus difficile à exprimer à voix haute. Faire choisir mentalement « presque aucun changement », « davantage d’erreurs » ou « erreurs presque systématiques ». Fermer les prédictions avant le résultat. Situer la mesure : proportion de réponses erronées aux essais où la majorité se trompe, pas proportion de personnes entièrement conformistes. Source primaire : Asch, 1955, Opinions and Social Pressure, p. 31–35.
+:::
+
+## Le conformisme dans l’expérience d’Asch
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/Otr4Lfh5Qm8?rel=0" title="L’expérience de conformisme d’Asch" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+Sprouts Deutschland · Présentation de l’expérience en allemand · [Ouvrir la vidéo](https://www.youtube.com/watch?v=Otr4Lfh5Qm8).
+:::
+
+::: {.notes}
+Vidéo candidate repérée en ligne; vérifier lecture, durée et sous-titres avant la séance. Repli immédiatement utilisable : raconter le protocole de la diapo précédente et passer à la figure. Demander de repérer la réponse publique et l’unanimité. La vidéo sert à se représenter la situation; la source des résultats est l’article d’Asch, pas cette présentation.
+:::
+
+## Le conformisme et la majorité unanime
+
+![](assets/asch-resultats.svg){fig-alt="Dans l’étude d’Asch, moins d’une réponse sur cent est erronée sans pression, contre 36,8 % aux essais critiques avec majorité unanime." height="560"}
+
+::: {.credit}
+Résultats redessinés en R · [Asch (1955)](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf) · Valeurs exactes non à mémoriser.
+:::
+
+::: {.notes}
+Comparer aux prédictions. L’unanimité peut déplacer une réponse même quand la tâche est simple. La plupart des réponses demeurent correctes; le résultat ne signifie pas que tout le monde suit toujours. Lire l’unité : réponses aux essais critiques. Le repère sans pression est présenté comme une borne inférieure à 1 %, pas comme une valeur exacte connue.
+:::
+
+## L’unanimité et la taille de la majorité
+
+**Unanimité brisée → plus facile de donner une réponse différente.**
+
+**Taille de la majorité :** l’augmentation de la pression n’est pas proportionnelle au nombre de personnes.
+
+Dans le comité, Simon exprime un désaccord avant le vote de Mariane : elle n’est plus seule à s’écarter du groupe.
+
+::: {.notes}
+Asch, 1955 : un partenaire qui rompt l’unanimité réduit les réponses conformes; les gains liés à la taille se stabilisent rapidement. Manuel p. 335–338, figure 11.3, sans réutilisation de son image. La présence d’un allié réduit le conformisme même lorsque son désaccord n’est pas identique au nôtre. Transfert : inviter des avis indépendants avant d’afficher un consensus. Ne pas présenter un nombre de personnes comme une loi universelle.
+:::
+
+## Les normes descriptives et injonctives
+
+Une **norme descriptive** indique ce que les autres font.
+
+Une **norme injonctive** indique ce que les autres approuvent ou attendent.
+
+| Au comité | Type de repère |
+|---|---|
+| « La plupart arrivent dix minutes en retard. » | Conduite observée |
+| « Nous tenons à commencer à l’heure. » | Attente exprimée |
+
+**Une norme devient plus influente quand la situation la rend saillante.**
+
+::: {.notes}
+Manuel p. 335–338 et 344–345. Saillance : la norme est mise au premier plan de l’attention. Dans l’étude des déchets, voir quelqu’un jeter un déchet peut signaler ce qui se fait; voir quelqu’un ramasser peut rappeler ce qui est approuvé. Faire expliquer pourquoi « tout le monde est en retard » peut normaliser ce retard. Les normes ne sont pas seulement injonctives : une conduite observée peut informer sans approbation. Lecture : culture d’adhésion aux normes, confiance en soi, besoin d’affiliation, autoritarisme et contexte des comparaisons selon le sexe; aucune règle générale hommes/femmes à inférer. Transfert : rendre visible une pratique utile et l’attente qui l’accompagne.
+:::
+
+## L’influence de la minorité
+
+L’**influence minoritaire** est un changement de jugement suscité par une position défendue par une minorité.
+
+**Cohérence du point de vue + ouverture dans la discussion → examen des arguments.**
+
+Sélina défend une impression réutilisable pour le kiosque. Elle garde le même objectif, explique ses raisons et accepte de discuter des modalités.
+
+**Être cohérent ne signifie pas refuser toute discussion.**
+
+::: {.notes}
+Manuel p. 339–340; glossaire p. 440 et 443. Définir conversion : adoption parfois progressive et privée d’un point de vue minoritaire. Faire distinguer constance du principe et rigidité des moyens. Le chapitre souligne aussi la confiance, l’accord sur d’autres questions et le contexte de crédibilité; ces nuances font partie de la lecture. Le cas est une application inventée, pas un résultat de recherche. Transfert : proposer une autre procédure au travail en expliquant une raison stable, puis en discutant de sa mise en œuvre.
+:::
+
+## L’influence minoritaire — L’étude des diapositives
+
+Des personnes jugent la couleur de diapositives bleues.
+
+Deux membres de l’équipe de recherche répondent systématiquement « vert », ou alternent leurs réponses.
+
+**Prédiction :** quelle minorité pourrait davantage déplacer les réponses?
+
+::: {.fragment}
+**Résultat :** la minorité cohérente produit davantage de réponses « vert ». Les changements peuvent aussi se manifester ensuite en privé.
+:::
+
+::: {.notes}
+Manuel p. 339–340. Recueillir la prédiction, puis avancer pour révéler le fragment de résultat. Le résultat central compare une minorité cohérente, une minorité incohérente et une situation témoin. Le test individuel ultérieur de nuances bleu–vert révèle un déplacement qui n’apparait pas toujours dans la réponse publique immédiate. Débreffer : un faible accord public ne suffit pas à conclure à une absence d’influence. Ne pas demander les pourcentages, le nombre de diapositives ou les noms. Distinguer le jugement des couleurs de l’étude des lignes d’Asch.
+:::
+
+## Connectez-vous à Wooclap {#ronde-1}
+
+{{< include _reconnexion.qmd >}}
+
+**Ronde 1 — Le groupe comme repère**
+
+[Reprendre à la pause](#pause-1){.btn .btn-primary}
+
+::: {.notes}
+Trois questions, environ huit minutes avec débreffage. Réponses et explications dans les archives suivantes. Le lien saute uniquement les questions de consultation. Si l’évènement n’est pas prêt, lire les trois QCM et recueillir des choix individuels sur papier.
+:::
+
+## R1-Q1 — Mariane choisit les chandails noirs pour éviter les moqueries du comité. Quel mécanisme explique ce choix?
+
+**A.** Influence informationnelle
+
+**B.** Influence normative
+
+**C.** Obéissance
+
+**D.** Polarisation de groupe
+
+::: {.notes}
+Bonne réponse : B. La conséquence sociale anticipée est le rejet, sans ordre ni argument technique. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.
+:::
+
+## R1-Q2 — Simon ignore quel papier convient à l’affiche. Il suit l’avis de Sélina, qui a testé les papiers sur l’imprimante. Quel mécanisme explique son choix?
+
+**A.** Influence normative
+
+**B.** Obéissance
+
+**C.** Influence informationnelle
+
+**D.** Porte-au-nez
+
+::: {.notes}
+Bonne réponse : C. Simon utilise une information jugée pertinente pour résoudre son incertitude. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.
+:::
+
+## R1-Q3 — Dans une tâche de jugement, une personne donne une réponse différente de la majorité avant le tour de Mariane. Quel facteur vient de changer?
+
+**A.** L’unanimité du groupe
+
+**B.** La taille de la demande
+
+**C.** La présence d’un ordre
+
+**D.** Le cout caché
+
+::: {.notes}
+Bonne réponse : A. Le groupe n’apparait plus unanime; la taille totale peut rester identique. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.
+:::
+
+## Pause — 10 minutes {#pause-1}
+
+**10 minutes**
+
+{{< include ../_minuterie.qmd >}}
+
+Proposez une chanson ou une photo de votre animal de compagnie.
+
+{{< include _reconnexion.qmd >}}
+
+::: {.notes}
+Annoncer oralement l’heure de retour. Dans Wooclap : question ouverte, réponses multiples, J’aime et images activés, dix minutes, modération désactivée. Vérifier le contenu avant projection. Tirage indépendant habituel. Le minuteur local reste utilisable sans Wooclap. Au retour, donner les consignes de l’atelier puis lancer ses dix minutes actives.
+:::
+
+## Atelier — Distinguer les pressions {#atelier-consignes}
+
+**Équipes de trois ou quatre · Une personne porte-parole**
+
+Le comité prépare une vente de chandails.
+
+**A.** Mariane préfère le bleu. Après les moqueries du groupe, elle vote noir.
+
+**B.** Simon demande à Sélina de coller une affiche. Elle accepte. Le lendemain, il lui demande de tenir le kiosque tout l’après-midi.
+
+**C.** La responsable ordonne à Mathieu de fermer le kiosque à 16 h. Il le ferme malgré son désaccord.
+
+::: {.notes}
+Trois minutes de consignes avec la diapo suivante. Les réponses de B sont volontairement diagnostiquées d’abord au niveau général « acquiescement » : la technique sera nommée après le débreffage. Les trois catégories générales ont été définies avant la pause. Accommodement de proximité; ne pas imposer de récit personnel. Vérifier que chacun comprend qu’il faut analyser les cas, et non envoyer un message aux personnages.
+:::
+
+## Atelier — Les productions attendues {#atelier-travail}
+
+**Dix minutes de travail après les consignes**
+
+{{< include ../_minuterie.qmd >}}
+
+1. **Cas A, B et C.** Pour chacun, nommez la forme d’influence et relevez l’indice qui vous a guidés.
+2. **Cas A seulement.** Changez un détail pour que Mariane choisisse le noir parce qu’elle apprend quelque chose d’utile.
+3. **En équipe.** Proposez une façon de recueillir les avis avant une décision. Dites ce que ce geste changerait.
+
+**Au partage**, la personne porte-parole lit le détail modifié et explique pourquoi il change le choix de Mariane.
+
+::: {.notes}
+Lancer le minuteur seulement quand les questions de consigne sont réglées. Dix minutes pleines, sans débreffage anticipé. À cinq minutes, inviter à passer aux productions 2 et 3. Vérifier que chaque équipe sait quoi modifier dans le cas A et prépare une phrase pour expliquer le changement. Pour le partage, demander à la personne porte-parole de lire seulement le détail modifié et d’expliquer son effet.
+:::
+
+## Atelier — Débreffage et transfert {#atelier-debreffage}
+
+| Cas | Diagnostic | Indice décisif |
+|---|---|---|
+| A | Conformisme; influence normative | Éviter les moqueries du groupe |
+| B | Acquiescement | Accepter les demandes de Simon |
+| C | Obéissance | Suivre l’ordre de la responsable |
+
+**Variante A :** Mariane choisit le noir après que le groupe lui montre qu’il reste lisible sur le tissu choisi.
+
+**Transfert :** écrire un avis individuel avant le tour de table.
+
+::: {.notes}
+Après les dix minutes, recueillir deux variantes de A avant de projeter cette diapo. Demander à chaque personne porte-parole de lire le détail modifié et d’expliquer son effet. Pendant les neuf minutes de partage et de débreffage, compléter le diagnostic des trois cas et discuter d’une action de transfert. Pourquoi l’écriture avant la discussion? Elle conserve un premier jugement indépendant avant l’exposition au consensus. Distinguer cette piste pratique d’une garantie de meilleure décision. Demander comment recueillir aussi les raisons et les informations nouvelles. B prépare le pied dans la porte; ne pas attendre le nom de la technique à l’atelier.
+:::
+
+## L’acquiescement {#acquiescement}
+
+L’**acquiescement** est un changement de comportement en réponse à une demande d’autrui.
+
+**Demande → décision d’accepter → comportement demandé**
+
+Simon demande : « Peux-tu tenir le kiosque pendant une heure? » Sélina accepte.
+
+**Qu’est-ce qui change quand la demande arrive en plusieurs étapes?**
+
+::: {.notes}
+Revenir au cas B. Il n’y a pas besoin d’un ordre, ni d’une préférence partagée pour la vente. Une demande peut être légitime; le concept décrit comment elle obtient une réponse. Les techniques suivantes sont expliquées p. 342–348 et résumées au tableau 11.1 du manuel.
+:::
+
+## L’attention insouciante et les demandes familières
+
+L’**attention insouciante** est un traitement automatique fondé sur des indices familiers plutôt que sur un examen approfondi.
+
+Simon entend une petite demande accompagnée de « parce que… » et accepte avant d’en examiner la raison.
+
+<div class="mecanisme">Indice familier → réponse habituelle → faible examen de la demande.</div>
+
+**Si la demande devient couteuse, la qualité de la raison prend davantage d’importance.**
+
+::: {.notes}
+Manuel p. 341–342; glossaire p. 438. Étude de la photocopieuse : petite demande de passer avant autrui, sans raison, avec une vraie raison ou avec une justification qui répète simplement le but de photocopier. Pour la petite demande, une justification pauvre peut suffire; pour une demande plus importante, ce profil ne tient pas de la même manière. Demander ce que la personne aurait à examiner pour sortir du pilote automatique : cout, priorité et contenu réel de la raison. Le mot « parce que » n’est pas une formule qui fonctionne toujours.
+:::
+
+## Le pied dans la porte et la porte-au-nez
+
+| Technique | Séquence | Exemple au kiosque |
+|---|---|---|
+| **Pied dans la porte** | Petite demande acceptée → demande plus grande | Coller une affiche, puis tenir le kiosque tout l’après-midi. |
+| **Porte-au-nez** | Grande demande refusée → demande réduite | Tenir le kiosque deux jours; après le refus, demander une heure. |
+
+**Engagement initial** · **Concession apparente**
+
+::: {.notes}
+Faire raconter l’ordre des évènements avant de nommer la technique. Pied dans la porte : un premier oui peut engager la personne dans une conduite cohérente. Porte-au-nez : la réduction peut être perçue comme une concession appelant un retour. Ces mécanismes éclairent une probabilité, pas une obligation d’accepter. Source de séquence : tableau 11.1; Freedman et Fraser, 1966, pour l’effet d’une première petite demande acceptée.
+:::
+
+## L’amorçage et « Ce n’est pas tout! »
+
+| Technique | Séquence | Exemple |
+|---|---|---|
+| **Amorçage** | Accord obtenu → révélation de couts cachés | Mathieu accepte « une heure au kiosque », puis apprend qu’il doit aussi acheter le matériel. |
+| **Ce n’est pas tout!** | Offre initiale → amélioration avant la réponse | Un chandail est offert à 20 $; avant la réponse, on ajoute un sac. |
+
+**Accord maintenu malgré le cout** · **Offre perçue comme plus avantageuse**
+
+::: {.notes}
+Le mot amorçage désigne ici une technique d’acquiescement, différente de l’amorçage cognitif étudié auparavant. Pour « Ce n’est pas tout! », le destinataire n’a pas encore refusé : c’est ce qui distingue la séquence de la porte-au-nez. Tableau 11.1 vérifié directement.
+:::
+
+## Les principes de l’acquiescement
+
+| Principe | Définition courte | Dans la vente de chandails |
+|---|---|---|
+| **Réciprocité** | Rendre un avantage ou une concession reçue. | « Il m’a remplacée; je lui dois un service. » |
+| **Appréciation et similarité** | Accepter plus facilement une demande d’une personne appréciée ou semblable. | « Nous avons les mêmes gouts; je lui fais confiance. » |
+| **Preuve sociale** | Prendre la conduite d’autrui comme indication de la réponse appropriée. | « Tous les autres se sont inscrits au kiosque. » |
+
+**Un indice social peut orienter l’accord avant l’examen de la demande.**
+
+::: {.notes}
+Manuel p. 342–345; glossaire p. 437, 446–447. Faire nommer la raison de l’accord dans chaque phrase. Appréciation : sympathie, familiarité, compliments et similarité peuvent compter. Preuve sociale : relier à l’incertitude et aux normes, sans transformer la popularité d’un choix en preuve de sa qualité. Revenir aux variantes du kiosque plutôt qu’ajouter un nouvel exercice. Les réseaux sociaux rendent visibles certains de ces indices : avis, personnes semblables et mentions J’aime. Le chapitre distingue les contextes en ligne et hors ligne; ne pas présumer des effets identiques.
+:::
+
+## La cohérence, l’autorité et la rareté
+
+| Principe | Définition courte | Dans la vente de chandails |
+|---|---|---|
+| **Cohérence et engagement** | Maintenir une conduite compatible avec un accord déjà pris. | « J’ai commencé à aider; je continue. » |
+| **Autorité** | Accorder du poids à une source jugée légitime ou experte. | « La responsable le recommande. » |
+| **Rareté** | Donner de la valeur à ce qui semble peu disponible. | « Il ne reste que deux places. » |
+
+**Revoir le besoin, les raisons et les conditions réelles avant de dire oui.**
+
+::: {.notes}
+Manuel p. 341–342 et 345–348, encadré 11.2 pour l’application des principes. Le principe d’autorité peut intervenir dans une demande sans ordre : l’obéissance étudiée ensuite exige l’ordre d’une autorité. Pour le pied dans la porte, la théorie de la perception de soi explique comment un premier geste libre peut devenir « je suis une personne serviable », puis orienter le geste suivant. Pour l’amorçage, l’accord précède l’annonce des couts cachés : proposer « J’avais accepté ces conditions; avec les nouvelles, je dois revoir ma réponse ». Les techniques ne garantissent pas l’acceptation. Lecture : différences de personnalité dans l’usage des techniques, p. 349, sans diagnostic d’une personne à partir d’un geste.
+:::
+
+## L’obéissance à l’autorité {#obeissance}
+
+L’**obéissance** est un changement de comportement en réponse à l’ordre d’une personne perçue comme une autorité.
+
+<div class="mecanisme">Autorité reconnue → ordre reçu → conduite exécutée, même en présence d’un désaccord.</div>
+
+Au kiosque, la responsable ordonne la fermeture. Mathieu ferme malgré son désaccord.
+
+::: {.notes}
+Source de définition : figure 11.1. Distinguer la légitimité perçue de l’expertise : on peut se fier à un conseil informé sans recevoir d’ordre. Une règle d’organisation peut être utile; la question suivante porte sur une situation où l’ordre entre en conflit avec la réaction de la personne.
+:::
+
+## L’expérience de Milgram — La situation
+
+Des adultes recrutés pour une étude sur l’apprentissage jouent le rôle d’enseignant.
+
+À chaque erreur de l’« élève », l’expérimentateur leur demande d’augmenter un choc électrique annoncé.
+
+L’élève est un membre de l’équipe; les chocs ne lui sont pas réellement administrés. La personne participante ne le sait pas.
+
+**Prédiction :** la plupart iront-ils jusqu’au dernier bouton annoncé?
+
+::: {.notes}
+Recueillir une prédiction individuelle avant le résultat. Mesure : niveau maximal atteint avant le refus de continuer. Ne pas présenter la condition publiée en 1963 comme celle de toutes les variantes : dans cette condition, les coups sur le mur puis le silence constituent les réactions de l’élève. Pas de mise en scène trompeuse en classe. Source : Milgram, 1963, p. 371–378.
+:::
+
+## Les relances de l’autorité chez Milgram {#video-milgram}
+
+**Repérez une relance de l’expérimentateur et la réaction du participant.**
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/mxf7G0WEJ20?rel=0" title="L’expérience de Milgram en deux minutes" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+*Le Jeu de la mort* · France Télévisions et Radio Télévision Suisse · extrait en français, environ 2 min · [Ouvrir la vidéo](https://www.youtube.com/watch?v=mxf7G0WEJ20).
+:::
+
+::: {.notes}
+Après la prédiction, présenter ce montage documentaire sur les travaux de Milgram. Prévenir que le passage montre un participant en détresse et met en scène des chocs simulés. Demander quel signe indique que la personne hésite, puis ce qui se passe quand l’expérimentateur maintient la consigne. Distinguer la poursuite du geste et l’approbation de ce qu’on demande. Garder le résultat de la condition publiée en 1963 pour la diapo suivante. Sans lecture, décrire une hésitation et la relance de l’expérimentateur, puis reprendre la prédiction.
+:::
+
+## L’obéissance dans l’expérience de Milgram
+
+**Dans la condition publiée en 1963 : 26 personnes sur 40 atteignent le dernier bouton annoncé.**
+
+**Ordre maintenu + progression par étapes → poursuite malgré une tension observable.**
+
+D’autres personnes refusent de continuer avant la fin.
+
+::: {.credit}
+[Milgram (1963)](https://doi.org/10.1037/h0040525) · Nombres exacts non à mémoriser.
+:::
+
+::: {.notes}
+Comparer à la prédiction. Le résultat mesure une conduite dans cette situation, pas l’adhésion privée à l’ordre ni un trait immuable. Le malaise observé ne garantit pas l’arrêt. Faire distinguer obéir et approuver. En contexte professionnel : un désaccord ressenti doit devenir une parole ou une action observable pour interrompre une procédure.
+:::
+
+## Les conditions qui modulent l’obéissance
+
+| Modification de la situation | Profil observé dans les variantes |
+|---|---|
+| Autorité plus éloignée | Moins d’obéissance |
+| Victime plus proche | Moins d’obéissance |
+| Des pairs refusent de poursuivre | Moins d’obéissance |
+
+**Voir la conséquence et voir un refus possible changent la situation.**
+
+::: {.notes}
+Tableau 11.2 et figure 11.5 du manuel consultés directement. Décrire les comparaisons sans faire apprendre les pourcentages. Demander quelle modification correspond à un soutien au désaccord dans une équipe. Ne pas mélanger cette liste de variantes avec la condition 1963 présentée avant. Distinguer proximité de la victime et proximité de l’autorité.
+:::
+
+## Les mécanismes de l’obéissance
+
+| Dans la situation | Ce que cela peut changer |
+|---|---|
+| Commencer par une action légère, puis augmenter | Chaque étape ressemble à la précédente. |
+| Suivre les directives d’une autorité reconnue | La responsabilité semble appartenir à l’autorité. |
+| Voir peu les conséquences pour autrui | Il devient plus facile de continuer. |
+| Agir sans prendre de recul | Les options de refus sont moins examinées. |
+
+**Un désaccord ressenti doit devenir un geste pour interrompre l’action.**
+
+::: {.notes}
+Manuel p. 353–354. Les quatre repères du chapitre sont l’intégration de la tâche dans une séquence progressive, l’information normative, la possibilité de nier ou déplacer la responsabilité et la possibilité de réfléchir. Faire le lien avec le pied dans la porte sans dire que ce mécanisme explique seul les résultats. Les répliques et variantes sont abordées p. 354–356, dont l’arrêt à 150 V dans certaines reprises : ne pas appeler ce résultat une obéissance au voltage maximal original. Le chapitre examine aussi des corrélats de personnalité; ils ne remplacent pas l’analyse des conditions. Transfert au cas suivant : quelle étape de vérification rend l’arrêt concret?
+:::
+
+## La prison de Stanford et les consignes aux gardiens {#video-stanford}
+
+**Les chercheurs ont donné des consignes aux gardiens. Cela complique l’interprétation de l’effet du rôle.**
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/dxTwjZTaRn8?rel=0" title="Retour sur l’expérience de la prison de Stanford" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+*Découverte* · Radio-Canada · en français, 3 min 32 s · [Ouvrir la vidéo](https://www.youtube.com/watch?v=dxTwjZTaRn8).
+:::
+
+::: {.notes}
+Complément d’animation. Avant l’extrait : si les gardiens sont encouragés à agir durement, que pourrions-nous attribuer au rôle et que pourrions-nous attribuer aux consignes? Inviter à repérer le rôle des chercheurs pendant le reportage. Au débreffage, distinguer le rôle attribué de la conduite demandée ou encouragée. Les consignes rendent difficile d’isoler l’effet du rôle. Faire proposer une comparaison où les gardiens reçoivent des consignes différentes, toutes choses égales par ailleurs. En stage, observer aussi les attentes transmises par les responsables avant d’attribuer une conduite au rôle de travail. Si le temps est court, garder le lien disponible et expliciter la distinction en une phrase. Source : [analyse des archives par Le Texier](https://doi.org/10.1037/amp0000401).
+:::
+
+## L’autorité et la possibilité de s’arrêter
+
+:::: {.columns}
+::: {.column width="63%"}
+**En stage**, la responsable demande à Simon de transmettre un document. Il remarque qu’il contient le dossier d’une autre personne.
+
+1. Nommer l’erreur.
+2. Suspendre l’envoi et demander une vérification.
+3. Consulter la personne de référence si le désaccord persiste.
+:::
+::: {.column width="37%"}
+![](assets/meme-this-is-fine.jpg){fig-alt="Un personnage reste assis devant son café dans une pièce en feu." width="490"}
+
+::: {.credit}
+« On l’envoie quand même? » · [This Is Fine — KC Green](https://imgflip.com/memetemplate/This-Is-Fine)
+:::
+:::
+::::
+
+::: {.notes}
+Application pédagogique, pas une procédure universelle de stage. Faire préciser le comportement qui change : l’envoi est suspendu. Éviter « ajuster sa façon de faire » sans action. Demander comment l’équipe peut rendre les vérifications attendues et le signalement facile. Ne pas conclure que les expériences de Milgram prouvent l’efficacité de cette procédure précise.
+:::
+
+## Pause — 10 minutes {#pause-2}
+
+**10 minutes**
+
+{{< include ../_minuterie.qmd >}}
+
+Proposez une chanson ou une photo de votre animal de compagnie.
+
+{{< include _reconnexion.qmd >}}
+
+::: {.notes}
+Annoncer oralement l’heure de retour. Dans Wooclap : question ouverte, réponses multiples, J’aime et images activés, dix minutes, modération désactivée. Vérifier le contenu avant projection. Tirage indépendant habituel. Le minuteur local reste utilisable sans Wooclap. Au retour : polarisation, puis ronde 2.
+:::
+
+## La polarisation de groupe {#polarisation}
+
+La **polarisation de groupe** est l’accentuation, après discussion, de la tendance initiale des membres.
+
+<div class="mecanisme">Tendance initiale → échanges surtout dans ce sens → position plus extrême.</div>
+
+Le comité veut déjà limiter les dépenses. Après discussion, chacun appuie une limite encore plus stricte.
+
+**Le déplacement peut aller vers la prudence ou vers le risque.**
+
+::: {.notes}
+Manuel p. 384 et glossaire p. 441 relus pour cette sélection 2026 du module groupes; pas nouvelle lecture obligatoire du chapitre 12. Repère primaire : Moscovici, Chatel et Zavalloni, 1968, doi:10.3406/bupsy.1968.9972. La polarisation n’est pas simplement un désaccord entre deux camps. Comparer la position avant et après discussion. Faire contraster avec un compromis plus modéré.
+:::
+
+## Les mécanismes de la polarisation
+
+| Mécanisme | Ce qui se passe dans le comité |
+|---|---|
+| **Arguments persuasifs** | Chacun apporte une nouvelle raison de réduire le budget; les raisons s’accumulent dans le même sens. |
+| **Comparaison sociale** | Les membres constatent que la prudence est valorisée et veulent paraitre au moins aussi prudents que les autres. |
+
+**Informations échangées** + **Position recherchée dans le groupe**
+
+::: {.notes}
+Manuel p. 384 vérifié directement. Deux explications à distinguer : contenu des arguments et position relative aux autres. La comparaison sociale est formulée ici comme un positionnement vers la norme valorisée dans ce groupe. Repères : Burnstein et Vinokur, 1977, article primaire sur l’argumentation; Myers, 1978, Polarizing effects of social comparison. Faire proposer une phrase prononcée dans chaque mécanisme. Éviter de réduire toute polarisation aux réseaux sociaux ou à un algorithme.
+:::
+
+## La discussion et les avis indépendants
+
+**Avant :** chaque membre écrit sa proposition de budget et une raison.
+
+**Pendant :** comparer les raisons; chercher aussi une information qui pourrait modifier la décision.
+
+**Après :** chacun reprend position individuellement et explique ce qui a changé.
+
+**Question de transfert :** quelle étape rend visible un déplacement plutôt qu’un simple accord public?
+
+::: {.notes}
+Réponse : le second jugement individuel comparé au premier rend visible le déplacement. Il faut aussi vérifier le sens de la tendance initiale; accord final ne suffit pas. Proposer le protocole comme outil pratique de réflexion, pas démonstration expérimentale en classe. Pas de collecte de préférences sensibles. Le budget de chandails reste fictif.
+:::
+
+## Connectez-vous à Wooclap {#ronde-2}
+
+{{< include _reconnexion.qmd >}}
+
+**Ronde 2 — Demandes, ordres et discussion**
+
+[Reprendre à la synthèse](#synthese){.btn .btn-primary}
+
+::: {.notes}
+Trois questions et débreffage, huit minutes. Faire expliquer le détail temporel du pied dans la porte, l’ordre de l’autorité et le déplacement vers plus de prudence. Repli papier identique à la ronde 1.
+:::
+
+## R2-Q1 — Simon obtient que Mariane colle une affiche, puis lui demande de tenir le kiosque tout l’après-midi. Quelle technique décrit cette séquence?
+
+**A.** Porte-au-nez
+
+**B.** Amorçage
+
+**C.** Pied dans la porte
+
+**D.** Ce n’est pas tout!
+
+::: {.notes}
+Bonne réponse : C. Une petite demande acceptée précède une demande plus importante. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.
+:::
+
+## R2-Q2 — Une responsable ordonne à Simon de poursuivre la saisie malgré une erreur qu’il vient de signaler. Il continue. Quel processus décrit sa conduite?
+
+**A.** Conformisme
+
+**B.** Obéissance
+
+**C.** Polarisation
+
+**D.** Influence minoritaire
+
+::: {.notes}
+Bonne réponse : B. La conduite répond à un ordre d’une personne en position d’autorité. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.
+:::
+
+## R2-Q3 — Un comité plutôt favorable à limiter les dépenses devient, après discussion, encore plus favorable à cette limitation. Quel phénomène décrit ce changement?
+
+**A.** Normalisation
+
+**B.** Porte-au-nez
+
+**C.** Acquiescement
+
+**D.** Polarisation de groupe
+
+::: {.notes}
+Bonne réponse : D. La tendance initiale est accentuée. Le déplacement peut aller vers la prudence. Faire nommer le détail décisif et expliquer brièvement un distracteur. Archive formative, présentée dans Wooclap pendant la ronde.
+:::
+
+## L’influence sociale — Synthèse {#synthese}
+
+| Situation | Repère pour comprendre |
+|---|---|
+| Suivre les autres | Approbation recherchée ou information jugée utile? |
+| Accepter une demande | Quelle séquence précède l’accord? |
+| Exécuter un ordre | Quelle autorité et quelle possibilité de refus? |
+| Changer après discussion | La tendance initiale est-elle accentuée? |
+
+**En équipe : repérer le déclencheur, le mécanisme et le comportement qui change.**
+
+::: {.notes}
+Demander un transfert au choix : relation, achat, comité ou stage. Une phrase suffit, sans exemple personnel. Reprendre le cas de Mariane : anticiper le regard d’autrui peut changer une réponse avant même une demande. Conclure avec ce que l’on peut observer et ce qui exigerait une information supplémentaire.
+:::
+
+## Quiz et examen — quoi préparer?
+
+**Quiz 9 · 8 décembre · 1,25 %**
+
+Cours 10 et chapitre 11.
+
+8 questions · 10 minutes · Les **8 meilleurs quiz sur 9 : 10 %**.
+
+**Examen 3 · 15 décembre · 35 % · 120 minutes maximum**
+
+Cours **9, 10 et 12** · Chapitres **10, 11 et 13**.
+
+32 QCM + 8 réponses courtes · 56 points · **50 % cours / 50 % manuel**.
+
+Cours 11 annulé · Chapitre 12 facultatif, hors des lectures évaluées.
+
+**Prochaine lecture : chapitre 13 — Les relations intergroupes et les préjugés.**
+
+::: {.notes}
+Cours 12 le 8 décembre; appréciations d’enseignement maintenues. Le chapitre 12 reste facultatif. Indiquer le guide d’étude de l’examen 3 comme repère cumulatif. Après la séance, ajuster le périmètre selon la matière réellement présentée. Ne pas ajouter de promesse de répartition des développements par cours.
+:::

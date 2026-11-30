@@ -1,0 +1,26 @@
+.reveal .mecanisme {background:#edf5f7;border-left:8px solid #007c83;padding:28px 32px;margin:32px 0;font-size:1.05em;line-height:1.4}
+.reveal table td,.reveal table th {padding:14px 18px;vertical-align:top}
+.reveal iframe {border:0;max-width:100%}
+
+.reveal #title-slide.image-title .cover-photo img {
+  object-fit: contain;
+  background: #f2ede3;
+}
+.c10-lines {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 95px;
+  margin: 0 0 24px;
+}
+.c10-lines div { text-align: center; }
+.c10-mark {
+  display: block;
+  width: 7px;
+  margin: 0 auto 10px;
+  background: #123b5d;
+}
+.c10-lines div:first-child { margin-right: 50px; }
+.c10-target { height: 145px; }
+.c10-a { height: 110px; }
+.c10-c { height: 180px; }

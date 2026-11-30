@@ -1,0 +1,12 @@
+::: {.columns}
+::: {.column width="58%"}
+Scannez le **code QR**, ou ouvrez [Wooclap](https://app.wooclap.com/JHJJMBZ){target="_blank" rel="noopener noreferrer"}.
+
+**Code de l’évènement : JHJJMBZ**
+
+Utilisez votre identifiant UQAR selon les consignes.
+:::
+::: {.column width="42%"}
+[![](assets/qr-quiz08.png){fig-alt="Code QR Wooclap JHJJMBZ pour le quiz 8" width="380"}](https://app.wooclap.com/JHJJMBZ){target="_blank" rel="noopener noreferrer"}
+:::
+:::
