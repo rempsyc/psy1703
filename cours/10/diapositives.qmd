@@ -974,7 +974,7 @@ Faire repérer le point bleu et le point rouge du chapitre 6, Breaking Open the 
 
 **Ronde 2 — Demandes, ordres et discussion**
 
-[Reprendre à la synthèse](#synthese){.btn .btn-primary}
+[Voir les rappels sur le quiz et l’examen](#rappels-fin){.btn .btn-primary}
 
 ::: {.notes}
 Trois questions et débreffage, huit minutes. Faire expliquer le détail temporel du pied dans la porte, l’ordre de l’autorité et l’augmentation de la méfiance entre les deux groupes d’élèves. Repli papier identique à la ronde 1.
@@ -1022,22 +1022,7 @@ Bonne réponse : B. La conduite répond à un ordre d’une personne en position
 Bonne réponse : D. Après le débat, les avis sur la retenue restent stables et la méfiance envers l’autre groupe augmente. Faire relever ce qui a changé et demander ce qu’il faudrait observer pour parler de polarisation idéologique. Archive formative, présentée dans Wooclap pendant la ronde.
 :::
 
-## L’influence sociale — Synthèse {#synthese}
-
-| Situation | Repère pour comprendre |
-|---|---|
-| Suivre les autres | Approbation recherchée ou information jugée utile? |
-| Accepter une demande | Quelle séquence précède l’accord? |
-| Exécuter un ordre | Quelle autorité et quelle possibilité de refus? |
-| Changer après discussion | La tendance initiale est-elle accentuée? |
-
-**En équipe : repérer le déclencheur, le mécanisme et le comportement qui change.**
-
-::: {.notes}
-Demander un transfert au choix : relation, achat, comité ou stage. Une phrase suffit, sans exemple personnel. Revenir à Pénélope : une même réponse publique peut découler de la réaction des pairs, d’une demande ou d’un ordre, selon la situation. Conclure avec ce que l’on peut observer et ce qui exigerait une information supplémentaire.
-:::
-
-## Quiz et examen — quoi préparer?
+## Quiz et examen — quoi préparer? {#rappels-fin}
 
 **Quiz 9 · 8 décembre · 1,25 %**
 
