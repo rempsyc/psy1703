@@ -2,7 +2,7 @@
 title: "Psychologie sociale"
 subtitle: "Cours 3 — Le soi"
 author: "Rémi Thériault"
-institute: "UQAR — PSY1703-04"
+institute: "UQAR — PSY1703"
 date: 2026-09-15
 date-format: "D MMMM YYYY"
 lang: fr-CA

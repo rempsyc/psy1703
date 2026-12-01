@@ -1,6 +1,6 @@
 # PSY1703 — Psychologie sociale
 
-Sources du site public et des diapositives Reveal.js du cours PSY1703-04 à l'UQAR, automne 2026.
+Sources du site public et des diapositives Reveal.js du cours PSY1703 à l'UQAR, automne 2026.
 
 Site : <https://rempsyc.github.io/psy1703/>
 

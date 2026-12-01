@@ -2,7 +2,7 @@
 title: "Psychologie sociale"
 subtitle: "Cours 10 — L’influence sociale et le conformisme"
 author: "Rémi Thériault"
-institute: "UQAR — PSY1703-04"
+institute: "UQAR — PSY1703"
 date: 2026-12-01
 date-format: "[1er] MMMM YYYY"
 lang: fr-CA

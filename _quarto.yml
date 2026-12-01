@@ -66,12 +66,12 @@ website:
             href: examens/02/index.qmd
           - text: "9 · Les comportements d’aide"
             href: cours/09/index.qmd
-          - text: "10 · L’influence sociale et le conformisme"
+          - text: "10 · L’influence sociale"
             href: cours/10/index.qmd
           - text: "Examen 3 — 15 décembre"
             href: examens/03/index.qmd
   page-footer:
-    left: "PSY1703-04 · UQAR · Automne 2026"
+    left: "PSY1703 · UQAR · Automne 2026"
     right: "Matériel évolutif — vérifiez la date de mise à jour."
 
 format:

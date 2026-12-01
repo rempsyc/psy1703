@@ -2,7 +2,7 @@
 title: "Psychologie sociale"
 subtitle: "Cours 4 — Les cognitions sociales"
 author: "Rémi Thériault"
-institute: "UQAR — PSY1703-04"
+institute: "UQAR — PSY1703"
 date: 2026-09-22
 date-format: "D MMMM YYYY"
 lang: fr-CA

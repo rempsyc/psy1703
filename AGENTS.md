@@ -1,4 +1,6 @@
-# Conventions du projet PSY1703-04
+# Conventions du projet PSY1703
+
+- Identité publique : afficher le code PSY1703 sans numéro de groupe dans les pages et les diapositives. Privilégier un libellé thématique court dans le menu latéral et le calendrier.
 
 - Orthographe : employer l’orthographe rectifiée de 1990 dans les textes rédigés pour le cours et les documents internes. Écrire notamment « évènement » et « apparaitre ». Respecter toutefois l’orthographe des noms propres, des titres officiels et des citations.
 

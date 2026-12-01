@@ -2,7 +2,7 @@
 title: "Psychologie sociale"
 subtitle: "Cours 5 — L’attribution"
 author: "Rémi Thériault"
-institute: "UQAR — PSY1703-04"
+institute: "UQAR — PSY1703"
 date: 2026-10-06
 date-format: "D MMMM YYYY"
 lang: fr-CA

@@ -2,7 +2,7 @@
 title: "Psychologie sociale"
 subtitle: "Cours 2 — Méthodes de recherche"
 author: "Rémi Thériault"
-institute: "UQAR — PSY1703-04"
+institute: "UQAR — PSY1703"
 date: 2026-09-08
 date-format: "D MMMM YYYY"
 lang: fr-CA

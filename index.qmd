@@ -4,7 +4,7 @@ subtitle: "UQAR · Automne 2026"
 page-layout: full
 ---
 
-Bienvenue sur le site des diapositives du cours **PSY1703-04 — Psychologie sociale**.
+Bienvenue sur le site des diapositives du cours **PSY1703 — Psychologie sociale**.
 
 ## Prochaine séance
 

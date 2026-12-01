@@ -2,7 +2,7 @@
 title: "Psychologie sociale"
 subtitle: "Cours 1 — Voir le social autrement"
 author: "Rémi Thériault"
-institute: "UQAR — PSY1703-04"
+institute: "UQAR — PSY1703"
 date: 2026-09-01
 date-format: "D MMMM YYYY"
 lang: fr-CA
@@ -127,7 +127,7 @@ Au fil du trimestre, nous étudierons comment les personnes :
 
 ::: {.notes}
 [Sources]
-- Plan de cours officiel PSY1703-04, automne 2026, objectifs et contenu.
+- Plan de cours officiel PSY1703, automne 2026, objectifs et contenu.
 - Vallerand, R. J. (2021). Les fondements de la psychologie sociale (3e éd.), chapitre 1.
 :::
 
@@ -174,7 +174,7 @@ Repérons ensemble :
 Quitter temporairement les diapositives et ouvrir le PDF du plan de cours. Ne pas lire chaque ligne : s'arrêter sur les décisions qui changent concrètement la préparation et la réussite.
 
 [Sources]
-- Plan de cours officiel PSY1703-04, automne 2026.
+- Plan de cours officiel PSY1703, automne 2026.
 :::
 
 ## Les dates qui structurent le trimestre
@@ -192,7 +192,7 @@ Quitter temporairement les diapositives et ouvrir le PDF du plan de cours. Ne pa
 
 ::: {.notes}
 [Sources]
-- Plan de cours officiel PSY1703-04, automne 2026, échéancier des évaluations.
+- Plan de cours officiel PSY1703, automne 2026, échéancier des évaluations.
 :::
 
 ## À prévoir pour les examens
@@ -829,5 +829,5 @@ Conclure oralement et accueillir les dernières questions. Le billet de sortie n
 
 ::: {.notes}
 [Sources]
-- Plan de cours officiel PSY1703-04, automne 2026, séance 2.
+- Plan de cours officiel PSY1703, automne 2026, séance 2.
 :::

@@ -2,7 +2,7 @@
 title: "Psychologie sociale"
 subtitle: "Cours 8 — L’agression"
 author: "Rémi Thériault"
-institute: "UQAR — PSY1703-04"
+institute: "UQAR — PSY1703"
 date: 2026-11-03
 date-format: "D MMMM YYYY"
 lang: fr-CA
