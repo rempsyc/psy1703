@@ -43,7 +43,7 @@
   position: absolute;
   transform: translate(-50%, -50%) rotate(-12deg);
   color: #181818;
-  font-size: 22px;
+  font-size: 19px;
   font-weight: 750;
   line-height: 1.05;
   text-align: center;
@@ -52,10 +52,10 @@
 
 .reveal .c10-meme-douter {
   top: 14.6%;
-  left: 28%;
+  left: 24.5%;
 }
 
 .reveal .c10-meme-confirmer {
-  top: 10.9%;
+  top: 11.7%;
   left: 57%;
 }
