@@ -457,7 +457,7 @@ Trois minutes de consignes avec la diapo suivante. Traiter chaque variante comme
 Lancer le minuteur seulement quand les questions de consigne sont réglées. Dix minutes pleines, sans débreffage anticipé. À cinq minutes, inviter à passer aux productions 2 et 3. Vérifier que chaque équipe sait quoi modifier dans le cas A et prépare une phrase pour expliquer le changement. Pour le partage, demander à la personne porte-parole de lire seulement le détail modifié et d’expliquer son effet.
 :::
 
-## Atelier — Débreffage et transfert {#atelier-debreffage}
+## Atelier — Débreffage et transfert {#atelier-debreffage visibility="hidden"}
 
 | Cas | Diagnostic | Indice décisif |
 |---|---|---|
