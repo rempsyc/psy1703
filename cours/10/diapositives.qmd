@@ -873,9 +873,9 @@ Même conflit, deux variables. Définir l’endogroupe comme le groupe auquel on
 
 ## Les mécanismes de la polarisation idéologique {#polarisation}
 
-**Sur la retenue**, la discussion renforce la position initiale des élèves qui s’y opposent. C’est un exemple de **polarisation de groupe** qui porte sur une opinion.
+**Dans le débat fictif sur la retenue de Sélina**, les élèves qui la jugent excessive au départ s’y opposent encore plus après en avoir discuté. C’est un exemple de **polarisation de groupe** qui porte sur une opinion.
 
-| Mécanisme | Exemple chez les élèves opposés à la retenue |
+| Mécanisme | Exemple chez les élèves opposés à la sanction |
 |---|---|
 | **Arguments persuasifs** | Plusieurs raisons de juger la retenue excessive s’ajoutent. |
 | **Comparaison sociale** | La solidarité avec Sélina est valorisée. On veut se montrer au moins aussi solidaire que les autres. |
@@ -888,7 +888,7 @@ Manuel p. 384 et glossaire p. 441. Les arguments persuasifs et la comparaison so
 
 ## Les mécanismes de la polarisation affective {#mecanismes-polarisation-affective}
 
-| Mécanisme | Exemple entre les deux camps d’élèves |
+| Mécanisme | Exemple dans le débat sur la retenue de Sélina |
 |---|---|
 | **Identification au groupe** | On accorde plus facilement sa confiance aux élèves de son propre camp. |
 | **Perceptions de l’autre groupe** | On entend les réactions les plus dures de l’autre camp et on les croit représentatives de tous ses membres. |
@@ -903,7 +903,7 @@ Faire proposer deux explications possibles de la méfiance entre les groupes dan
 
 | Mesurer individuellement | Avant et après la discussion |
 |---|---|
-| **La position** | À quel point la retenue te semble-t-elle justifiée? |
+| **La position** | À quel point la retenue de Sélina te semble-t-elle justifiée? |
 | **Les sentiments** | À quel point fais-tu confiance aux élèves de chacun des deux camps? |
 
 **En équipe, qu’est-ce que ces deux réponses permettent de distinguer?**
