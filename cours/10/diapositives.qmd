@@ -94,20 +94,18 @@ Des rencontres ouvertes pour échanger sur la psychologie, les sciences et les i
 ::: {.column width="65%"}
 **4 décembre** — L’intelligence artificielle peut-elle anticiper les résultats d’une expérience?
 
-**11 décembre** — Comment apprend-on à ressentir de l’empathie et à aider? Discussion de l’article de Zhang et Hackel (2025).
-
-Tout le monde est bienvenu. Vous pouvez venir écouter, poser des questions ou proposer un sujet. Aucune expérience en recherche requise.
+**11 décembre** — L’empathie et l’aide s’apprennent-elles?<br>Discussion de l’article de Zhang et Hackel (2025).
 
 [labosage.com/fr/communaute](https://labosage.com/fr/communaute/)
 :::
 
 ::: {.column width="35%"}
-![Logo de la Communauté SAGE, un cœur et un cerveau reliés](assets/logo-communaute-sage.png){width=100%}
+<img src="assets/logo-communaute-sage.png" alt="Logo de la Communauté SAGE, un cœur et un cerveau reliés" style="width:100%;height:auto">
 :::
 ::::
 
 ::: {.notes}
-Inviter les personnes intéressées à passer vendredi. Le 4 décembre, je présente une étude sur la capacité de l’IA à anticiper les résultats d’une expérience. Le 11 décembre, on discutera de l’article de Zhang et Hackel, qui examine comment des associations apprises peuvent façonner l’empathie et l’aide. Insister sur le local U-1032 et laisser quelques secondes pour noter le lien.
+Inviter toute personne intéressée à passer vendredi, même sans expérience en recherche. Le 4 décembre, je présente une étude sur la capacité de l’IA à anticiper les résultats d’une expérience. Le 11 décembre, on discutera de l’article de Zhang et Hackel, qui examine comment des associations apprises peuvent façonner l’empathie et l’aide. Insister sur le local U-1032 et laisser quelques secondes pour noter le lien.
 :::
 
 ## Plan de la séance
