@@ -844,29 +844,6 @@ Revenir à la prédiction et donner l’exemple de l’enregistrement où David 
 Présenter le lien pour poursuivre la réflexion après le cours. Projeter la bande-annonce seulement si le temps le permet. Question de visionnement : quels indices permettent de distinguer l’influence du rôle, des consignes de production et du fait d’être filmé? Rappeler que la série est une téléréalité inspirée de Stanford. Interpréter les scènes en tenant compte du montage et des informations accessibles sur les consignes.
 :::
 
-## L’autorité et la possibilité de s’arrêter
-
-:::: {.columns}
-::: {.column width="63%"}
-**En stage**, la responsable dit à Pénélope de transmettre un document. Elle remarque qu’il contient le dossier d’une autre personne.
-
-1. Nommer l’erreur.
-2. Suspendre l’envoi et demander une vérification.
-3. Consulter la personne de référence si le désaccord persiste.
-:::
-::: {.column width="37%"}
-![](assets/meme-this-is-fine.jpg){fig-alt="Un personnage reste assis devant son café dans une pièce en feu." width="490"}
-
-::: {.credit}
-« On l’envoie quand même? » · [This Is Fine — KC Green](https://imgflip.com/memetemplate/This-Is-Fine)
-:::
-:::
-::::
-
-::: {.notes}
-Application pédagogique, pas une procédure universelle de stage. Faire préciser le comportement qui change : l’envoi est suspendu. Éviter « ajuster sa façon de faire » sans action. Demander comment l’équipe peut rendre les vérifications attendues et le signalement facile. Ne pas conclure que les expériences de Milgram prouvent l’efficacité de cette procédure précise.
-:::
-
 ## Pause — 10 minutes {#pause-2}
 
 **10 minutes**
