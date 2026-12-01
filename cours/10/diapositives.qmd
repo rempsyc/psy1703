@@ -616,15 +616,15 @@ Faire repérer le premier oui et ce qui change dans le même engagement. Le term
 ## L’amorçage à l’achat d’une voiture {#video-amorcage}
 
 ```{=html}
-<iframe width="1450" height="540" src="https://www.youtube.com/embed/Z94iepJvcs4?rel=0&amp;start=54&amp;end=140" title="La facture de Radio-Canada sur les frais ajoutés à l’achat d’une voiture" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/XV3jvcbae9A?rel=0&amp;start=54&amp;end=140" title="Un concessionnaire aux manœuvres choquantes, La facture" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
 ```
 
 ::: {.credit}
-*La facture*, Radio-Canada · 0:54–2:20 · [Ouvrir à 0:54 sur YouTube](https://www.youtube.com/watch?v=Z94iepJvcs4&t=54s).
+*La facture* (Radio-Canada) · 0:54–2:20 · [Ouvrir à 0:54 sur YouTube](https://www.youtube.com/watch?v=XV3jvcbae9A&t=54s).
 :::
 
 ::: {.notes}
-Avant de lancer, demander de relever ce que la cliente fait pour réserver la voiture et à quel moment les frais sont annoncés. Le dépôt est versé avant l’annonce des frais supplémentaires pour un paiement comptant. Faire nommer ce qu’elle peut revérifier avant de donner son accord final. Si le lien direct est utilisé, arrêter à 2:20.
+Avant de lancer, demander de relever ce qui engage déjà le client et à quel moment le concessionnaire réclame davantage. Au débreffage, distinguer l’offre d’achat initiale du prix revu pour le même véhicule. Demander ce que le client peut vérifier dans son offre d’achat avant d’accepter la nouvelle somme. Si le lien direct est utilisé, arrêter à 2:20.
 :::
 
 ## La technique du « Ce n’est pas tout! » {#ce-nest-pas-tout}
