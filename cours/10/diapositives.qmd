@@ -526,6 +526,20 @@ Manuel p. 341–342; glossaire p. 438. Étude de la photocopieuse : petite deman
 Variante fictive. Faire nommer ce que le premier oui engage et ce que la deuxième demande ajoute. Dans l’expérience classique, une petite requête liée à la sécurité routière précède une demande d’installer un grand panneau. La perception de soi est un mécanisme proposé : après un premier geste libre, je peux me voir comme une personne qui appuie la cause. Au transfert, faire réévaluer le cout du second engagement. La vidéo de Canal-U montre une procédure apparentée avec une demande de renseignement suivie d’une occasion d’aider. Le compliment et la présence éventuelle d’un témoin invitent à préciser ce qui change entre les conditions.
 :::
 
+## Le pied dans la porte dans Curb Your Enthusiasm {#video-pied-dans-la-porte}
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/_Ewp4I3kNSY?rel=0&amp;start=0&amp;end=243" title="Le pied dans la porte dans Curb Your Enthusiasm" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+*Curb Your Enthusiasm* · 0:00–4:03 · [Ouvrir sur YouTube](https://www.youtube.com/watch?v=_Ewp4I3kNSY).
+:::
+
+::: {.notes}
+Avant de lancer, demander de repérer la première demande et la réponse qu’elle reçoit. Au débreffage, faire nommer la deuxième demande et ce qu’elle exige de plus. Faire comparer avec les deux demandes de Sélina à Pénélope. Si le lien direct est utilisé, arrêter à 4:03.
+:::
+
 ## La porte-au-nez {#porte-au-nez}
 
 :::: {.columns}
@@ -571,17 +585,87 @@ Bill Watterson · *Calvin et Hobbes* · [Image](https://miro.medium.com/v2/1*GPO
 Laisser lire la BD. Calvin formule deux demandes extravagantes, puis demande un biscuit. Faire repérer la réduction de la demande et le fait que sa mère refuse aussi le biscuit. Demander pourquoi la stratégie peut échouer quand le premier écart paraît calculé.
 :::
 
-## L’amorçage et « Ce n’est pas tout! »
+## La porte-au-nez dans Modern Family {#video-porte-au-nez}
 
-| Technique | Séquence | Exemple |
-|---|---|---|
-| **Amorçage** | Accord obtenu → révélation de couts cachés | Pénélope accepte de rester cinq minutes pour témoigner, puis apprend qu’elle devra attendre la fin des retenues. |
-| **Ce n’est pas tout!** | Offre initiale → amélioration avant la réponse | À la vente de l’école, un cahier est offert à 5 $. Avant la réponse, on ajoute un crayon. |
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/CI7SPXDj4mI?rel=0" title="La porte-au-nez dans Modern Family" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
 
-**Accord maintenu malgré le cout** · **Offre perçue comme plus avantageuse**
+::: {.credit}
+*Modern Family* · [Ouvrir sur YouTube](https://www.youtube.com/watch?v=CI7SPXDj4mI).
+:::
 
 ::: {.notes}
-Le mot amorçage désigne ici une technique d’acquiescement, différente de l’amorçage cognitif étudié auparavant. Pour « Ce n’est pas tout! », le destinataire n’a pas encore refusé : c’est ce qui distingue la séquence de la porte-au-nez. Tableau 11.1 vérifié directement.
+Avant de lancer, demander de repérer le premier refus. Après l’extrait, faire reconstruire les deux demandes et préciser ce que la deuxième demande retranche. Faire comparer avec la BD, où la demande réduite est aussi refusée.
+:::
+
+## L’amorçage {#amorcage}
+
+**Après un premier accord, le cout de l’engagement augmente ou une condition défavorable est révélée.**
+
+**1.** Pénélope accepte de rester cinq minutes pour témoigner.
+
+**2.** Elle apprend ensuite qu’elle devra attendre la fin des retenues pour témoigner.
+
+<div class="mecanisme">Accord initial → cout révélé pour le même engagement → le premier oui peut peser sur la décision.</div>
+
+::: {.notes}
+Faire repérer le premier oui et ce qui change dans le même engagement. Le terme désigne ici une technique d’acquiescement. En situation d’achat, on peut redemander le prix total et décider de nouveau avec les conditions complètes. Manuel, tableau 11.1.
+:::
+
+## L’amorçage à l’achat d’une voiture {#video-amorcage}
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/Z94iepJvcs4?rel=0&amp;start=54&amp;end=140" title="La facture de Radio-Canada sur les frais ajoutés à l’achat d’une voiture" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+*La facture*, Radio-Canada · 0:54–2:20 · [Ouvrir à 0:54 sur YouTube](https://www.youtube.com/watch?v=Z94iepJvcs4&t=54s).
+:::
+
+::: {.notes}
+Avant de lancer, demander de relever ce que la cliente fait pour réserver la voiture et à quel moment les frais sont annoncés. Le dépôt est versé avant l’annonce des frais supplémentaires pour un paiement comptant. Faire nommer ce qu’elle peut revérifier avant de donner son accord final. Si le lien direct est utilisé, arrêter à 2:20.
+:::
+
+## La technique du « Ce n’est pas tout! » {#ce-nest-pas-tout}
+
+**L’offre est bonifiée avant que la personne réponde.**
+
+**1.** À la vente de l’école, on propose un cahier à 5 $.
+
+**2.** Avant la réponse, on ajoute un crayon au même prix.
+
+<div class="mecanisme">Offre initiale → bonification avant la réponse → l’offre peut sembler plus avantageuse.</div>
+
+::: {.notes}
+Faire préciser à quel moment le crayon est ajouté et si la personne a déjà répondu. Faire comparer avec la porte-au-nez, où la personne a déjà refusé une demande. Manuel, tableau 11.1.
+:::
+
+## « Ce n’est pas tout! » dans une publicité OxiClean {#video-ce-nest-pas-tout}
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/G8_5aRl2GTE?rel=0&amp;start=70&amp;end=120" title="La technique Ce n’est pas tout dans une publicité OxiClean" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+Publicité OxiClean · 1:10–2:00 · [Ouvrir à 1:10 sur YouTube](https://www.youtube.com/watch?v=G8_5aRl2GTE&t=70s) · [Publicité Ginsu en complément](https://www.youtube.com/watch?v=6wzULnlHr8w).
+:::
+
+::: {.notes}
+Avant de lancer, demander de repérer l’offre au début du passage et ce qui est ajouté ensuite. Après l’extrait, faire nommer le moment de l’ajout. La publicité améliore l’offre avant que le public puisse accepter ou refuser. Pour le transfert, faire comparer le prix à ce qu’on paierait pour le seul produit recherché.
+:::
+
+## Les quatre techniques d’acquiescement {#comparaison-acquiescement}
+
+| Technique | Réponse à la première proposition | Ce qui change ensuite |
+|---|---|---|
+| **Pied dans la porte** | Oui à une petite demande | Une deuxième demande, plus exigeante |
+| **Porte-au-nez** | Non à une grande demande | Une deuxième demande, moins exigeante |
+| **Amorçage** | Oui à la proposition initiale | Le même engagement devient plus couteux |
+| **Ce n’est pas tout!** | Aucune réponse encore | La même offre est bonifiée |
+
+::: {.notes}
+Pour chaque scène, faire repérer la réponse déjà donnée et ce qui change ensuite. Comparer en priorité les deux séquences qui commencent par un oui. Dans le pied dans la porte, une deuxième demande s’ajoute. Dans l’amorçage, les conditions du premier engagement changent. Faire ensuite comparer le refus initial de la porte-au-nez et l’offre bonifiée avant la réponse dans « Ce n’est pas tout! ».
 :::
 
 ## Les principes de l’acquiescement
