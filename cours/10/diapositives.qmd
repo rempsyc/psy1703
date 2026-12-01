@@ -88,16 +88,18 @@ Rappeler que le quiz terminé portait sur l’aide. La polarisation est de la ma
 
 Des rencontres ouvertes pour échanger sur la psychologie, les sciences et les idées de recherche.
 
-<div class="mecanisme">Vendredi 4 décembre · 11 h 30 à 12 h 30 · Local U-1170, UQAR à Rimouski</div>
+<div class="mecanisme">Les vendredis de 11 h 30 à 12 h 30 · Local U-1032, UQAR à Rimouski</div>
 
-**Au programme** — Préparer ensemble les prochaines rencontres.
+**4 décembre** — L’intelligence artificielle peut-elle anticiper les résultats d’une expérience?
+
+**11 décembre** — Comment apprend-on à ressentir de l’empathie et à aider? Discussion de l’article de Zhang et Hackel (2025).
 
 Tout le monde est bienvenu. Vous pouvez venir écouter, poser des questions ou proposer un sujet. Aucune expérience en recherche requise.
 
 [labosage.com/fr/communaute](https://labosage.com/fr/communaute/)
 
 ::: {.notes}
-Inviter les personnes intéressées à passer vendredi, même si c’est leur première rencontre. Dire que c’est la communauté de mon laboratoire et que les rencontres ont habituellement lieu le vendredi à la même heure. Laisser quelques secondes pour noter le lien.
+Inviter les personnes intéressées à passer vendredi. Le 4 décembre, je présente une étude sur la capacité de l’IA à anticiper les résultats d’une expérience. Le 11 décembre, on discutera de l’article de Zhang et Hackel, qui examine comment des associations apprises peuvent façonner l’empathie et l’aide. Insister sur le local U-1032 et laisser quelques secondes pour noter le lien.
 :::
 
 ## Plan de la séance
