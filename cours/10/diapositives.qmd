@@ -139,11 +139,7 @@ Lancer l’extrait à 2:45 pour ouvrir la matière. Au débreffage, donner le co
 
 ## L’influence sociale
 
-**Influence sociale** — « Modification des attitudes, des cognitions ou des comportements d’un individu en réponse aux actions implicites ou explicites des autres, de même que par leur simple présence. »
-
-::: {.credit}
-*Les fondements de la psychologie sociale*, 3e éd., glossaire, p. 443.
-:::
+**Influence sociale** — Modification des attitudes, des cognitions ou des comportements d’un individu en réponse aux actions implicites ou explicites des autres, de même que par leur simple présence.
 
 <div class="mecanisme">Autrui devient un repère → je réévalue ce que je pense ou fais → ma réponse peut changer.</div>
 
