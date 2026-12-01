@@ -899,19 +899,6 @@ Manuel p. 384 et glossaire p. 441. Les arguments persuasifs et la comparaison so
 Faire proposer deux explications possibles de la méfiance entre les groupes dans la variante de Sélina. Une étiquette de camp peut influencer la confiance, y compris dans une situation étrangère au débat. Les perceptions du groupe adverse peuvent aussi être déformées. Garder un langage probabiliste dans ce cas fictif. [Indices partisans et décisions, Iyengar et Westwood](https://doi.org/10.1111/ajps.12152) et [perceptions partisanes, Ahler et Sood](https://doi.org/10.1086/697253).
 :::
 
-## La discussion et les avis indépendants {#la-discussion-et-les-avis-indépendants}
-
-| Mesurer individuellement | Avant et après la discussion |
-|---|---|
-| **La position** | À quel point la retenue de Sélina te semble-t-elle justifiée? |
-| **Les sentiments** | À quel point fais-tu confiance aux élèves de chacun des deux camps? |
-
-**En équipe, qu’est-ce que ces deux réponses permettent de distinguer?**
-
-::: {.notes}
-Faire comparer une opposition plus forte à la retenue avec une confiance plus faible envers l’autre camp. Demander à quel moment il est utile d’écrire son avis avant de le partager. Appliquer la méthode à une décision en équipe ou en stage, sans collecte de préférences politiques.
-:::
-
 ## La polarisation affective dans mes recherches {#recherche-polarisation-contexte}
 
 **Une lecture peut-elle réduire l’écart de sympathie entre deux camps politiques?**
