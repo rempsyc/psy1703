@@ -1,7 +1,7 @@
 ---
 title: "Guide d’étude — Examen 3"
 subtitle: "Cours 9, 10 et 12 et chapitres 10, 11 et 13"
-date: "2026-11-30"
+date: "2026-12-02"
 date-format: "D MMMM YYYY"
 ---
 
@@ -76,15 +76,13 @@ Pour commencer la relecture, comparez les motivations de l’aide, puis reprenez
 
 **Cours 10 et chapitre 11**
 
-Pour commencer la relecture, comparez le conformisme, l’acquiescement et l’obéissance. Revoyez ensuite ce qui change d’une condition à l’autre dans les études de Sherif, d’Asch et de Milgram, puis l’ordre des demandes dans les stratégies d’acquiescement.
-
-Cette liste sera ajustée après la séance du 1er décembre selon la matière effectivement présentée.
+Pour commencer la relecture, comparez le conformisme, l’acquiescement et l’obéissance. Revoyez les études de Sherif et d’Asch, puis les séquences des techniques d’acquiescement et les variantes de l’expérience de Milgram. Terminez en comparant les formes de polarisation.
 
 - Influence sociale, conformisme, acquiescement et obéissance. Reconnaitre le déclencheur dans une situation.
-- Uniformité, indépendance, déviance et anticonformisme.
-- Effet autocinétique, formation d’une norme et normalisation. Étude des estimations du déplacement lumineux : comparaison et résultat général.
+- Réponses face au groupe. Distinguer le conformisme, l’uniformité, l’indépendance, la déviance et l’anticonformisme.
 - Influence de l’information et influence des normes; conformisme public et privé.
-- Acquiescement, identification et intériorisation dans les formes de conformisme; mécanismes et persistance.
+- Acquiescement, identification et intériorisation chez Kelman. Comparer les trois processus et distinguer les deux usages du terme « acquiescement ».
+- Effet autocinétique, formation d’une norme et normalisation. Étude des estimations du déplacement lumineux : comparaison et résultat général.
 - Expérience du jugement des lignes : comparaison, résultat général, unanimité, présence d’un allié et taille de la majorité.
 - Saillance des normes, normes descriptives et injonctives. Études des déchets et applications à une conduite de groupe.
 - Culture et adhésion aux normes; facteurs de personnalité et contexte des différences selon le sexe.
@@ -94,13 +92,13 @@ Cette liste sera ajustée après la séance du 1er décembre selon la matière e
 - Principes de réciprocité, d’appréciation et de similarité, de preuve sociale, d’autorité, de rareté, de cohérence et d’engagement.
 - Stratégies d’acquiescement : pied dans la porte, porte-au-nez, amorçage et « Ce n’est pas tout! ». Reconnaitre la séquence des demandes et les mécanismes proposés.
 - Perception de soi et engagement dans l’acceptation d’une demande. Différences individuelles dans l’utilisation des techniques d’acquiescement.
-- Expérience d’obéissance : situation, comportement mesuré et résultat général.
+- Expérience d’obéissance de Milgram. Situation, comportement mesuré et résultat général.
 - Conditions qui modulent l’obéissance : figure d’autorité, personne participante, victime, relations entre ces personnes et environnement.
 - Progression des actes, information normative, responsabilité attribuée et possibilité de réfléchir dans l’obéissance.
 - Reprises de l’expérience d’obéissance, variantes et comportements effectivement mesurés; apport des neurosciences à sa compréhension.
 - Polarisation de groupe : tendance initiale, déplacement après discussion, arguments persuasifs et comparaison sociale.
 - Polarisation idéologique et polarisation affective. Endogroupe et exogroupe. Reconnaitre la dimension qui change dans une situation.
-- Appliquer les distinctions et expliquer une modification de situation, comme dans l’atelier.
+- Appliquer les distinctions à une situation nouvelle. Relever un indice à l’appui et expliquer l’effet attendu si un détail de la situation change.
 
 ## Bloc 3 — Groupes, relations intergroupes et préjugés
 
@@ -108,7 +106,7 @@ Cette liste sera ajustée après la séance du 1er décembre selon la matière e
 
 Pour commencer la relecture du chapitre, repérez les distinctions entre stéréotypes, préjugés et discrimination, puis les processus qui interviennent dans les relations entre groupes.
 
-La liste du bloc 3 sera complétée lors de la préparation du cours 12; les listes seront réconciliées avec la matière effectivement présentée après les séances.
+La liste du bloc 3 sera complétée lors de la préparation du cours 12, puis vérifiée après la séance.
 
 ## Une méthode de préparation
 
