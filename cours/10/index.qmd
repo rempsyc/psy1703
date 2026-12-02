@@ -12,8 +12,8 @@ twitter-card:
 
 **1er décembre 2026** · Lecture : chapitre 11 du manuel de Vallerand.
 
-::: {.callout-note title="Première version"}
-Diapositives de la séance du 1er décembre 2026.
+::: {.callout-note title="Version finale"}
+**Diapositives finales de la séance du 1er décembre 2026.** Des corrections ponctuelles peuvent encore être apportées.
 :::
 
 [Ouvrir les diapositives](diapositives.qmd){.btn .btn-primary target="_blank" rel="noopener noreferrer"}

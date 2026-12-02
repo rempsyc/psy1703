@@ -161,18 +161,18 @@ Faire proposer un repère social qui pourrait peser sur la prise de parole de P�
 Manuel p. 331–332 et figure 11.1; définitions reformulées. Le changement s’explique ici par trois déclencheurs distincts : groupe, demande, ordre. Faire repérer ce déclencheur avant de nommer le concept. Une personne peut obéir sans partager l’opinion de l’autorité; un accord de conduite ne prouve pas un accord privé.
 :::
 
-## Le conformisme et les réponses au groupe
+## Les réponses face au groupe {#le-conformisme-et-les-réponses-au-groupe}
 
 | Notion | Définition courte | Pénélope et la prise de parole |
 |---|---|---|
-| **Uniformité** | Réponses semblables, sans pression nécessaire. | Comme les autres, elle comptait déjà garder le silence. |
+| **Uniformité** | Réponses semblables sans effet de la pression du groupe. | Comme les autres, elle comptait déjà garder le silence. |
 | **Conformisme** | Réponse modifiée sous l’influence d’autrui. | Elle comptait parler. Elle se tait en voyant le groupe se taire. |
-| **Indépendance** | Maintien de ses idées malgré la pression. | Elle confirme le rendez-vous malgré le silence des autres. |
-| **Anticonformisme** | Opposition systématique à la position du groupe. | Elle parle uniquement pour faire le contraire des autres. |
+| **Indépendance** | Maintien de ses idées ou de ses valeurs malgré la pression. | Elle confirme le rendez-vous malgré le silence des autres. |
+| **Anticonformisme** | Opposition à la pression sociale par esprit de contradiction. | Elle parle uniquement pour faire le contraire des autres. |
 | **Déviance** | Écart aux règles admises dans le groupe. | Elle intervient sans lever la main malgré la règle de classe. |
 
 ::: {.notes}
-Manuel p. 332–333; glossaire p. 437, 440, 443 et 449. Faire distinguer « même réponse » et « réponse changée à cause des autres ». La ressemblance seule n’établit pas le conformisme. L’indépendance s’appuie sur son propre jugement; dans l’anticonformisme, la réponse du groupe continue de dicter le choix, mais à l’inverse. La déviance décrit ici un écart à une règle; elle ne dit pas à elle seule ce qui l’a motivé. Traiter deux contrastes à l’oral plutôt que lire chaque case. Revenir à la décision de parler pour distinguer le déclencheur et le résultat.
+Manuel p. 332–333 et glossaire p. 437, 439, 440, 443 et 449. Le tableau compare des réponses possibles face au groupe. Faire distinguer « même réponse » et « réponse changée à cause des autres ». La ressemblance seule n’établit pas le conformisme. L’indépendance s’appuie sur son propre jugement; dans l’anticonformisme, la réponse du groupe continue de dicter le choix, mais à l’inverse. La déviance décrit un écart à une règle. Elle peut coexister avec l’indépendance : si Pénélope maintient son jugement et parle sans lever la main, sa prise de parole illustre les deux. Traiter deux contrastes à l’oral plutôt que lire chaque case. Revenir à la décision de parler pour distinguer le déclencheur et le résultat.
 :::
 
 ## L’influence normative et informationnelle
@@ -219,9 +219,9 @@ Devant les autres, Pénélope dit qu’elle doute du rendez-vous. En privé, ell
 Manuel p. 334; glossaire p. 439. La confidentialité est un détail du cas. Comparer avec une variante où Pénélope revoit réellement son jugement parce que le groupe lui présente une information crédible. Demander quelle observation départage les deux réponses. Les influences normative et informationnelle peuvent coexister : ne pas confondre un mécanisme et le caractère public ou privé de la réponse.
 :::
 
-## L’acquiescement, l’identification et l’intériorisation
+## Les trois processus de Kelman {#lacquiescement-lidentification-et-lintériorisation}
 
-| Forme de conformisme | Mécanisme | Pénélope attend son tour de parole… |
+| Processus | Pourquoi accepter l’influence? | Pénélope attend son tour de parole… |
 |---|---|---|
 | **Acquiescement** | Obtenir une récompense ou éviter une sanction. | pour éviter les remarques de ses camarades. |
 | **Identification** | Ressembler à une personne ou à un groupe valorisé. | pour faire comme une élève qu’elle admire. |
@@ -230,7 +230,21 @@ Manuel p. 334; glossaire p. 439. La confidentialité est un détail du cas. Comp
 **Même conduite visible, raisons et persistance différentes.**
 
 ::: {.notes}
-Manuel p. 334–335; glossaire p. 443. Chez Kelman, « acquiescement » désigne ici une acceptation publique liée à ses conséquences. Plus loin, le même terme désigne la réponse à une demande explicite : annoncer cette différence de contexte. Identification : le changement dépend de la relation valorisée; intériorisation : il s’intègre aux valeurs de la personne et peut persister sans la source. L’intériorisation est la forme la plus stable dans ce modèle; ne pas présenter les trois formes comme trois étapes obligatoires. Demander ce qui arriverait si Pénélope changeait de groupe.
+Manuel p. 334–335; glossaire p. 443. Chez Kelman, « acquiescement » désigne ici une acceptation publique liée à ses conséquences. Dans le tableau d’ouverture, le même terme désigne la réponse à une demande d’autrui. Ici, les trois processus de Kelman décrivent pourquoi la personne accepte l’influence. Identification : le changement dépend de la relation valorisée; intériorisation : il s’intègre aux valeurs de la personne et peut persister sans la source. L’intériorisation est la forme la plus stable dans ce modèle; ne pas présenter les trois formes comme trois étapes obligatoires. Demander ce qui arriverait si Pénélope changeait de groupe.
+:::
+
+## L’acquiescement {#acquiescement}
+
+L’**acquiescement** est un changement de comportement en réponse à une demande d’autrui.
+
+**Demande → décision d’accepter → comportement demandé**
+
+Sélina demande à Pénélope : « Peux-tu confirmer que tu étais là quand ma mère en a parlé? » Pénélope accepte.
+
+**Après l’atelier, nous verrons comment une demande peut obtenir un oui en plusieurs étapes.**
+
+::: {.notes}
+Revenir à la demande de Sélina à Pénélope. Faire repérer la demande et le geste accepté. Dans cette diapositive, le terme décrit ce qui déclenche la conduite. Les quatre techniques seront reprises après l’atelier (manuel, p. 342–348 et tableau 11.1).
 :::
 
 ## La formation d’une norme — L’étude de Sherif
@@ -469,20 +483,6 @@ Lancer le minuteur seulement quand les questions de consigne sont réglées. Dix
 Après les dix minutes, recueillir deux variantes de A avant de projeter cette diapo. Demander à chaque personne porte-parole de lire le détail modifié et d’expliquer son effet. Pendant les neuf minutes de partage et de débreffage, compléter le diagnostic des trois cas et discuter d’une action de transfert. Faire expliquer comment une invitation explicite à donner sa version facilite la prise de parole. En stage, essayer : « J’ai un élément qui pourrait aider à vérifier ce point. » B prépare l’étude des demandes en plusieurs étapes. Faire essayer une phrase factuelle qui ouvre un espace pour parler en stage.
 :::
 
-## L’acquiescement {#acquiescement}
-
-L’**acquiescement** est un changement de comportement en réponse à une demande d’autrui.
-
-**Demande → décision d’accepter → comportement demandé**
-
-Sélina demande à Pénélope : « Peux-tu confirmer que tu étais là quand ma mère en a parlé? » Pénélope accepte.
-
-**Qu’est-ce qui change quand la demande arrive en plusieurs étapes?**
-
-::: {.notes}
-Revenir au cas B. Faire repérer la demande explicite et le geste accepté. Une demande peut être légitime; le concept décrit comment elle obtient une réponse. Les techniques suivantes sont expliquées p. 342–348 et résumées au tableau 11.1 du manuel.
-:::
-
 ## L’attention insouciante et les demandes familières
 
 L’**attention insouciante** est un traitement automatique fondé sur des indices familiers plutôt que sur un examen approfondi.
@@ -494,7 +494,7 @@ Pénélope accepte de passer un mot à la prof après avoir entendu « parce que
 **Si la demande devient couteuse, la qualité de la raison prend davantage d’importance.**
 
 ::: {.notes}
-Manuel p. 341–342; glossaire p. 438. Étude de la photocopieuse : petite demande de passer avant autrui, sans raison, avec une vraie raison ou avec une justification qui répète simplement le but de photocopier. Pour la petite demande, une justification pauvre peut suffire; pour une demande plus importante, ce profil ne tient pas de la même manière. Demander ce que la personne aurait à examiner pour sortir du pilote automatique : cout, priorité et contenu réel de la raison. Le mot « parce que » n’est pas une formule qui fonctionne toujours.
+Après l’atelier, reprendre le cas B en une phrase : Pénélope accepte la demande de Sélina. Manuel p. 341–342 et glossaire p. 438. Étude de la photocopieuse : petite demande de passer avant autrui, sans raison, avec une vraie raison ou avec une justification qui répète simplement le but de photocopier. Pour la petite demande, une justification pauvre peut suffire; pour une demande plus importante, ce profil ne tient pas de la même manière. Demander ce que la personne aurait à examiner pour sortir du pilote automatique : cout, priorité et contenu réel de la raison. Le mot « parce que » n’est pas une formule qui fonctionne toujours.
 :::
 
 ## Le pied dans la porte {#pied-dans-la-porte}
