@@ -112,7 +112,9 @@ Inviter toute personne intéressée à passer vendredi, même sans expérience e
 
 1. **Le conformisme et les influences du groupe**
 2. **L’acquiescement et les demandes successives**
-3. **L’obéissance et la polarisation de groupe**
+3. **L’obéissance à l’autorité**
+
+**Après la deuxième pause :** la polarisation de groupe.
 
 **Pour commencer :** qu’est-ce qui nous fait suivre les autres?
 
@@ -149,19 +151,7 @@ Lancer l’extrait à 2:45 pour ouvrir la matière. Au débreffage, donner le co
 Faire proposer un repère social qui pourrait peser sur la prise de parole de Pénélope. L’influence peut aider à apprendre une règle utile ou conduire à écarter un jugement personnel. Le glossaire (p. 443) donne la définition projetée. L’exemple illustre une des façons dont autrui peut faire changer une conduite. Le conformisme peut concerner l’influence d’une personne ou d’un groupe, réel ou imaginé.
 :::
 
-## Le conformisme, l’acquiescement et l’obéissance
-
-| Processus | Définition courte | Variantes autour de Pénélope |
-|---|---|---|
-| **Conformisme** | Modifier sa réponse sous l’influence d’une personne ou d’un groupe. | Elle voulait confirmer. Voyant les autres se taire, elle se tait aussi. |
-| **Acquiescement** | Modifier sa conduite en réponse à une demande. | Sélina lui demande de confirmer. Elle le fait. |
-| **Obéissance** | Modifier sa conduite en réponse à un ordre d’une autorité. | La prof lui ordonne d’attendre son tour. Pénélope attend. |
-
-::: {.notes}
-Manuel p. 331–332 et figure 11.1; définitions reformulées. Le changement s’explique ici par trois déclencheurs distincts : groupe, demande, ordre. Faire repérer ce déclencheur avant de nommer le concept. Une personne peut obéir sans partager l’opinion de l’autorité; un accord de conduite ne prouve pas un accord privé.
-:::
-
-## Les réponses face au groupe {#le-conformisme-et-les-réponses-au-groupe}
+## Les réponses face au comportement du groupe {#le-conformisme-et-les-réponses-au-groupe}
 
 | Notion | Définition courte | Pénélope et la prise de parole |
 |---|---|---|
@@ -173,6 +163,18 @@ Manuel p. 331–332 et figure 11.1; définitions reformulées. Le changement s�
 
 ::: {.notes}
 Manuel p. 332–333 et glossaire p. 437, 439, 440, 443 et 449. Le tableau compare des réponses possibles face au groupe. Faire distinguer « même réponse » et « réponse changée à cause des autres ». La ressemblance seule n’établit pas le conformisme. L’indépendance s’appuie sur son propre jugement; dans l’anticonformisme, la réponse du groupe continue de dicter le choix, mais à l’inverse. La déviance décrit un écart à une règle. Elle peut coexister avec l’indépendance : si Pénélope maintient son jugement et parle sans lever la main, sa prise de parole illustre les deux. Traiter deux contrastes à l’oral plutôt que lire chaque case. Revenir à la décision de parler pour distinguer le déclencheur et le résultat.
+:::
+
+## Le conformisme, l’acquiescement et l’obéissance
+
+| Processus | Définition courte | Variantes autour de Pénélope |
+|---|---|---|
+| **Conformisme** | Modifier sa réponse sous l’influence d’une personne ou d’un groupe. | Elle voulait confirmer. Voyant les autres se taire, elle se tait aussi. |
+| **Acquiescement** | Modifier sa conduite en réponse à une demande. | Sélina lui demande de confirmer. Elle le fait. |
+| **Obéissance** | Modifier sa conduite en réponse à un ordre d’une autorité. | La prof lui ordonne d’attendre son tour. Pénélope attend. |
+
+::: {.notes}
+Manuel p. 331–332 et figure 11.1; définitions reformulées. Le changement s’explique ici par trois déclencheurs distincts : groupe, demande, ordre. Faire repérer ce déclencheur avant de nommer le concept. Une personne peut obéir sans partager l’opinion de l’autorité; un accord de conduite ne prouve pas un accord privé.
 :::
 
 ## L’influence normative et informationnelle
@@ -223,28 +225,14 @@ Manuel p. 334; glossaire p. 439. La confidentialité est un détail du cas. Comp
 
 | Processus | Pourquoi accepter l’influence? | Pénélope attend son tour de parole… |
 |---|---|---|
-| **Acquiescement** | Obtenir une récompense ou éviter une sanction. | pour éviter les remarques de ses camarades. |
+| **Acquiescement chez Kelman** | Obtenir une récompense ou éviter une sanction. | pour éviter les remarques de ses camarades. |
 | **Identification** | Ressembler à une personne ou à un groupe valorisé. | pour faire comme une élève qu’elle admire. |
 | **Intériorisation** | Intégrer une position compatible avec ses valeurs. | parce qu’elle tient à laisser chaque personne finir. |
 
 **Même conduite visible, raisons et persistance différentes.**
 
 ::: {.notes}
-Manuel p. 334–335; glossaire p. 443. Chez Kelman, « acquiescement » désigne ici une acceptation publique liée à ses conséquences. Dans le tableau d’ouverture, le même terme désigne la réponse à une demande d’autrui. Ici, les trois processus de Kelman décrivent pourquoi la personne accepte l’influence. Identification : le changement dépend de la relation valorisée; intériorisation : il s’intègre aux valeurs de la personne et peut persister sans la source. L’intériorisation est la forme la plus stable dans ce modèle; ne pas présenter les trois formes comme trois étapes obligatoires. Demander ce qui arriverait si Pénélope changeait de groupe.
-:::
-
-## L’acquiescement {#acquiescement}
-
-L’**acquiescement** est un changement de comportement en réponse à une demande d’autrui.
-
-**Demande → décision d’accepter → comportement demandé**
-
-Sélina demande à Pénélope : « Peux-tu confirmer que tu étais là quand ma mère en a parlé? » Pénélope accepte.
-
-**Après l’atelier, nous verrons comment une demande peut obtenir un oui en plusieurs étapes.**
-
-::: {.notes}
-Revenir à la demande de Sélina à Pénélope. Faire repérer la demande et le geste accepté. Dans cette diapositive, le terme décrit ce qui déclenche la conduite. Les quatre techniques seront reprises après l’atelier (manuel, p. 342–348 et tableau 11.1).
+Manuel p. 334–335; glossaire p. 443. Chez Kelman, « acquiescement » désigne ici une acceptation publique liée à ses conséquences. Ces trois processus s’inscrivent ici dans l’étude du conformisme. Dans le tableau d’ouverture et le bloc qui suit l’atelier, le même terme désigne la réponse à une demande d’autrui. Identification : le changement dépend de la relation valorisée; intériorisation : il s’intègre aux valeurs de la personne et peut persister sans la source. L’intériorisation est la forme la plus stable dans ce modèle; ne pas présenter les trois formes comme trois étapes obligatoires. Demander ce qui arriverait si Pénélope changeait de groupe.
 :::
 
 ## La formation d’une norme — L’étude de Sherif
@@ -435,20 +423,18 @@ Proposez une chanson ou une photo de votre animal de compagnie.
 Annoncer oralement l’heure de retour. Dans Wooclap : question ouverte, réponses multiples, J’aime et images activés, dix minutes, modération désactivée. Vérifier le contenu avant projection. Tirage indépendant habituel. Le minuteur local reste utilisable sans Wooclap. Au retour, donner les consignes de l’atelier puis lancer ses dix minutes actives.
 :::
 
-## Atelier — Distinguer les pressions {#atelier-consignes}
+## Atelier — Deux formes de conformisme {#atelier-consignes}
 
 **Équipes de trois ou quatre · Une personne porte-parole**
 
-Trois variantes fictives de la même scène. Pénélope sait que le rendez-vous était prévu.
+Deux variantes de la même scène. Pénélope comptait confirmer que Sélina avait rendez-vous après l’école.
 
-**A.** Elle voulait le confirmer. La classe se tait et deux élèves se moquent d’une personne qui contredit la prof. Pénélope se tait pour éviter leurs moqueries.
+**A.** Des élèves se moquent d’une personne qui contredit la prof. Pénélope se tait et reste convaincue que le rendez-vous était après l’école.
 
-**B.** Sélina demande à Pénélope de confirmer le rendez-vous à la prof. Pénélope accepte et le confirme.
-
-**C.** La prof ordonne à Pénélope d’attendre son tour. Pénélope voudrait répondre tout de suite, mais elle attend.
+**B.** Des élèves lui montrent un message de la mère de Sélina qui indique une autre heure. Pénélope se tait et pense désormais qu’elle s’était trompée.
 
 ::: {.notes}
-Trois minutes de consignes avec la diapo suivante. Traiter chaque variante comme une situation indépendante. Vérifier que les équipes cherchent l’indice du déclencheur avant de nommer le concept. Les trois catégories générales ont été définies avant la pause. Accommodement de proximité; ne pas imposer de récit personnel. Vérifier que chacun comprend qu’il faut analyser les cas, et non envoyer un message aux personnages.
+Trois minutes de consignes avec la diapo suivante. Faire lire les deux variantes comme des situations indépendantes. Expliquer qu’on comparera à la fois ce qui fait changer la réponse et ce que Pénélope croit en privé. Autoriser une réflexion écrite et un travail de proximité. Aucun exemple personnel requis.
 :::
 
 ## Atelier — Les productions attendues {#atelier-travail}
@@ -457,30 +443,43 @@ Trois minutes de consignes avec la diapo suivante. Traiter chaque variante comme
 
 {{< include ../_minuterie.qmd >}}
 
-1. **Cas A, B et C.** Pour chacun, nommez la forme d’influence et relevez l’indice qui vous a guidés.
-2. **Cas A seulement.** Changez un détail pour que Pénélope se taise parce qu’elle reçoit une information qui la fait douter.
-3. **En équipe.** Proposez un geste que la prof pourrait faire pour permettre à Pénélope de donner sa version. Dites ce que ce geste changerait.
+1. **Cas A et B.** Pour chacun, nommez le type d’influence et indiquez si le jugement privé de Pénélope change. Relevez un indice pour chaque réponse.
+2. **Variante du cas A.** Changez un détail pour que Pénélope revoie aussi son jugement. Expliquez pourquoi votre détail produirait ce changement.
+3. **Transfert.** Proposez un geste que la prof pourrait faire pour recueillir les versions des élèves. Expliquez comment ce geste faciliterait une réponse sincère.
 
-**Au partage**, la personne porte-parole lit le détail modifié et explique pourquoi il change le choix de Pénélope.
+**Au partage**, la personne porte-parole présente le détail modifié et son effet.
 
 ::: {.notes}
-Lancer le minuteur seulement quand les questions de consigne sont réglées. Dix minutes pleines, sans débreffage anticipé. À cinq minutes, inviter à passer aux productions 2 et 3. Vérifier que chaque équipe sait quoi modifier dans le cas A et prépare une phrase pour expliquer le changement. Pour le partage, demander à la personne porte-parole de lire seulement le détail modifié et d’expliquer son effet.
+Lancer les dix minutes après les consignes. À cinq minutes, inviter les équipes à passer à la variante et au transfert. Recueillir des productions après le travail actif.
 :::
 
 ## Atelier — Débreffage et transfert {#atelier-debreffage visibility="hidden"}
 
-| Cas | Diagnostic | Indice décisif |
+| Cas | Ce qui motive le changement | Jugement privé |
 |---|---|---|
-| A | Conformisme, influence normative | Éviter les moqueries des autres élèves |
-| B | Acquiescement | Confirmer à la suite de la demande de Sélina |
-| C | Obéissance | Attendre son tour comme l’ordonne la prof |
+| A | Influence normative. Éviter les moqueries. | Elle garde sa conviction. |
+| B | Influence informationnelle. Elle se fie au message. | Elle revoit son jugement. |
 
-**Variante A :** les autres élèves montrent à Pénélope un message où le rendez-vous est indiqué à une autre heure. Elle hésite à confirmer ce qu’elle croyait savoir.
+**Variante A :** un témoin lui montre une preuve crédible que le rendez-vous a lieu à un autre moment.
 
-**Geste de l’enseignante :** demander à chaque témoin ce qu’il a entendu avant d’annoncer sa propre conclusion.
+**Transfert :** recueillir séparément ce que chaque témoin a vu ou entendu avant de discuter des réponses en groupe.
 
 ::: {.notes}
-Après les dix minutes, recueillir deux variantes de A avant de projeter cette diapo. Demander à chaque personne porte-parole de lire le détail modifié et d’expliquer son effet. Pendant les neuf minutes de partage et de débreffage, compléter le diagnostic des trois cas et discuter d’une action de transfert. Faire expliquer comment une invitation explicite à donner sa version facilite la prise de parole. En stage, essayer : « J’ai un élément qui pourrait aider à vérifier ce point. » B prépare l’étude des demandes en plusieurs étapes. Faire essayer une phrase factuelle qui ouvre un espace pour parler en stage.
+Après les dix minutes, demander aux équipes de présenter deux variantes. Pendant le partage et le débreffage, distinguer le silence observable, le motif et le jugement privé. Faire expliquer pourquoi un témoignage recueilli séparément peut limiter la pression des autres. En stage, demander ce que chaque personne a observé avant d’annoncer le diagnostic de l’équipe.
+:::
+
+## L’acquiescement {#acquiescement}
+
+L’**acquiescement** est un changement de comportement en réponse à une demande d’autrui.
+
+**Demande → décision d’accepter → comportement demandé**
+
+Sélina demande à Pénélope : « Peux-tu confirmer que tu étais là quand ma mère en a parlé? » Pénélope accepte.
+
+**Qu’est-ce qui change quand la demande arrive en plusieurs étapes?**
+
+::: {.notes}
+Reprendre la demande de Sélina à Pénélope. Faire repérer la demande et le geste accepté, puis rappeler le sens du terme chez Kelman pour éviter la confusion. Les quatre techniques sont expliquées aux p. 342–348 et dans le tableau 11.1 du manuel.
 :::
 
 ## L’attention insouciante et les demandes familières
@@ -494,7 +493,7 @@ Pénélope accepte de passer un mot à la prof après avoir entendu « parce que
 **Si la demande devient couteuse, la qualité de la raison prend davantage d’importance.**
 
 ::: {.notes}
-Après l’atelier, reprendre le cas B en une phrase : Pénélope accepte la demande de Sélina. Manuel p. 341–342 et glossaire p. 438. Étude de la photocopieuse : petite demande de passer avant autrui, sans raison, avec une vraie raison ou avec une justification qui répète simplement le but de photocopier. Pour la petite demande, une justification pauvre peut suffire; pour une demande plus importante, ce profil ne tient pas de la même manière. Demander ce que la personne aurait à examiner pour sortir du pilote automatique : cout, priorité et contenu réel de la raison. Le mot « parce que » n’est pas une formule qui fonctionne toujours.
+Demander ce que Pénélope a réellement examiné avant d’accepter. Manuel p. 341–342 et glossaire p. 438. Étude de la photocopieuse : petite demande de passer avant autrui, sans raison, avec une vraie raison ou avec une justification qui répète simplement le but de photocopier. Pour la petite demande, une justification pauvre peut suffire; pour une demande plus importante, ce profil ne tient pas de la même manière. Demander ce que la personne aurait à examiner pour sortir du pilote automatique : cout, priorité et contenu réel de la raison. Le mot « parce que » n’est pas une formule qui fonctionne toujours.
 :::
 
 ## Le pied dans la porte {#pied-dans-la-porte}
