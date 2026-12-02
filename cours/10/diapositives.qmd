@@ -235,18 +235,122 @@ Manuel p. 334; glossaire p. 439. La confidentialité est un détail du cas. Comp
 Manuel p. 334–335; glossaire p. 443. Chez Kelman, « acquiescement » désigne ici une acceptation publique liée à ses conséquences. Ces trois processus s’inscrivent ici dans l’étude du conformisme. Dans le tableau d’ouverture et le bloc qui suit l’atelier, le même terme désigne la réponse à une demande d’autrui. Identification : le changement dépend de la relation valorisée; intériorisation : il s’intègre aux valeurs de la personne et peut persister sans la source. L’intériorisation est la forme la plus stable dans ce modèle; ne pas présenter les trois formes comme trois étapes obligatoires. Demander ce qui arriverait si Pénélope changeait de groupe.
 :::
 
+## L’effet autocinétique {#demonstration-autocinetique}
+
+**Fixez le point lumineux.** À la fin, estimez en centimètres la distance qu’il vous a semblé parcourir. Gardez votre estimation pour vous.
+
+```{=html}
+<style>
+#autocinetique-lancer {
+  padding: .45em .85em;
+  border: 2px solid #123b5d;
+  border-radius: .25em;
+  background: #123b5d;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+#autocinetique-lancer:focus-visible {
+  outline: 3px solid #007b83;
+  outline-offset: 4px;
+}
+#autocinetique-ecran[open] {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: #000;
+  display: grid;
+  place-items: center;
+  cursor: none;
+  outline: none;
+}
+#autocinetique-ecran::backdrop { background: #000; }
+#autocinetique-point {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #eee;
+}
+@media print {
+  #autocinetique-lancer, #autocinetique-ecran { display: none; }
+}
+</style>
+<button type="button" id="autocinetique-lancer" aria-haspopup="dialog">Afficher le point (15 s)</button>
+<dialog id="autocinetique-ecran" aria-label="Point lumineux. Appuyez sur Échap pour terminer.">
+  <span id="autocinetique-point" aria-hidden="true"></span>
+</dialog>
+<p id="autocinetique-retour" role="status"></p>
+<script>
+(() => {
+  const button = document.getElementById('autocinetique-lancer');
+  const screen = document.getElementById('autocinetique-ecran');
+  const feedback = document.getElementById('autocinetique-retour');
+  let timeout;
+
+  function finishTrial() {
+    clearTimeout(timeout);
+    screen.close();
+    button.textContent = 'Rejouer (15 s)';
+    feedback.textContent = 'Notez votre estimation. Si vous n’avez perçu aucun déplacement, notez 0 cm.';
+  }
+
+  button.addEventListener('click', () => {
+    if (screen.open) return;
+    feedback.textContent = '';
+    screen.showModal();
+    timeout = setTimeout(finishTrial, 15000);
+  });
+
+  screen.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    finishTrial();
+  });
+
+  // Keep Reveal's navigation keys from interrupting the viewing period.
+  window.addEventListener('keydown', (event) => {
+    if (!screen.open) return;
+    event.stopImmediatePropagation();
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      finishTrial();
+    }
+  }, true);
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && screen.open) finishTrial();
+  });
+})();
+</script>
+```
+
+Réduisez l’éclairage si possible. **Échap** pour terminer l’essai.
+
+::: {.notes}
+Je passe le navigateur en plein écran avant de lancer l’essai. Je réduis les lumières qui éclairent l’écran pour atténuer les repères. Je demande une estimation individuelle, en centimètres et en silence, puis j’invite deux ou trois volontaires à partager leurs estimations, y compris 0 cm. Je peux relancer le même point et demander une deuxième estimation. Je passe à la diapo suivante pour révéler que le point est fixe et expliquer pourquoi entendre des estimations peut fournir un repère. Si tout le monde perçoit 0 cm, je demande quels repères restaient visibles (bord de l’écran, mur), puis je compare la salle au dispositif de Sherif. Sur un écran clair ou dans une salle éclairée, le mouvement apparent peut être faible ou absent.
+:::
+
 ## La formation d’une norme — L’étude de Sherif
 
 Dans l’obscurité, un point lumineux fixe **semble bouger** : c’est l’**effet autocinétique**.
 
-Les personnes estiment son déplacement, d’abord seules, puis en groupe, puis seules à nouveau.
+Sherif demande d’**estimer la distance** parcourue par le point. En groupe, les personnes donnent leur estimation à voix haute et entendent les autres.
 
 <div class="mecanisme">Estimations différentes → convergence en groupe → repère conservé ensuite.</div>
 
 La **normalisation** est la formation d’un repère commun par convergence des jugements.
 
 ::: {.notes}
-Manuel p. 332–334; résumé p. 356; effet autocinétique au glossaire p. 441. Le stimulus est fixe, l’impression de mouvement est réelle pour la personne. Le groupe n’a pas de réponse évidente à vérifier. Faire prédire si les estimations vont rester dispersées ou se rapprocher; donner ensuite le profil observé, sans nombres inventés. Le retour à une estimation individuelle montre que la norme de groupe peut rester le repère. Contraster avec Asch : une réponse perceptive claire y entre en conflit avec la majorité. Transfert : dans un nouveau stage, les conduites des collègues peuvent servir de repère quand la règle n’est pas encore connue.
+Manuel p. 332–334; résumé p. 356; effet autocinétique au glossaire p. 441. Le stimulus est fixe, l’impression de mouvement est réelle pour la personne. Le groupe n’a pas de réponse évidente à vérifier. Faire prédire si les estimations vont rester dispersées ou se rapprocher; donner ensuite le profil observé, sans nombres inventés. Dans les essais répétés de Sherif, les personnes qui commencent seules développent un repère individuel, puis leurs estimations se rapprochent en groupe. Dans les groupes qui commencent ensemble, le repère commun persiste ensuite dans les essais individuels. Sherif recueille des distances en pouces. Notre essai de 15 secondes sert à éprouver le jugement perceptif en classe; la convergence observée par Sherif repose sur des essais répétés. Contraster avec Asch : une réponse perceptive claire y entre en conflit avec la majorité. Transfert : dans un nouveau stage, les conduites des collègues peuvent servir de repère quand la règle n’est pas encore connue.
+
+[Étude originale de Sherif, 1935](https://brocku.ca/MeadProject/Sherif/Sherif_1935a/Sherif_1935a_3.html).
 :::
 
 ## Le jugement des lignes {#asch-prediction}
