@@ -171,11 +171,11 @@ Quitter temporairement les diapositives et ouvrir le PDF du plan de cours. Ne pa
 - Plan de cours officiel PSY1703, automne 2026.
 :::
 
-## Bienvenue à l’université! Comprenez que ce n'est plus le cégep {#travail-entre-les-seances}
+## Bienvenue à l’université! Surprise : Ce n'est plus le cégep {#travail-entre-les-seances}
 
-- **La différence entre le cégep et l'université est un peu analogue à celle entre le secondaire et le cégep**. En d'autres mots, il y a une période d'adaptation nécessaire car les exigences sont beaucoup plus élevées. Il y a plus de concepts à voir, plus de lectures à faire, et les examens sont plus difficiles. Vous êtes autonomes, et ce n'est pas seulement la matière vue en cours qui est à examen.
-- **Officiellement, l'université suggère 6h d'étude par semaine + 3 heures de cours (total de 9 heures par semaine par cours).** Cependant, ce chiffre peut varier en fonction de la capacité de chaque individu, de son rythme, et de ses connaissances et acquis antérieures. La note reflète votre maitrise de la matière.
-- **Il y a beaucoup de lectures à faire (1 chapitre par semaine).** Les personnes qui font les lectures à la dernière minute ne performent généralement pas bien dans le cours. Ainsi, si vous voulez une bonne note, il est absolument crucial que vous fassiez les lectures chaque semaine et que vous restiez à jour dans votre étude.
+- **La différence entre le cégep et l'université est un peu analogue à celle entre le secondaire et le cégep**. Les exigences sont beaucoup plus élevées et une période d'adaptation nécessaire. Il y a plus de concepts à voir, plus de lectures à faire, et les examens sont plus difficiles. La réussite du cours dépend de vous : vous êtes autonomes.
+- **L'université indique 6h d'étude par semaine + 3 heures de cours (total de 9 heures par semaine par cours).** Cependant, ce chiffre peut varier en fonction de votre capacité, rythme, et acquis antérieures. La note reflète votre maitrise de la matière.
+- **Il y a beaucoup de lectures à faire (1 chapitre par semaine).** Les personnes qui font les lectures à la dernière minute ne performent généralement pas bien dans le cours. Si vous voulez une bonne note, il est absolument crucial que vous fassiez les lectures chaque semaine.
 - **Les quiz et examens couvrent l'ensemble des chapitres assignés même lorsque les concepts n'ont pas été vus en classe.** Donc assurez-vous de bien étudier les chapitres.
 
 [Planifier sa charge de travail](https://labosage.com/fr/planifier-charge-travail/) · [Comprendre le curriculum caché](https://labosage.com/fr/curriculum-cache/)
