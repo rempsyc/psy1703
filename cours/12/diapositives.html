@@ -1535,46 +1535,13 @@ document.addEventListener("DOMContentLoaded", () => {
 </section>
 <section id="video-val-dor" class="slide level2">
 <h2>Les relations entre Autochtones et non-Autochtones à Val-d’Or</h2>
-<div id="lecteur-val-dor" style="width:960px; aspect-ratio:16/9; margin:0 auto;" aria-label="La Commission Viens commence ses travaux à Val-d’Or"></div>
-<script>
-(() => {
-  let player;
-  let requested = false;
-  const showError = () => {
-    const container = document.getElementById('lecteur-val-dor');
-    container.textContent = 'Le lecteur de Radio-Canada est temporairement indisponible.';
-  };
-  const onSlide = ({ currentSlide }) => {
-    if (currentSlide.id !== 'video-val-dor') {
-      player?.api.pause();
-      return;
-    }
-    if (requested) return;
-    requested = true;
-    const script = document.createElement('script');
-    script.src = 'https://services.radio-canada.ca/media/player/js/prod?version=latest';
-    script.addEventListener('error', showError);
-    script.addEventListener('load', () => {
-      try {
-        player = RadioCanadaPlayer.initPlayerJs('lecteur-val-dor', 7733511, 'medianet', { autoplay: false });
-      } catch {
-        showError();
-      }
-    });
-    document.head.append(script);
-  };
-  document.addEventListener('DOMContentLoaded', () => {
-    Reveal.on('ready', onSlide);
-    Reveal.on('slidechanged', onSlide);
-    if (Reveal.isReady()) onSlide({ currentSlide: Reveal.getCurrentSlide() });
-  });
-})();
-</script>
+<iframe data-src="https://ici.radio-canada.ca/article/info/1037977/tensions-blancs-autochtones-val-dor-apaisement" title="Radio-Canada — Les tensions commencent à s’apaiser à Val-d’Or" width="1450" height="640" style="display:block; max-width:100%; margin:0 auto; border:1px solid #ccd6dc" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen="">
+</iframe>
 <div class="credit">
 <p>Radio-Canada · Jean-Philippe Robillard · 2017 · 6 min 34 s</p>
 </div>
 <aside class="notes">
-<p>Situer le reportage au début des travaux de la commission Viens, à Val-d’Or en 2017. Le relier aux témoignages sur les services publics et demander ce qui relève des gestes individuels et ce qui relève des pratiques institutionnelles. Si j’évoque Joyce Echaquan, rappeler que son décès a eu lieu à Joliette en 2020.</p>
+<p>Faire défiler la fenêtre de Radio-Canada jusqu’au reportage « La Commission Viens commence ses travaux à Val-d’Or », puis lancer la lecture dans la page. Situer le reportage au début des travaux de la commission Viens, à Val-d’Or en 2017. Le relier aux témoignages sur les services publics et demander ce qui relève des gestes individuels et ce qui relève des pratiques institutionnelles. Si j’évoque Joyce Echaquan, rappeler que son décès a eu lieu à Joliette en 2020.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
