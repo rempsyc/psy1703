@@ -335,22 +335,24 @@ Proposez une chanson ou une photo de votre animal de compagnie.
 Annoncer oralement l’heure de retour. Tirage indépendant habituel si les propositions sont disponibles. Pour la question ouverte de pause : réponses multiples, J’aime et images activés, minuterie dix minutes, modération désactivée; vérifier avant de projeter. Au retour, atelier.
 :::
 
-## Les gestes discriminatoires — Atelier {#atelier}
+## Les préjugés et la discrimination — Atelier {#atelier}
 
 {{< include ../_minuterie.qmd >}}
 
 **Équipes de trois ou quatre · 10 minutes de travail après les consignes**
 
-1. Choisissez un **geste discriminatoire observé** ou un cas public, par exemple dans un reportage.
-2. Décrivez le **traitement différent** et son effet sur la personne concernée.
-3. Nommez un **geste d’intervention** qui a été fait ou que vous pourriez poser comme témoin.
+**Objectif.** Reconnaitre les préjugés et la discrimination au Québec. Un préjugé peut circuler même quand personne ne cherche à nuire.
 
-Décrivez les gestes sans citer les propos blessants ni identifier les personnes. Vous pouvez passer votre tour.
+1. Relevez un **préjugé entendu au Québec** ou repéré dans un cas public québécois. Reformulez-le dans vos mots.
+2. Décrivez un **geste discriminatoire observé** et précisez le traitement différent. Vous pouvez partir du même cas ou d’un autre.
+3. Nommez une **façon de dénoncer le préjugé ou d’intervenir** face au geste, à partir d’une réaction observée ou possible.
+
+Évitez de répéter les insultes et d’identifier les personnes. Vous pouvez passer votre tour.
 
 ::: {.notes}
-Lancer dix minutes pleines après les consignes. Proposer le reportage vu en classe comme cas de départ. Chaque personne peut passer son tour ou travailler par écrit. Si un propos visant un groupe est repris, intervenir calmement : « Décrivons le geste et ses effets sans reprendre les mots qui visent le groupe. »
+Lancer dix minutes pleines après les consignes. Proposer *La leçon de discrimination* comme cas public québécois. Chaque personne peut passer son tour ou travailler par écrit. Au besoin, aider à nommer le préjugé en le reformulant. Faire distinguer l’intention de la personne qui relaie le propos et l’effet que le propos peut avoir.
 
-Au tour de table, inviter chaque équipe à partager un geste d’intervention, sans raconter le cas personnel qui l’a inspiré. Au besoin, donner un exemple qui se transpose en stage : demander sur quel critère repose une décision, offrir un soutien en privé ou solliciter une personne responsable. Passer ensuite aux niveaux d’explication des préjugés.
+Au tour de table, inviter chaque équipe à partager un exemple qu’elle souhaite rendre public et une façon d’y répondre. Demander l’accord avant de relayer un récit apporté par quelqu’un d’autre. Faire ressortir que des préjugés circulent et que des gestes discriminatoires se produisent au Québec. Pour dénoncer une généralisation, on peut dire : « Tu attribues la même caractéristique à tout un groupe. Qu’est-ce qui justifie ce jugement dans cette situation? » Passer ensuite aux niveaux d’explication des préjugés.
 :::
 
 ## Les niveaux d’explication des préjugés
