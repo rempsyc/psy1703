@@ -144,7 +144,7 @@ La **catégorisation sociale** consiste à classer les personnes selon leur appa
 |---|---|---|
 | Simon et Sélina | Les hommes et les femmes | Les hommes seraient plus forts et plus débrouillards. |
 
-**Que faudrait-il observer pour juger de l’habileté de Simon ou de Sélina à une épreuve?**
+Pour juger de leur habileté, on peut observer comment Simon et Sélina résolvent la même épreuve avec le même matériel.
 
 ::: {.notes}
 Manuel p. 391–392 et glossaire p. 439. Faire repérer le moment où la discussion passe de Simon et Sélina aux hommes et aux femmes. Nommer les groupes relève de la catégorisation. Attribuer un trait à leurs membres relève du stéréotype. Pour juger la débrouillardise dans une épreuve, proposer de regarder comment chaque personne résout le même problème avec le matériel à sa disposition. Relier cette distinction au cours sur la cognition sociale.
@@ -193,11 +193,11 @@ Projeter de 0:00 à 7:40. Si le lecteur intégré ne démarre pas, ouvrir le pre
 
 ## La théorie de l’identité sociale {#identite-sociale}
 
-Selon **Tajfel et Turner**, nos appartenances contribuent à définir qui nous sommes. Quand un groupe compte pour nous, nous cherchons à le voir sous un jour favorable en le comparant à d’autres groupes. Une comparaison favorable peut alors nous valoriser en tant que membres du groupe.
+L’**identité sociale** est la part de la définition de soi liée à nos appartenances à des groupes, à la valeur que nous leur accordons et aux émotions qu’elles suscitent.
+
+Selon la **théorie de l’identité sociale de Tajfel et Turner**, nous cherchons à maintenir une identité sociale positive. Quand un groupe compte pour nous, nous cherchons à le voir sous un jour favorable en le comparant à d’autres groupes. Une comparaison favorable peut alors nous valoriser en tant que membres du groupe.
 
 **Variante fictive des olympiades.** Sélina se reconnait dans l’équipe des filles. Quand l’équipe remporte le relais, elle s’exclame « On a gagné! », même si elle n’a pas couru.
-
-**Si Sélina assistait au même relais sans s’identifier à l’équipe, que prédit la théorie au sujet de sa fierté?**
 
 ::: {.notes}
 Manuel p. 420–423. L’identité sociale est la part de la définition de soi qui vient des appartenances, de leur valeur et de leur signification affective. Faire décomposer « On a gagné! » : Sélina se reconnait dans l’équipe, le résultat est favorable par rapport à l’autre équipe et la fierté tient au fait d’en être membre. Comme spectatrice qui ne s’identifie pas à l’équipe, elle pourrait apprécier le relais et ressentir moins de fierté liée à cette victoire. L’autocatégorisation (p. 391–393) aide à expliquer quand elle pense en termes de « nous ». Ici, faire ressortir comment la comparaison entre les équipes donne de la valeur à cette appartenance. [Tajfel et Turner (1986)](https://ia802305.us.archive.org/23/items/15341_Readings/15341_Readings/Intergroup_Conflict/Tajfel_%26_Turner_Psych_of_Intergroup_Relations_CH1_Social_Identity_Theory_text.pdf#page=6).
@@ -237,7 +237,7 @@ Vous proposez une répartition de **six créneaux d’entrainement** entre elles
 
 Réfléchissez une première fois. Imaginez ensuite que vous appartenez à A.
 
-**Quelle raison justifierait de changer votre répartition?**
+**Notez en privé si votre répartition changerait et ce qui motiverait votre décision.**
 
 ::: {.notes}
 Recueillir une prédiction et garder les décisions privées. Si rien ne change, le dire. Passer ensuite au protocole étudié dans le chapitre.
@@ -314,7 +314,7 @@ Glossaire p. 448 (stéréotype), p. 446 (préjugé), p. 440 (discrimination). Fa
 
 **Variante fictive des olympiades.** Sélina a déjà réussi le parcours d’adresse. On lui confie la préparation du matériel et on réserve l’épreuve aux gars, en supposant qu’ils sont plus débrouillards.
 
-**Quelle information serait pertinente pour attribuer ce rôle?**
+La réussite de Sélina au parcours est un indice pertinent pour attribuer ce rôle.
 
 ::: {.notes}
 Faire relever l’expérience de Sélina et le motif explicite de l’exclusion. Demander à toutes les personnes ce qu’elles ont déjà fait et à quelle épreuve elles souhaitent participer.
@@ -404,9 +404,9 @@ Annoncer oralement l’heure de retour. Tirage indépendant habituel si les prop
 
 **Équipes de trois ou quatre · 10 minutes de travail après les consignes**
 
-1. Quels **préjugés avez-vous entendus** dans votre entourage, au Québec ou ailleurs?
-2. Quels **gestes discriminatoires avez-vous observés**? Décrivez le traitement différent.
-3. Comment **avez-vous réagi ou vu quelqu’un réagir**? Que pourriez-vous faire dans une situation semblable?
+1. Relevez des **préjugés entendus** dans votre entourage, au Québec ou ailleurs.
+2. Décrivez des **gestes discriminatoires observés** et le traitement différent.
+3. Donnez un exemple de **réaction que vous avez eue ou observée**, ou proposez un geste possible dans une situation semblable.
 
 Vous pouvez partir d’un cas public. Partagez ce que vous souhaitez, sans nommer les personnes.
 
@@ -416,12 +416,9 @@ Prendre trois minutes de consignes, puis lancer dix minutes pleines. Laisser un 
 
 ## La discrimination — Débreffage de l’atelier {#debreffage}
 
-**Qu’avez-vous remarqué dans les situations discutées?**
-
-- Quel jugement portait sur un groupe? Quel traitement différent était observable?
-- Quel geste a aidé ou aurait pu aider?
-
-**En stage ou au travail, à qui pourriez-vous demander du soutien pour agir?**
+- Distinguez le **jugement sur le groupe** du **traitement observé**.
+- Nommez un **geste qui a aidé ou qui aurait pu aider**.
+- En stage ou au travail, repérez une **personne à qui demander du soutien**.
 
 ::: {.notes}
 Donner neuf minutes au partage, au débreffage et au transfert. Accueillir deux ou trois exemples volontaires, puis demander ce qui relie le propos, l’attitude et le traitement. Reconnaître que ces récits montrent des situations qui existent autour de nous. Les récits partagés en classe ne permettent pas d’en estimer la fréquence. Au tableau, relever des gestes sans détails personnels : demander sur quel critère repose la décision, soutenir la personne concernée en privé, solliciter une personne responsable ou revoir une pratique avec l’équipe. Faire préciser ce qu’une personne témoin pourrait faire sur le moment et après.
@@ -504,7 +501,7 @@ Faire défiler la fenêtre de Radio-Canada jusqu’au reportage « La Commission
 
 À Kingston, des personnes étudiantes jouent le rôle de responsables du recrutement. Elles écoutent des extraits en anglais et évaluent l’aptitude de chaque candidat pour **quatre postes**.
 
-**L’écart entre les accents sera-t-il semblable d’un poste à l’autre?**
+L’étude compare les évaluations selon **l’accent du candidat** et **le poste à pourvoir**.
 
 ::: {.notes}
 Manuel p. 410–411. Deux ensembles de locuteurs, accent canadien-anglais local ou accent étranger. Profils comparables et accents jugés aussi compréhensibles. Faire prédire avant de montrer le graphique. L’étude mesure des jugements d’aptitude dans une simulation.
@@ -549,7 +546,7 @@ Selon Allport, les échanges entre membres de groupes différents peuvent **réd
 - Les deux équipes se disputent un seul trophée.
 - Les mêmes équipes contribuent ensemble à terminer un parcours contre la montre.
 
-**Dans quelle version les jugements sur l’autre groupe pourraient-ils changer?**
+Dans le parcours contre la montre, chaque équipe peut voir l’autre contribuer à leur réussite commune.
 
 ::: {.notes}
 Revenir au déjeuner de *Ramdam*, où les personnages généralisent à propos des garçons et des filles. Faire choisir la version où ces jugements ont le plus de chances d’évoluer, et demander pourquoi. Dans la seconde version, chaque équipe voit l’autre apporter une contribution utile. Pour vérifier la prédiction, comparer les jugements sur l’autre groupe avant et après l’épreuve dans les deux versions. Distinguer un jugement qui change sur une personne et une impression qui change sur son groupe.
@@ -586,8 +583,6 @@ Annoncer l’heure de retour. Même réglage de pause et même rituel que pour l
 
 **Un but commun devient mobilisateur quand les contributions se complètent.**
 
-Qu’est-ce qui manque si chaque équipe prépare tout de son côté et compare ensuite ses résultats?
-
 ::: {.notes}
 Faire nommer la dépendance entre contributions. Reprendre Sherif (p. 419–420) : les jeunes des deux équipes doivent résoudre ensemble des problèmes qui les touchent tous, comme rétablir l’approvisionnement en eau. Les relations s’améliorent après plusieurs expériences de coopération. Faire le lien avec les classes interdépendantes où chaque élève détient une partie du matériel (p. 432).
 :::
@@ -598,7 +593,7 @@ Plus tard dans *Les Olympiades*, Magalie propose des olympiades familiales qui o
 
 En 2009, à **Herzogenaurach**, des membres du personnel d’**Adidas et de Puma** jouent dans des équipes mêlant les deux entreprises, lors de la Journée internationale de la paix.
 
-**Comment modifier les épreuves pour que les deux équipes aient besoin l’une de l’autre?**
+Dans ces équipes mixtes, chaque but profite à des collègues des deux entreprises.
 
 ::: {.credit}
 [Ramdam — Les Olympiades](https://www.tv5plus.ca/ramdam-500128351/saisons/2/episodes/24) · [Le match Adidas–Puma](https://about.puma.com/en/newsroom/news/adidas-and-puma-together-peace-employees-play-football-global-peace-day-2009)
@@ -678,7 +673,7 @@ Dans une étude préenregistrée que j’ai réalisée avec **Jay Olson, Sonia K
 | **Perspective imaginée** | À partir d’une photo, elle imagine une journée du point de vue de cette personne. |
 | **Témoin** | Elle imagine une journée de sa propre vie. |
 
-**Prédiction : quels résultats changeraient, l’empathie, le sentiment de proximité ou le score au TAI?**
+Nous avons mesuré séparément **l’empathie**, **le sentiment de proximité** et **les associations implicites**.
 
 ::: {.notes}
 Relier au cours sur le soi : la synchronisation peut favoriser le sentiment de propriété de corps. Recueillir une prédiction distincte sur chaque mesure. Avant la vidéo, demander de repérer ce qui est synchronisé et le point de vue que la personne voit dans le casque.
