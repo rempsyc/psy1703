@@ -541,30 +541,32 @@ Une seule aire d’entrainement est disponible et les deux équipes des olympiad
 Manuel p. 419–420 et glossaire p. 449. Faire comparer le créneau attribué par préférence et l’impossibilité de satisfaire deux demandes simultanées. Raconter l’étude de Sherif en trois temps : équipes dans un camp, compétition pour des prix, puis problèmes exigeant leurs efforts conjoints. Faire prédire si le simple fait de se côtoyer suffira.
 :::
 
-## Le contact intergroupe {#contact}
+## L’hypothèse du contact d’Allport {#contact}
 
-Le **contact intergroupe** désigne les interactions entre membres de groupes différents.
+Selon Allport, les échanges entre membres de groupes différents peuvent **réduire les préjugés**, surtout quand les groupes coopèrent sur un pied d’égalité vers un but commun, avec l’appui des personnes responsables.
 
-**Se côtoyer et coopérer dans de bonnes conditions ne sont pas la même situation.**
+**Deux suites fictives aux olympiades de *Ramdam***
 
-**Variante fictive.** Les deux équipes des olympiades se côtoient, mais elles concourent pour un seul trophée.
+- Les deux équipes se disputent un seul trophée.
+- Les mêmes équipes contribuent ensemble à terminer un parcours contre la montre.
+
+**Dans quelle version les jugements sur l’autre groupe pourraient-ils changer?**
 
 ::: {.notes}
-Faire prédire ce qui rendrait les échanges utiles ou tendus. Ne pas annoncer que la proximité suffit à réduire les préjugés. Préparer le tableau suivant : quel statut, quel objectif, quel mode de travail et quel soutien? Les noms exacts des conditions seront harmonisés au manuel au prochain tour.
+Revenir au déjeuner de *Ramdam*, où les personnages généralisent à propos des garçons et des filles. Faire choisir la version où ces jugements ont le plus de chances d’évoluer, et demander pourquoi. Dans la seconde version, chaque équipe voit l’autre apporter une contribution utile. Pour vérifier la prédiction, comparer les jugements sur l’autre groupe avant et après l’épreuve dans les deux versions. Distinguer un jugement qui change sur une personne et une impression qui change sur son groupe.
 :::
 
-## Les conditions du contact
+## Les conditions du contact selon Allport {#les-conditions-du-contact}
 
-| Condition | Changement aux olympiades |
+| Condition | Ce qu’on change dans les olympiades fictives |
 |---|---|
-| **Statut égal dans la situation** | Même droit de proposer et de décider. |
-| **Buts communs** | Finir ensemble un parcours contre la montre. |
-| **Coopération** | Confier à chaque équipe une partie du parcours indispensable au résultat commun. |
-| **Soutien institutionnel** | La personne qui anime les jeux soutient les règles communes et les applique. |
-| **Possibilité de liens d’amitié** | Prévoir des rencontres répétées où les personnes peuvent apprendre à se connaitre. |
+| **Statut égal dans la situation** | Les deux équipes ont le même droit de proposer et de décider. |
+| **Buts communs** | Les deux équipes réussissent si elles terminent ensemble avant la fin du chrono. |
+| **Coopération entre les groupes** | Une équipe déchiffre les indices, l’autre assemble le matériel. Le parcours exige les deux contributions. |
+| **Soutien institutionnel** | La personne qui encadre les jeux fixe et fait respecter les règles de participation des deux équipes. |
 
 ::: {.notes}
-Manuel p. 430–432. Le chapitre regroupe la coopération et le but commun dans une même condition chez Allport. Les travaux présentés ensuite ajoutent l’amitié et la rencontre de membres variés de l’exogroupe. Demander quels éléments du parcours soutiennent chacune des conditions et si cela aide à dépasser l’impression de « cas exceptionnel ».
+Manuel p. 430–432. Le chapitre regroupe la coopération et les buts communs. Faire imaginer un score commun obtenu en additionnant les points de deux épreuves réalisées séparément. Les équipes partagent alors le résultat, même si elles n’ont jamais à travailler ensemble. Préciser que la possibilité de liens d’amitié et la rencontre de membres variés de l’autre groupe sont abordées dans des travaux ultérieurs. La méta-analyse de [Pettigrew et Tropp (2006)](https://doi.org/10.1037/0022-3514.90.5.751) indique que ces conditions favorisent la réduction des préjugés et que le contact peut aussi être bénéfique lorsqu’elles ne sont pas toutes réunies.
 :::
 
 ## Pause — 10 minutes {#pause-2}
