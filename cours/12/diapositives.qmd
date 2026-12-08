@@ -188,7 +188,7 @@ Chapitre 13, p. 391–393 et glossaire p. 438. La première situation vient de l
 :::
 
 ::: {.notes}
-Projeter de 0:00 à 7:40. Si le lecteur intégré ne démarre pas, ouvrir le premier lien et arrêter à 7:40. Faire distinguer le signe observable (les chaussures) de ce que les personnes en déduisent. Demander comment la même paire peut devenir un signe de loyauté dans cette ville. L’animation TED-Ed est une solution de rechange. Revenir au match mixte au bloc sur la coopération.
+Projeter de 0:00 à 7:40. Si le lecteur intégré ne démarre pas, ouvrir le premier lien et arrêter à 7:40. Faire distinguer le signe observable (les chaussures) de ce que les personnes en déduisent. Demander comment la même paire peut devenir un signe de loyauté dans cette ville. L’animation TED-Ed est une solution de rechange.
 :::
 
 ## La théorie de l’identité sociale {#identite-sociale}
@@ -339,18 +339,18 @@ Annoncer oralement l’heure de retour. Tirage indépendant habituel si les prop
 
 {{< include ../_minuterie.qmd >}}
 
-**Équipes de trois ou quatre · 10 minutes de travail après les consignes**
+**Équipes de quatre ou cinq · 10 minutes de travail après les consignes**
 
 **Objectif.** Reconnaitre les préjugés et la discrimination au Québec. Un préjugé peut circuler même quand personne ne cherche à nuire.
 
-1. Relevez un **préjugé entendu au Québec** ou repéré dans un cas public québécois. Reformulez-le dans vos mots.
+1. Relevez un **préjugé entendu au Québec**, par exemple dans votre famille ou votre cercle d’amis, ou repéré dans un cas public québécois. Reformulez-le dans vos mots.
 2. Décrivez un **geste discriminatoire observé** et précisez le traitement différent. Vous pouvez partir du même cas ou d’un autre.
 3. Nommez une **façon de dénoncer le préjugé ou d’intervenir** face au geste, à partir d’une réaction observée ou possible.
 
-Évitez de répéter les insultes et d’identifier les personnes. Vous pouvez passer votre tour.
+Choisissez une personne porte-parole pour le tour de table. Évitez de répéter les insultes et d’identifier les personnes.
 
 ::: {.notes}
-Lancer dix minutes pleines après les consignes. Proposer *La leçon de discrimination* comme cas public québécois. Chaque personne peut passer son tour ou travailler par écrit. Au besoin, aider à nommer le préjugé en le reformulant. Faire distinguer l’intention de la personne qui relaie le propos et l’effet que le propos peut avoir.
+Lancer dix minutes pleines après les consignes. Proposer *La leçon de discrimination* comme cas public québécois. Chaque équipe choisit qui prendra la parole. Au besoin, aider à nommer le préjugé en le reformulant. Faire distinguer l’intention de la personne qui relaie le propos et l’effet que le propos peut avoir.
 
 Au tour de table, inviter chaque équipe à partager un exemple qu’elle souhaite rendre public et une façon d’y répondre. Demander l’accord avant de relayer un récit apporté par quelqu’un d’autre. Faire ressortir que des préjugés circulent et que des gestes discriminatoires se produisent au Québec. Pour dénoncer une généralisation, on peut dire : « Tu attribues la même caractéristique à tout un groupe. Qu’est-ce qui justifie ce jugement dans cette situation? » Passer ensuite aux niveaux d’explication des préjugés.
 :::
@@ -513,45 +513,7 @@ Proposez une chanson ou une photo de votre animal de compagnie.
 {{< include _reconnexion.qmd >}}
 
 ::: {.notes}
-Annoncer l’heure de retour. Même réglage de pause et même rituel que pour la première. Au retour, reprendre le cas avec une coopération organisée, puis la dernière ronde.
-:::
-
-## Les buts communs et la coopération {#cooperation}
-
-**Variante fictive.** Pour gagner ensemble contre la montre, une équipe déchiffre les indices et l’autre assemble le matériel. Il faut les deux contributions pour terminer le parcours.
-
-**Un but commun devient mobilisateur quand les contributions se complètent.**
-
-::: {.notes}
-Faire nommer la dépendance entre contributions. Reprendre Sherif (p. 419–420) : les jeunes des deux équipes doivent résoudre ensemble des problèmes qui les touchent tous, comme rétablir l’approvisionnement en eau. Les relations s’améliorent après plusieurs expériences de coopération. Faire le lien avec les classes interdépendantes où chaque élève détient une partie du matériel (p. 432).
-:::
-
-## La compétition et la coopération — Deux tournois {#tournois-intergroupes}
-
-Plus tard dans *Les Olympiades*, Magalie propose des olympiades familiales qui opposent les gars et les filles.
-
-En 2009, à **Herzogenaurach**, des membres du personnel d’**Adidas et de Puma** jouent dans des équipes mêlant les deux entreprises, lors de la Journée internationale de la paix.
-
-Dans ces équipes mixtes, chaque but profite à des collègues des deux entreprises.
-
-::: {.credit}
-[Ramdam — Les Olympiades](https://www.tv5plus.ca/ramdam-500128351/saisons/2/episodes/24) · [Le match Adidas–Puma](https://about.puma.com/en/newsroom/news/adidas-and-puma-together-peace-employees-play-football-global-peace-day-2009)
-:::
-
-::: {.notes}
-Rappeler la proposition de Magalie, qui se situe après l’extrait projeté. Imaginer des équipes mixtes ou une épreuve où les deux équipes doivent contribuer au même résultat. Comparer ces deux changements. Dans le match Adidas–Puma, les marques étaient rivales avant l’évènement et le match poursuivait un objectif symbolique commun. L’évènement donne un exemple d’organisation du contact, sans permettre de savoir si les attitudes se sont durablement améliorées. En stage, demander quelle tâche oblige réellement à mettre en commun des compétences.
-:::
-
-## Les identités communes et les appartenances multiples
-
-« Notre équipe des gars » ou « notre équipe des filles » peut coexister avec **« notre famille »**.
-
-Les appartenances précédentes continuent d’exister.
-
-**Une identité commune peut élargir le “nous”; reconnaitre les différences permet aussi de nommer les besoins.**
-
-::: {.notes}
-Demander si « nous sommes tous pareils » permet de voir qu’une équipe n’a pas accès au même matériel : non. Faire préciser une règle commune et un besoin à vérifier séparément. Éviter de demander l’effacement d’une identité. Transfert au stage : construire un objectif commun tout en demandant les contraintes de chaque métier.
+Annoncer l’heure de retour. Même réglage de pause et même rituel que pour la première. Au retour, passer directement aux résultats des interventions sur les associations implicites.
 :::
 
 ## Les associations implicites — Les effets immédiats {#lai-2014}
