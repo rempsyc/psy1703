@@ -217,12 +217,18 @@ Glossaire p. 442 et chapitre p. 406. Dans la tâche de [Tajfel et al. (1971)](ht
 
 ## Le paradigme des groupes minimaux
 
-Le **paradigme des groupes minimaux** est une méthode expérimentale qui permet de vérifier si une simple catégorisation en groupes suffit à faire apparaitre un favoritisme envers son groupe.
+Le **paradigme des groupes minimaux** est une situation expérimentale où seule la catégorisation en groupes est manipulée. On mesure ensuite ses effets sur la façon dont les personnes traitent les membres de leur **endogroupe** et de l’**exogroupe**.
 
-Dans une expérience de Tajfel, des élèves croyaient avoir été classés selon leur préférence pour les tableaux de **Klee** ou de **Kandinsky**. Pour répartir les points, ils connaissaient le groupe des élèves à qui ils les attribuaient, mais leur identité restait anonyme. Il n’y avait ni interaction entre les groupes ni rivalité préalable.
+Les participants répartissent des points entre des personnes anonymes des deux groupes. Le groupe est la seule information qu’ils ont sur les destinataires. Dans une étude, les participants favorisent leur endogroupe même lorsqu’ils savent que leur appartenance a été déterminée au hasard.
+
+**À retenir.** Une répartition arbitraire en groupes peut suffire à produire du favoritisme proendogroupe, sans interaction directe ni rivalité préalable.
+
+::: {.credit}
+[Tajfel et al. (1971)](https://doi.org/10.1002/ejsp.2420010202) · [Billig et Tajfel (1973)](https://doi.org/10.1002/ejsp.2420030103)
+:::
 
 ::: {.notes}
-Manuel p. 420–421 et glossaire p. 445. Les préférences annoncées servent à créer les groupes, même si les élèves sont attribués au hasard. Chaque élève répartit les points entre d’autres personnes et ne gagne rien par sa propre décision. L’intérêt du protocole est d’isoler le rôle de la catégorisation. Reprendre brièvement la robe du cours 1, puis présenter les résultats des études classiques.
+Manuel p. 420–421 et glossaire p. 445. Chez Tajfel et ses collègues, des élèves croyaient avoir été répartis selon leur préférence pour des œuvres de Klee ou de Kandinsky. Billig et Tajfel montrent que des groupes attribués explicitement au hasard peuvent aussi susciter du favoritisme. Les participants ne gagnent rien par leur propre décision. Certaines personnes maximisent l’écart entre les groupes, d’autres privilégient l’équité. Reprendre la robe du cours 1 comme exemple de formation de groupes à partir d’une différence sans rapport avec leurs habiletés.
 :::
 
 ## {#robe-cours-1 data-menu-title="La robe du cours 1" aria-label="La robe du cours 1"}
@@ -233,25 +239,6 @@ Manuel p. 420–421 et glossaire p. 445. Les préférences annoncées servent à
 Rappeler pourquoi j’ai formé les équipes « blanc et or » et « bleu et noir » au cours 1. Demander si l’exercice a donné l’occasion de faire connaissance ou de se rapprocher. Les équipes du cours ont discuté ensemble, alors que les tâches des études classiques étaient anonymes.
 
 Photographie de Cecilia Bleasdale (2015), reprise du cours 1. [Source scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC5812438/figure/F1/)
-:::
-
-## Les groupes minimaux — Les études classiques {#groupes-minimaux-etudes}
-
-| Étude | Comparaison et résultat |
-|---|---|
-| **Tajfel et ses collègues** | Dans une tâche de répartition, les élèves favorisent leur groupe. Certaines décisions creusent l’écart, même au prix de gains plus faibles pour leur propre groupe. |
-| **Billig et Tajfel** | Même avec une attribution au hasard, le fait d’introduire des groupes peut orienter la répartition. L’équité compte aussi dans les choix. |
-
-**Une appartenance suffit parfois à modifier une décision, même sans rivalité préalable.**
-
-::: {.credit}
-[Tajfel et al. (1971)](https://doi.org/10.1002/ejsp.2420010202) · [Billig et Tajfel (1973)](https://doi.org/10.1002/ejsp.2420030103)
-:::
-
-::: {.notes}
-Comparer deux répartitions fictives : 10 à son groupe et 8 à l’autre, ou 12 à chacun. Dans le premier choix, son groupe obtient moins en valeur absolue, mais mène de deux points. Expliquer que les études portent sur des choix de répartition. Elles n’établissent pas que chaque personne préfère son groupe ni que les personnes développent forcément de l’hostilité. Revenir à la scène du journal : les catégories deviennent saillantes et peuvent orienter ce qu’on attribue aux personnes. Introduire ensuite ce que l’on croit, ressent et fait.
-
-Si j’ai une minute, mentionner [Van Bavel, Packer et Cunningham (2008)](https://doi.org/10.1111/j.1467-9280.2008.02214.x). Les personnes sont assignées au hasard à des équipes comprenant des personnes noires et blanches. En IRMf, l’amygdale répond davantage aux visages de leur nouvelle équipe qu’à ceux de l’autre équipe. Demander si cette activité suffit à conclure à la peur ou à l’hostilité : la comparaison porte sur des visages de son groupe et suggère que le contexte d’appartenance compte dans la réponse. Garder la carte des régions cérébrales en réserve dans la capsule.
 :::
 
 ## La catégorisation et les groupes en classe {#video-lecon-discrimination}
@@ -272,36 +259,14 @@ Reportage initial de 2006 (Pasquale Turbide, Lucie Payeur). [Contexte et guide p
 
 ## Les stéréotypes, les préjugés et la discrimination {#distinctions}
 
-| Notion | Définition courte | Dans l’extrait et ses prolongements |
-|---|---|---|
-| **Stéréotype** | Croyance qu’un groupe de personnes entretient au sujet des caractéristiques des membres d’un groupe social. | Dans l’extrait, Claude présente les hommes comme plus forts et plus débrouillards. |
-| **Préjugé** | Attitude négative généralisée envers les membres d’un exogroupe et fondée uniquement sur leur appartenance à ce groupe. | Variante fictive. Éprouver du mépris pour l’équipe des filles en raison de leur genre. |
-| **Discrimination** | Tout comportement négatif dirigé contre une personne et reflétant une attitude défavorable uniquement fondée sur l’appartenance à un exogroupe donné. | Variante fictive. Refuser aux filles l’accès à une épreuve parce que ce sont des filles. |
+**Stéréotype.** Croyance qu’un groupe de personnes entretient au sujet des caractéristiques des membres d’un groupe social.
+
+**Préjugé.** Attitude négative généralisée envers les membres d’un exogroupe et fondée uniquement sur leur appartenance à ce groupe.
+
+**Discrimination.** Tout comportement négatif dirigé contre une personne et reflétant une attitude défavorable uniquement fondée sur l’appartenance à un exogroupe donné.
 
 ::: {.notes}
-Glossaire p. 448 (stéréotype), p. 446 (préjugé), p. 440 (discrimination). Faire comparer ce qui est cru, ce qui est ressenti et ce qui est fait. Un comportement discriminatoire peut aussi découler d'une pratique organisationnelle sans intention individuelle établie (p. 407).
-:::
-
-## La discrimination dans la répartition des tâches
-
-**Variante fictive des olympiades.** Sélina a déjà réussi le parcours d’adresse. On lui confie la préparation du matériel et on réserve l’épreuve aux gars, en supposant qu’ils sont plus débrouillards.
-
-La réussite de Sélina au parcours est un indice pertinent pour attribuer ce rôle.
-
-::: {.notes}
-Faire relever l’expérience de Sélina et le motif explicite de l’exclusion. Demander à toutes les personnes ce qu’elles ont déjà fait et à quelle épreuve elles souhaitent participer.
-:::
-
-## La confirmation des stéréotypes
-
-**Variante fictive.** En supposant que Sélina est moins débrouillarde, l’arbitre lui laisse moins d’essais sur le parcours.
-
-Après l’épreuve, l’arbitre retient qu’elle a réussi moins d’essais.
-
-**L’attente influence l’interaction; l’interaction devient ensuite une confirmation apparente.**
-
-::: {.notes}
-Faire prédire ce qui changerait si chaque personne avait le même nombre d’essais. L’attente a modifié l’occasion de réussir, puis le total des réussites a servi de confirmation. Faire proposer une règle identique pour les deux équipes.
+Glossaire p. 448 (stéréotype), p. 446 (préjugé), p. 440 (discrimination). Reprendre la généralisation de Claude dans Ramdam comme exemple de stéréotype. Dans La leçon de discrimination, le traitement différent des élèves selon la catégorie assignée donne un exemple de conduite. Une pratique organisationnelle peut aussi produire de la discrimination sans intention individuelle établie (manuel p. 407).
 :::
 
 ## Connectez-vous à Wooclap {#ronde-1}
