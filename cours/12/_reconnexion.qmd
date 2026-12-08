@@ -1,0 +1,12 @@
+:::: {.columns}
+::: {.column width="68%"}
+Scannez le **code QR** ou ouvrez [Wooclap](https://app.wooclap.com/XIXLMBZ).
+
+**Code de l’évènement : XIXLMBZ**
+
+Gardez cet onglet ouvert pour les rondes et les activités de pause.
+:::
+::: {.column width="32%"}
+[![](assets/qr-engagement.png){fig-alt="Code QR Wooclap XIXLMBZ pour les activités d’engagement" width="300"}](https://app.wooclap.com/XIXLMBZ?from=qr-code)
+:::
+::::

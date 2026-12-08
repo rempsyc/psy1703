@@ -10,7 +10,7 @@ Le cours du 10 novembre est annulé et l’examen 2 est reporté au 17 novembre.
 :::
 
 ::: {.callout-note title="Durée de l’examen final"}
-À la suite du retour sur l’examen 2, l’examen 3 du 15 décembre durera **120 minutes au maximum**, pour les mêmes **32 QCM et 8 réponses courtes**. Vous pourrez remettre votre copie et quitter plus tôt. Cette durée remplace celle indiquée dans le PDF ci-dessous; les mesures d’accommodement applicables sont maintenues.
+L’examen 3 du 15 décembre durera **180 minutes (3 heures) au maximum** et comportera **32 QCM et 8 réponses courtes**. Vous pourrez remettre votre copie et quitter plus tôt. Les mesures d’accommodement applicables sont maintenues.
 :::
 
 [Ouvrir ou télécharger le plan de cours (PDF)](documents/plan-de-cours-psy1703-a2026_v2.pdf){.btn .btn-primary target="_blank"}

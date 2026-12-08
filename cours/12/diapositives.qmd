@@ -1,0 +1,907 @@
+---
+title: "Psychologie sociale"
+subtitle: "Cours 12 — Les relations intergroupes"
+author: "Rémi Thériault"
+institute: "UQAR — PSY1703"
+date: 2026-12-08
+date-format: "D MMMM YYYY"
+lang: fr-CA
+title-image: "https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg"
+title-image-alt: "Un soldat canadien et un manifestant autochtone se font face lors de la résistance de Kanesatake en 1990."
+title-image-position: "50% 50%"
+title-image-fit: contain
+title-image-source: "https://artsandculture.google.com/asset/canadian-soldier-patrick-cloutier-and-protester-brad-laroque-come-face-to-face-during-a-standoff-at-the-kanesatake-reserve-in-oka-quebec-shaney-komulainen-canadian-press/wAEOuGW7plEBYw?hl=en"
+title-image-credit: "Résistance de Kanesatake (crise d’Oka), 1990 · Shaney Komulainen / La Presse canadienne"
+format:
+  revealjs:
+    theme: [simple, ../../_themes/slides.scss]
+    css: [../../_themes/title-photo.css, assets/cours12.css]
+    template-partials: [../../_templates/title-slide.html]
+    title-slide-attributes:
+      class: image-title
+    slide-number: c/t
+    show-slide-number: all
+    transition: fade
+    background-transition: fade
+    center: false
+    width: 1600
+    height: 900
+    margin: 0.08
+    navigation-mode: linear
+    controls: true
+    progress: true
+    history: true
+    hash: true
+    menu: true
+    overview: true
+    footer: "PSY1703 — Psychologie sociale · Automne 2026"
+    embed-resources: false
+pagetitle: "Cours 12 — Les relations intergroupes"
+description: "Stéréotypes, préjugés, discrimination et identité sociale."
+open-graph:
+  title: "PSY1703 — Psychologie sociale — Cours 12 — Les relations intergroupes"
+  description: "Stéréotypes, préjugés, discrimination et identité sociale."
+  image: "https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg"
+  image-alt: "Un soldat canadien et un manifestant autochtone se font face lors de la résistance de Kanesatake en 1990."
+twitter-card:
+  title: "PSY1703 — Psychologie sociale — Cours 12 — Les relations intergroupes"
+  description: "Stéréotypes, préjugés, discrimination et identité sociale."
+  image: "https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg"
+  image-alt: "Un soldat canadien et un manifestant autochtone se font face lors de la résistance de Kanesatake en 1990."
+  card-style: summary_large_image
+---
+
+## Quiz de lecture 9 — 1,25 % {#quiz-9}
+
+**Cours 10 et chapitre 11 · 8 questions · 10 minutes · Travail individuel**
+
+{{< include ../_minuterie.qmd >}}
+
+:::: {.columns}
+::: {.column width="58%"}
+Scannez le **code QR** ou ouvrez [Wooclap](https://app.wooclap.com/DYTJSSK).
+
+**Code de l’évènement : DYTJSSK**
+
+Utilisez votre identifiant UQAR selon les consignes.
+:::
+::: {.column width="42%"}
+[![](assets/qr-quiz09.png){fig-alt="Code QR du quiz 9, évènement Wooclap DYTJSSK" width="380"}](https://app.wooclap.com/DYTJSSK?from=qr-code)
+:::
+::::
+
+::: {.notes}
+Vérifier l’accès institutionnel avant de lancer les dix minutes. Les huit meilleurs quiz sur neuf comptent pour 10 %. Les questions et la clé sont conservées séparément; aucune question évaluée dans cette présentation. Prévoir la version papier si nécessaire.
+:::
+
+## Quiz et examen — quoi préparer? {#evaluations-debut}
+
+**Examen 3 · 15 décembre · 35 % · 180 minutes (3 heures) maximum**
+
+Cours **9, 10 et 12** · Chapitres **10, 11 et 13**.
+
+32 QCM + 8 réponses courtes · 56 points · **28 points cours / 28 points manuel**.
+
+Cours 11 annulé · Chapitre 12 facultatif, hors des lectures évaluées.
+
+**Aucun autre quiz : les 8 meilleurs sur 9 comptent pour 10 %.**
+
+::: {.notes}
+Le quiz terminé portait sur l’influence, pas sur le chapitre 13 lu pour aujourd’hui. L’identité sociale présentée aujourd’hui pourra faire partie de la matière du cours indiquée au guide; cela ne rend pas le chapitre 12 obligatoire. Rappeler carte étudiante, matériel d’écriture et identifiant UQAR. Les mesures individuelles confirmées s’appliquent.
+:::
+
+## Appréciation étudiante de l’enseignement {#appreciations}
+
+{{< include ../_minuterie.qmd >}}
+
+Remplissez le questionnaire du cours **PSY1703** maintenant, en classe.
+
+1. Ouvrez le portail étudiant de l’UQAR.
+2. Dans **Mon dossier**, ouvrez l’avis d’appréciation et choisissez **PSY1703**.
+
+[Ouvrir le portail étudiant de l’UQAR](https://portail.uqar.ca/){.btn .btn-primary}
+
+::: {.notes}
+Montrer le chemin Portail étudiant → Mon dossier et laisser le temps d’ouvrir le questionnaire. Lancer le minuteur de dix minutes, sortir du local et laisser le décompte projeté. Revenir à la fin du décompte et passer au plan de la séance.
+:::
+
+## Plan de la séance {#plan}
+
+1. **La catégorisation et l’identité sociale** — comprendre comment se forme un « nous ».
+2. **Les stéréotypes, les préjugés et la discrimination** — distinguer croyance, attitude et conduite.
+3. **La rivalité et la coopération entre groupes** — examiner comment réduire les préjugés et la discrimination.
+
+::: {.notes}
+Revenir un instant à la photo de couverture. En 1990, des Kanien’kehá:ka (Mohawks) de Kanesatake défendent des terres qu’ils revendiquent devant un projet d’agrandissement d’un golf. Demander : « Que voit-on sur la photo? Qu’est-ce que le cadrage laisse hors champ, par exemple l’histoire du territoire et les revendications de la communauté? » Relier les tensions intergroupes aux rapports de pouvoir, à la justice et aux préjugés envers les peuples autochtones.
+
+Passer directement à l’extrait de Ramdam. Après le visionnement, présenter les cas du kiosque comme des prolongements fictifs de l’extrait. Pour une question de compréhension, utiliser la classe, le forum Moodle ou venir me voir après la séance.
+:::
+
+## Les stéréotypes de genre dans Ramdam {#ramdam-olympiades}
+
+```{=html}
+<iframe id="ramdam-olympiades-player" width="1450" height="540" src="https://www.youtube.com/embed/0MKucbKWqT4?rel=0&amp;end=82" title="Ramdam — Les Olympiades, scène du journal" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<div style="margin-top:12px">
+<button type="button" onclick="document.getElementById('ramdam-olympiades-player').src='https://www.youtube.com/embed/0MKucbKWqT4?rel=0&amp;end=82&amp;autoplay=1'" style="font:inherit;font-size:26px;padding:8px 18px;cursor:pointer">Rejouer</button>
+</div>
+```
+
+::: {.credit}
+Ramdam · saison 2, épisode 1 · *Les Olympiades* · [Ouvrir sur YouTube](https://www.youtube.com/watch?v=0MKucbKWqT4) · [Version de la banque](https://www.youtube.com/watch?v=KBetSa3Hs3M)
+:::
+
+::: {.notes}
+Si le lecteur intégré ne démarre pas, ouvrir le premier lien et arrêter au début du générique, vers 1:20. Faire relever le passage de « Simon et Sélina » à « les hommes et les femmes ». Garder un exemple de généralisation au tableau pour y revenir quand j’introduirai la distinction entre croyance, attitude et conduite.
+:::
+
+## La catégorisation sociale {#categorisation}
+
+La **catégorisation sociale** applique aux êtres humains le processus qui segmente et classe les éléments de notre environnement en catégories.
+
+**Catégorie → attentes sur le groupe → interprétation de la personne**
+
+« Une personne du programme X » devient « une personne peu sociable », avant même une conversation.
+
+::: {.notes}
+Manuel p. 391–392 et glossaire p. 439. La catégorie organise l’information. Demander ce que l’étiquette nous apprend réellement sur l’expérience d’accueil de Constance. Relier au cours sur la cognition sociale.
+:::
+
+## L’homogénéité de l’exogroupe
+
+L’**exogroupe** est un groupe auquel on ne s’identifie pas; l’**endogroupe**, un groupe auquel on s’identifie.
+
+L’**effet d’homogénéité de l’exogroupe** consiste à percevoir les membres de l’autre groupe comme plus semblables entre eux.
+
+« Dans notre programme, les personnes sont très différentes. Dans l’autre, elles sont toutes pareilles. »
+
+::: {.notes}
+Faire distinguer l’évaluation négative et la ressemblance perçue : homogénéité ne veut pas simplement dire hostilité. Revenir aux critères du tableau d’ouverture : demander les expériences individuelles rend visible une diversité que l’étiquette masque. Une personne peut appartenir à plusieurs groupes selon la comparaison en cours.
+:::
+
+## La théorie de l’autocatégorisation {#autocategorisation}
+
+L’**autocatégorisation** est la mise en avant d’une de ses appartenances selon la situation.
+
+| Situation | Le « nous » pertinent |
+|---|---|
+| Simon et Sélina comparent les hommes et les femmes. | « Nous, les gars » ou « nous, les filles ». |
+| Ils préparent ensemble une activité à la maison. | « Nous, la famille qui organise l’activité ». |
+
+**La même personne peut se penser comme membre de différents groupes.**
+
+::: {.notes}
+Chapitre 13, p. 391–393 et glossaire p. 438. La première situation vient de l’extrait, la seconde est fictive. Demander ce qui a changé : la comparaison et l’appartenance mise en avant. La théorie de l’autocatégorisation explique quand et comment on se perçoit comme membre d’un groupe. En stage, penser « nous, les stagiaires » ou « nous, l’équipe qui accueille » ne rend pas les mêmes appartenances saillantes.
+:::
+
+## Herzogenaurach — La rivalité Adidas–Puma {#video-herzogenaurach}
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/i9225yKHUKc?rel=0&amp;end=460" title="Adidas contre Puma : la haine qui a créé deux empires — GRANDEUR &amp; CHUTE" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+[GRANDEUR & CHUTE · Adidas contre Puma](https://www.youtube.com/watch?v=i9225yKHUKc) · 0:00–7:40 · [Version TED-Ed · Van Bavel et Packer](https://www.youtube.com/watch?v=fNUQ8RnuUFk)
+:::
+
+::: {.notes}
+Projeter de 0:00 à 7:40. Si le lecteur intégré ne démarre pas, ouvrir le premier lien et arrêter à 7:40. Faire distinguer le signe observable (les chaussures) de ce que les personnes en déduisent. Demander comment la même paire peut devenir un signe de loyauté dans cette ville. L’animation TED-Ed est une solution de rechange. Revenir au match mixte au bloc sur la coopération.
+:::
+
+## L’identité sociale {#identite-sociale}
+
+L’**identité sociale** est la part de la définition de soi liée à ses appartenances, à la valeur qu’on leur accorde et à ce qu’elles nous font ressentir.
+
+« Je suis Constance » · « Nous sommes l’équipe du kiosque ».
+
+**Pourquoi le succès de cette équipe pourrait-il rendre Constance fière?**
+
+::: {.notes}
+Manuel p. 420–423. Le glossaire p. 443 donne aussi le sens de l’identité sociale dans la théorie de l’autocatégorisation : « catégorisation de soi comme membre d’un groupe ». Faire distinguer se reconnaitre dans une équipe et accorder de la valeur à cette appartenance. Si le temps le permet, illustrer la mobilité individuelle et la créativité sociale quand les comparaisons sont défavorables.
+:::
+
+## La comparaison sociale entre groupes
+
+Les deux équipes ont des points forts différents. Chacune valorise le sien :
+
+**« Nous avons accueilli plus de monde. »**
+
+**« Nous avons pris plus de temps avec chaque personne. »**
+
+**Choisir le critère de comparaison peut rendre son groupe plus valorisant.**
+
+::: {.notes}
+Les deux indicateurs peuvent être utiles. Faire demander le but commun avant de désigner une équipe meilleure. Relier à l’identité sociale : l’évaluation du groupe auquel je m’identifie peut contribuer à ma définition de moi. Transfert : annoncer les critères de réussite avant de connaitre le bilan de chaque équipe.
+:::
+
+## Le favoritisme proendogroupe
+
+Le **favoritisme proendogroupe** est la tendance à adopter une attitude plus favorable à l’égard des membres de son endogroupe qu’à l’égard de ceux d’exogroupes.
+
+Deux équipes demandent chacune une heure supplémentaire au kiosque. Sans comparer leurs besoins, Sélina réserve l’heure à son équipe.
+
+**Avantager « nous » peut créer une inégalité sans insulte envers « eux ».**
+
+::: {.notes}
+Glossaire p. 442 et chapitre p. 406. Faire distinguer donner davantage à son groupe et désavantager ou punir activement l’autre. Ici Sélina répartit l’heure pour les deux équipes. Décrire les critères de répartition permet de discuter la décision.
+:::
+
+## Les appartenances — Démonstration {#demonstration}
+
+Deux équipes fictives, **A** et **B**, ont des dossiers d’expérience identiques.
+
+Vous proposez une répartition de **six créneaux de présentation** entre elles.
+
+Réfléchissez une première fois. Imaginez ensuite que vous appartenez à A.
+
+**Quelle raison justifierait de changer votre répartition?**
+
+::: {.notes}
+Recueillir une prédiction et garder les décisions privées. Si rien ne change, le dire. Passer ensuite au protocole étudié dans le chapitre.
+:::
+
+## Le paradigme des groupes minimaux
+
+Des personnes sont réparties en **deux groupes arbitraires**. Elles distribuent des ressources à des membres anonymes de leur groupe et de l’autre groupe.
+
+**Un avantage pour son groupe peut apparaitre sans rivalité préalable.**
+
+::: {.notes}
+Dans les études classiques (manuel, p. 420–421 et glossaire p. 445), les décisions de répartition sont anonymes, sans interaction directe, sans conflit antérieur ni gain personnel lié à sa propre décision.
+:::
+
+## {#robe-cours-1 data-menu-title="La robe du cours 1" aria-label="La robe du cours 1"}
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c6bd/5812438/a14f8c3dad28/emss-76109-f001.jpg){fig-alt="Photographie d’une robe perçue comme bleue et noire par certaines personnes et comme blanche et dorée par d’autres." height="730" fig-align="center"}
+
+::: {.notes}
+Rappeler pourquoi j’ai formé les équipes « blanc et or » et « bleu et noir » au cours 1. Demander si l’exercice a donné l’occasion de faire connaissance ou de se rapprocher. Les équipes du cours ont discuté ensemble, alors que les tâches des études classiques étaient anonymes.
+
+Photographie de Cecilia Bleasdale (2015), reprise du cours 1. [Source scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC5812438/figure/F1/)
+:::
+
+## Les groupes minimaux — Les études classiques {#groupes-minimaux-etudes}
+
+| Étude | Comparaison et résultat |
+|---|---|
+| **Tajfel et ses collègues** | Dans une tâche de répartition, les élèves favorisent leur groupe. Certaines décisions creusent l’écart, même au prix de gains plus faibles pour leur propre groupe. |
+| **Billig et Tajfel** | Même avec une attribution au hasard, le fait d’introduire des groupes peut orienter la répartition. L’équité compte aussi dans les choix. |
+
+**Une appartenance suffit parfois à modifier une décision, même sans rivalité préalable.**
+
+::: {.credit}
+[Tajfel et al. (1971)](https://doi.org/10.1002/ejsp.2420010202) · [Billig et Tajfel (1973)](https://doi.org/10.1002/ejsp.2420030103)
+:::
+
+::: {.notes}
+Comparer deux répartitions fictives : 10 à son groupe et 8 à l’autre, ou 12 à chacun. Dans le premier choix, son groupe obtient moins en valeur absolue, mais mène de deux points. Expliquer que les études portent sur des choix de répartition. Elles n’établissent pas que chaque personne préfère son groupe ni que les personnes développent forcément de l’hostilité. Revenir à la scène du journal : les catégories deviennent saillantes et peuvent orienter ce qu’on attribue aux personnes. Introduire ensuite ce que l’on croit, ressent et fait.
+
+Si j’ai une minute, mentionner [Van Bavel, Packer et Cunningham (2008)](https://doi.org/10.1111/j.1467-9280.2008.02214.x). Les personnes sont assignées au hasard à des équipes comprenant des personnes noires et blanches. En IRMf, l’amygdale répond davantage aux visages de leur nouvelle équipe qu’à ceux de l’autre équipe. Demander si cette activité suffit à conclure à la peur ou à l’hostilité : la comparaison porte sur des visages de son groupe et suggère que le contexte d’appartenance compte dans la réponse. Garder la carte des régions cérébrales en réserve dans la capsule.
+:::
+
+## La catégorisation et les groupes en classe {#video-lecon-discrimination}
+
+```{=html}
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/iDyZf5xOLVY?rel=0&amp;end=574" title="Enjeux | La leçon de discrimination — Radio-Canada" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+```
+
+::: {.credit}
+[Radio-Canada · Enjeux · La leçon de discrimination](https://www.youtube.com/watch?v=iDyZf5xOLVY) · Extrait de 0:00 à 9:34
+:::
+
+::: {.notes}
+Après l’extrait, revenir à la formation des groupes sur la base de la taille. Demander à quel moment le classement devient une appartenance qui compte. Comparer à la robe, puis aux études de Tajfel. Dans le reportage, l’enseignante ajoute des jugements et des privilèges à la répartition. Chez Tajfel, les personnes prennent des décisions anonymes après une catégorisation minimale. Le passage sert d’abord à discuter de la création des groupes.
+
+Reportage initial de 2006 (Pasquale Turbide, Lucie Payeur). [Contexte et guide pédagogique à l’UQAM](https://actualites.uqam.ca/2008/la-lecon-de-discrimination/). Si le lecteur intégré ne démarre pas, ouvrir le lien et arrêter à 9:34.
+:::
+
+## Les catégories sociales au kiosque
+
+:::: {.columns}
+::: {.column width="55%"}
+Pour un kiosque d’accueil, Manolo répartit deux tâches : **présenter le projet au public** et **préparer le matériel**.
+
+Il connait le programme d’études des personnes volontaires, mais pas leur expérience.
+
+**Avant de choisir : quelle information demanderiez-vous?**
+:::
+::: {.column width="45%"}
+![](https://i.imgflip.com/1o00in.jpg){fig-alt="Un personnage pointe un papillon en le prenant pour un pigeon." width="500"}
+
+**« Un programme d’études… un indice d’aisance? »**
+
+::: {.credit}
+[Modèle du mème « Is This a Pigeon? » · Imgflip](https://imgflip.com/meme/Is-This-A-Pigeon)
+:::
+:::
+::::
+
+::: {.notes}
+Prendre trente secondes de réflexion, puis deux propositions. Dans le mème, le personnage voit un papillon et lui attribue une autre identité. Ici, Manolo connait le programme et risque d’en déduire une compétence qu’il n’a pas observée. Écrire au tableau « expérience de présentation », « préférence », « disponibilité ». Faire réutiliser ces critères pendant le débreffage de la ronde 2.
+:::
+
+## Les stéréotypes, les préjugés et la discrimination {#distinctions}
+
+| Notion | Définition courte | Au kiosque |
+|---|---|---|
+| **Stéréotype** | Croyance qu’un groupe de personnes entretient au sujet des caractéristiques des membres d’un groupe social. | « Les personnes de ce programme sont peu sociables. » |
+| **Préjugé** | Attitude négative généralisée envers les membres d’un exogroupe et fondée uniquement sur leur appartenance à ce groupe. | Éprouver de l’hostilité envers ces personnes. |
+| **Discrimination** | Tout comportement négatif dirigé contre une personne et reflétant une attitude défavorable uniquement fondée sur l’appartenance à un exogroupe donné. | Les écarter des présentations en raison de leur programme. |
+
+::: {.notes}
+Glossaire p. 448 (stéréotype), p. 446 (préjugé), p. 440 (discrimination). Faire comparer ce qui est cru, ce qui est ressenti et ce qui est fait. Un comportement discriminatoire peut aussi découler d'une pratique organisationnelle sans intention individuelle établie (p. 407).
+:::
+
+## La discrimination dans la répartition des tâches
+
+Constance a déjà animé trois kiosques. Manolo la place au matériel :
+
+« Les personnes de ton programme sont moins à l’aise avec le public. »
+
+**La croyance sur le groupe remplace ici l’information sur Constance.**
+
+Que faudrait-il changer dans la décision, au-delà de rendre la phrase plus polie?
+
+::: {.notes}
+Faire relever la compétence connue et le motif explicitement lié au programme. Une formulation aimable ne change pas l’exclusion. Transfert : définir les critères, examiner l’expérience de toutes les personnes et leur demander leurs préférences avant d’assigner les tâches. Ne pas conclure que chaque tâche de préparation est inférieure; c’est l’exclusion fondée sur le groupe qui est en jeu.
+:::
+
+## La confirmation des stéréotypes
+
+Manolo demande à Constance si elle préfère « rester à l’arrière ». Il lui pose peu de questions et répond à sa place.
+
+Il conclut ensuite : « Tu vois, elle parle peu. »
+
+**L’attente influence l’interaction; l’interaction devient ensuite une confirmation apparente.**
+
+::: {.notes}
+Jouer deux versions de trente secondes avec une réponse lue volontairement par une personne : dans la première, interrompre la réponse; dans la seconde, laisser finir. Demander une prédiction avant la seconde version. Débreffage : la même personne n’a pas eu les mêmes occasions de parler. Il s’agit d’une scène préparée, sans résultat expérimental mesuré. Faire proposer une question ouverte identique pour chaque personne candidate.
+:::
+
+## Connectez-vous à Wooclap {#ronde-1}
+
+**Ronde 1 — Distinguer les processus**
+
+{{< include _reconnexion.qmd >}}
+
+[Reprendre à la pause](#pause-1){.btn .btn-primary}
+
+::: {.notes}
+Trois questions, huit minutes avec débreffage. Si l’évènement n’est pas prêt, utiliser les archives suivantes et demander une réponse individuelle sur papier. Le lien de reprise saute seulement les archives. Ne pas utiliser le code du quiz pour les activités sans vérification.
+:::
+
+## Ronde 1 — Q1. Manolo croit que toutes les personnes d’un programme sont peu sociables. Quelle notion décrit cette croyance?
+
+**A.** Discrimination
+
+**B.** Stéréotype
+
+**C.** Préjugé
+
+**D.** Identité sociale
+
+::: {.notes}
+Bonne réponse : B. L’énoncé rapporte une croyance sur les caractéristiques d’un groupe. Pour illustrer le préjugé, ajouter une attitude hostile; pour la discrimination, une décision défavorable fondée sur cette appartenance. Ne pas inférer ces éléments absents.
+:::
+
+## Ronde 1 — Q2. Malgré son expérience, Constance est écartée des présentations en raison de son programme. Quelle notion décrit cette décision?
+
+**A.** Homogénéité de l’exogroupe
+
+**B.** Identité sociale
+
+**C.** Discrimination
+
+**D.** Catégorisation sociale
+
+::: {.notes}
+Bonne réponse : C. La décision constitue le traitement défavorable. Faire souligner le motif et la conduite, puis distinguer la croyance qui pourrait l’accompagner. Le nom du programme suffit à catégoriser; l’exclusion ajoute autre chose.
+:::
+
+## Ronde 1 — Q3. Sélina distingue les personnalités de son équipe, mais trouve les membres de l’autre équipe « tous pareils ». Quel phénomène décrit ce contraste?
+
+**A.** Homogénéité de l’exogroupe
+
+**B.** Discrimination
+
+**C.** Conformisme informationnel
+
+**D.** Polarisation idéologique
+
+::: {.notes}
+Bonne réponse : A. La comparaison porte sur la diversité perçue. Aucun changement d’opinion après discussion ni décision d’exclusion n’est décrit. Demander quelle information individuelle pourrait nuancer cette perception.
+:::
+
+## Pause — 10 minutes {#pause-1}
+
+{{< include ../_minuterie.qmd >}}
+
+Proposez une chanson ou une photo de votre animal de compagnie.
+
+{{< include _reconnexion.qmd >}}
+
+::: {.notes}
+Annoncer oralement l’heure de retour. Tirage indépendant habituel si les propositions sont disponibles. Pour la question ouverte de pause : réponses multiples, J’aime et images activés, minuterie dix minutes, modération désactivée; vérifier avant de projeter. Au retour, atelier.
+:::
+
+## Les préjugés et la discrimination — Atelier {#atelier}
+
+{{< include ../_minuterie.qmd >}}
+
+**Équipes de trois ou quatre · 10 minutes de travail après les consignes**
+
+1. Quels **préjugés avez-vous entendus** dans votre entourage, au Québec ou ailleurs?
+2. Quels **gestes discriminatoires avez-vous observés**? Décrivez le traitement différent.
+3. Comment **avez-vous réagi ou vu quelqu’un réagir**? Que pourriez-vous faire dans une situation semblable?
+
+Vous pouvez partir d’un cas public. Partagez ce que vous souhaitez, sans nommer les personnes.
+
+::: {.notes}
+Prendre trois minutes de consignes, puis lancer dix minutes pleines. Laisser un moment de réflexion avant les échanges. Inviter à reformuler les propos sans répéter les insultes. Chacun peut passer son tour, travailler par écrit ou choisir un cas public, par exemple dans l’actualité ou dans une vidéo du cours. À cinq minutes, inviter à passer aux gestes de réponse. Chaque équipe choisit une personne porte-parole et un geste à partager. Demander l’accord avant de relayer une situation racontée par quelqu’un d’autre.
+:::
+
+## La discrimination — Débreffage de l’atelier {#debreffage}
+
+**Qu’avez-vous remarqué dans les situations discutées?**
+
+- Quel jugement portait sur un groupe? Quel traitement différent était observable?
+- Quel geste a aidé ou aurait pu aider?
+
+**En stage ou au travail, à qui pourriez-vous demander du soutien pour agir?**
+
+::: {.notes}
+Donner neuf minutes au partage, au débreffage et au transfert. Accueillir deux ou trois exemples volontaires, puis demander ce qui relie le propos, l’attitude et le traitement. Reconnaître que ces récits montrent des situations qui existent autour de nous. Les récits partagés en classe ne permettent pas d’en estimer la fréquence. Au tableau, relever des gestes sans détails personnels : demander sur quel critère repose la décision, soutenir la personne concernée en privé, solliciter une personne responsable ou revoir une pratique avec l’équipe. Faire préciser ce qu’une personne témoin pourrait faire sur le moment et après.
+:::
+
+## Les niveaux d’explication des préjugés
+
+| Niveau | Ce qu’on examine |
+|---|---|
+| **Intrapersonnel** | Les dispositions et les réactions de la personne. |
+| **Interpersonnel** | Ce qu’elle apprend de sa famille, de ses pairs ou des médias. |
+| **Intergroupes** | La rivalité ou la coopération entre ses groupes et les autres. |
+| **Idéologique** | Les croyances qui justifient l’ordre social et les inégalités. |
+
+::: {.notes}
+Manuel p. 414–429. Proposer quatre hypothèses sur le kiosque : on cherche un responsable après un échec, on reprend une blague du groupe d’amis, les équipes convoitent la même salle, ou l’on pense que la hiérarchie entre programmes est méritée. Faire préciser ce qu’il faudrait observer pour examiner chaque hypothèse. Les pistes peuvent se combiner. Utiliser ce tableau comme transition vers l’identité sociale, selon le temps.
+:::
+
+## Les stéréotypes descriptifs et prescriptifs
+
+| Type | Au kiosque |
+|---|---|
+| **Descriptif** · Ce que les membres d’un groupe sont censés faire. | « Ces personnes restent habituellement à l’arrière. » |
+| **Prescriptif** · Ce que les membres d’un groupe sont censés devoir faire. | « Ces personnes devraient rester à l’arrière. » |
+
+**La prescription ajoute une attente sur la conduite à adopter.**
+
+::: {.notes}
+Manuel p. 393–394. Faire distinguer la description généralisée de l’attente imposée. Demander comment le groupe pourrait réagir à Constance si elle choisit de présenter. Distinguer aussi connaitre un stéréotype et y adhérer.
+:::
+
+## Les préjugés conscients et implicites
+
+**Préjugé conscient** · Attitude défavorable que la personne peut rapporter.
+
+**Préjugé implicite** · Préjugé que la personne ne rapporte pas ou ne souhaite pas rapporter consciemment.
+
+Le **test d’association implicite (TAI)** compare la rapidité avec laquelle on classe des mots ou images selon différentes combinaisons de catégories.
+
+::: {.notes}
+Manuel p. 397–399 et 403–404. Faire un rappel d’environ une minute de l’activité de cognition sociale. Comparer « jeune + bon » et « vieux + bon » lorsque le classement d’une combinaison est plus rapide. Le contraste renseigne sur des associations relatives dans la tâche. Ces scores reviendront à la fin dans les études d’intervention.
+:::
+
+## Les discriminations directe, indirecte et systémique
+
+| Forme | Exemple dans un service d’accueil |
+|---|---|
+| **Directe** · Traiter une personne différemment en raison de son groupe. | Refuser explicitement son inscription en raison de sa religion. |
+| **Indirecte** · Une règle en apparence neutre désavantage un groupe. | Une séance obligatoire est toujours prévue lors de la fête religieuse d’un groupe. |
+| **Systémique** · Des pratiques et règles se combinent et produisent un désavantage durable. | Recrutement par réseau, horaires et critères d’avancement réduisent ensemble l’accès à certains postes. |
+
+::: {.notes}
+Manuel p. 406–410 et glossaire p. 440. Faire comparer le critère explicite, la règle et le cumul de pratiques. Le dernier exemple est fictif. Demander quel effet observer et quelle règle examiner en premier. Évoquer les effets possibles sur le sentiment d’appartenance et le stress chronique, p. 413–414.
+:::
+
+## Les relations entre Autochtones et non-Autochtones à Val-d’Or {#video-val-dor}
+
+```{=html}
+<div id="lecteur-val-dor" style="width:960px; aspect-ratio:16/9; margin:0 auto;" aria-label="La Commission Viens commence ses travaux à Val-d’Or"></div>
+<script>
+(() => {
+  let player;
+  let requested = false;
+  const showError = () => {
+    const container = document.getElementById('lecteur-val-dor');
+    container.textContent = 'Le lecteur de Radio-Canada est temporairement indisponible.';
+  };
+  const onSlide = ({ currentSlide }) => {
+    if (currentSlide.id !== 'video-val-dor') {
+      player?.api.pause();
+      return;
+    }
+    if (requested) return;
+    requested = true;
+    const script = document.createElement('script');
+    script.src = 'https://services.radio-canada.ca/media/player/js/prod?version=latest';
+    script.addEventListener('error', showError);
+    script.addEventListener('load', () => {
+      try {
+        player = RadioCanadaPlayer.initPlayerJs('lecteur-val-dor', 7733511, 'medianet', { autoplay: false });
+      } catch {
+        showError();
+      }
+    });
+    document.head.append(script);
+  };
+  document.addEventListener('DOMContentLoaded', () => {
+    Reveal.on('ready', onSlide);
+    Reveal.on('slidechanged', onSlide);
+    if (Reveal.isReady()) onSlide({ currentSlide: Reveal.getCurrentSlide() });
+  });
+})();
+</script>
+```
+
+::: {.credit}
+Radio-Canada · Jean-Philippe Robillard · 2017 · 6 min 34 s
+:::
+
+::: {.notes}
+Situer le reportage au début des travaux de la commission Viens, à Val-d’Or en 2017. Le relier aux témoignages sur les services publics et demander ce qui relève des gestes individuels et ce qui relève des pratiques institutionnelles. Si j’évoque Joyce Echaquan, rappeler que son décès a eu lieu à Joliette en 2020.
+:::
+
+## L’accent et l’évaluation de candidatures {#accent-prediction}
+
+À Kingston, des personnes étudiantes jouent le rôle de responsables du recrutement. Elles écoutent des extraits en anglais et évaluent l’aptitude de chaque candidat pour **quatre postes**.
+
+**L’écart entre les accents sera-t-il semblable d’un poste à l’autre?**
+
+::: {.notes}
+Manuel p. 410–411. Deux ensembles de locuteurs, accent canadien-anglais local ou accent étranger. Profils comparables et accents jugés aussi compréhensibles. Faire prédire avant de montrer le graphique. L’étude mesure des jugements d’aptitude dans une simulation.
+:::
+
+## L’accent et l’évaluation selon le poste {#accent-resultats}
+
+![](assets/accent-candidatures.png){fig-alt="Pour les deux postes les plus élevés, l’accent local obtient les meilleures évaluations. L’écart est faible pour l’assemblage et s’inverse pour l’entretien." width="1050"}
+
+::: {.credit}
+[Kalin et Rayko (1978)](https://doi.org/10.2466/pr0.1978.43.3f.1203) · Valeurs approximatives relevées dans la figure 13.1.
+:::
+
+::: {.notes}
+Comparer d’abord les deux postes aux extrémités, puis l’assemblage. L’évaluation relative s’inverse à l’entretien. Relier cette variation aux attentes associées au statut du poste. En stage, décider d’avance quels indices attestent une compétence de communication et appliquer le même critère à toutes les candidatures.
+:::
+
+## La théorie des conflits réels
+
+La **théorie des conflits réels** explique le comportement intergroupe des membres de groupes en fonction de la compétition entre les groupes pour l’accès à des ressources limitées.
+
+Une seule salle est disponible et les deux équipes doivent y accueillir leur public au même moment.
+
+**La contrainte porte ici sur une ressource.**
+
+::: {.notes}
+Manuel p. 419–420 et glossaire p. 449. Faire comparer le créneau attribué par préférence et l’impossibilité de satisfaire deux demandes simultanées. Raconter l’étude de Sherif en trois temps : équipes dans un camp, compétition pour des prix, puis problèmes exigeant leurs efforts conjoints. Faire prédire si le simple fait de se côtoyer suffira.
+:::
+
+## Le contact intergroupe {#contact}
+
+Le **contact intergroupe** désigne les interactions entre membres de groupes différents.
+
+**Se côtoyer et coopérer dans de bonnes conditions ne sont pas la même situation.**
+
+Au kiosque : deux équipes installées côte à côte, mais mises en compétition pour une seule récompense.
+
+::: {.notes}
+Faire prédire ce qui rendrait les échanges utiles ou tendus. Ne pas annoncer que la proximité suffit à réduire les préjugés. Préparer le tableau suivant : quel statut, quel objectif, quel mode de travail et quel soutien? Les noms exacts des conditions seront harmonisés au manuel au prochain tour.
+:::
+
+## Les conditions du contact
+
+| Condition | Changement au kiosque |
+|---|---|
+| **Statut égal dans la situation** | Même droit de proposer et de décider. |
+| **Buts communs** | Réussir ensemble l’accueil des personnes visiteuses. |
+| **Coopération** | Préparer un parcours nécessitant les apports des deux équipes. |
+| **Soutien institutionnel** | La coordination soutient les règles d’échange et les applique. |
+| **Possibilité de liens d’amitié** | Prévoir des rencontres répétées où les personnes peuvent apprendre à se connaitre. |
+
+::: {.notes}
+Manuel p. 430–432. Le chapitre regroupe la coopération et le but commun dans une même condition chez Allport. Les travaux présentés ensuite ajoutent l’amitié et la rencontre de membres variés de l’exogroupe. Demander quels éléments du kiosque soutiennent chacune des conditions et si cela aide à dépasser l’impression de « cas exceptionnel ».
+:::
+
+## Pause — 10 minutes {#pause-2}
+
+{{< include ../_minuterie.qmd >}}
+
+Proposez une chanson ou une photo de votre animal de compagnie.
+
+{{< include _reconnexion.qmd >}}
+
+::: {.notes}
+Annoncer l’heure de retour. Même réglage de pause et même rituel que pour la première. Au retour, reprendre le cas avec une coopération organisée, puis la dernière ronde.
+:::
+
+## Les buts communs et la coopération {#cooperation}
+
+Les deux équipes doivent produire **un seul parcours d’accueil** : l’une recueille les besoins, l’autre prépare les démonstrations. Elles testent ensemble le résultat.
+
+**Un but commun devient mobilisateur quand les contributions se complètent.**
+
+Qu’est-ce qui manque si chaque équipe prépare tout de son côté et compare ensuite ses résultats?
+
+::: {.notes}
+Faire nommer la dépendance entre contributions. Reprendre Sherif (p. 419–420) : les jeunes des deux équipes doivent résoudre ensemble des problèmes qui les touchent tous, comme rétablir l’approvisionnement en eau. Les relations s’améliorent après plusieurs expériences de coopération. Faire le lien avec les classes interdépendantes où chaque élève détient une partie du matériel (p. 432).
+:::
+
+## La compétition et la coopération — Deux tournois {#tournois-intergroupes}
+
+Dans *La série du siècle*, Sélina propose un tournoi de ping-pong pour rapprocher les anciens et les nouveaux élèves.
+
+En 2009, à **Herzogenaurach**, des membres du personnel d’**Adidas et de Puma** jouent dans des équipes mêlant les deux entreprises, lors de la Journée internationale de la paix.
+
+**Comment modifier le tournoi de Sélina pour que les anciens et les nouveaux aient besoin les uns des autres?**
+
+::: {.credit}
+[Ramdam — La série du siècle](https://www.youtube.com/watch?v=DdTO6e_o8M8) · [Le match Adidas–Puma](https://about.puma.com/en/newsroom/news/adidas-and-puma-together-peace-employees-play-football-global-peace-day-2009)
+:::
+
+::: {.notes}
+Raconter en une phrase la situation de Ramdam. Le lien mène à l’épisode complet. Fixer des bornes vérifiées avant de l’utiliser comme extrait. Faire proposer un règlement où les anciens et les nouveaux jouent dans les mêmes équipes et où la réussite dépend des apports des deux. Dans le match Adidas–Puma, les marques étaient rivales avant l’évènement et le match poursuivait un objectif symbolique commun. L’évènement donne un exemple d’organisation du contact, sans permettre de savoir si les attitudes se sont durablement améliorées. Au kiosque ou en stage, demander quelle tâche oblige réellement à mettre en commun des compétences.
+:::
+
+## Les identités communes et les appartenances multiples
+
+« Notre programme » peut devenir **« notre équipe d’accueil »**.
+
+Les appartenances précédentes continuent d’exister.
+
+**Une identité commune peut élargir le “nous”; reconnaitre les différences permet aussi de nommer les besoins.**
+
+::: {.notes}
+Demander si « nous sommes tous pareils » permet de voir qu’une équipe n’a pas accès au même matériel : non. Faire préciser une règle commune et un besoin à vérifier séparément. Éviter de demander l’effacement d’une identité. Transfert au stage : construire un objectif commun tout en demandant les contraintes de chaque métier.
+:::
+
+## Les associations implicites — Les effets immédiats {#lai-2014}
+
+```{=html}
+<div class="graphique-lai">
+<img src="assets/lai-2014.jpeg" alt="Les effets immédiats des interventions sur les scores d’associations implicites varient. Certaines estimations favorisent l’intervention et plusieurs se situent près de zéro.">
+</div>
+```
+
+::: {.credit .center}
+[Lai et al. (2014)](https://doi.org/10.1037/a0036260)
+:::
+
+::: {.notes}
+Avant les résultats, faire choisir entre deux stratégies, imaginer une situation vive qui contredit le stéréotype ou s’imaginer à la place d’une autre personne. Les équipes de recherche comparent des interventions brèves à une condition témoin et mesurent les associations implicites peu après. Sur la figure, le zéro indique une différence nulle avec le témoin et les cercles blancs résument les études. Comparer le scénario contre-stéréotypique et la prise de perspective seule. La ligne « Faking the IAT » constitue une condition de comparaison : modifier ses réponses à un test ne suffit pas à établir une modification de ses attitudes. Demander quelle mesure faire pour savoir si l’effet dure.
+
+[Lai et al. (2014)](https://doi.org/10.1037/a0036260) · Figure 1 de l’article, reprise de la capsule.
+:::
+
+## Les associations implicites — Les effets au suivi {#lai-2016}
+
+```{=html}
+<div class="graphique-lai">
+<img src="assets/lai-2016.jpeg" alt="À la mesure immédiate, les estimations sont à droite du zéro. Au suivi, les effets sont plus proches du zéro et les intervalles incluent zéro.">
+</div>
+```
+
+::: {.credit .center}
+[Lai et al. (2016)](https://doi.org/10.1037/xge0000179)
+:::
+
+::: {.notes}
+Faire prédire ce qui devrait arriver aux points si l’effet dure. Ici les points noirs sont les effets immédiats et les blancs sont les effets au suivi. Les neuf conditions comparées réduisent les scores immédiatement, mais aucune ne montre d’effet détectable après un délai de quelques heures à quelques jours. Comparer d’abord la même ligne aux deux moments. Les graphiques n’utilisent pas les mêmes échelles ni les mêmes conventions de symboles. Les résultats portent sur des scores dans des tâches, sans mesure d’un changement des décisions au kiosque. Demander ce qu’on voudrait mesurer ensuite : les décisions, leur répétition et leur maintien.
+
+[Lai et al. (2016)](https://doi.org/10.1037/xge0000179) · Figure 2 de l’article, reprise de la capsule.
+:::
+
+## Les illusions corporelles {#illusions-corporelles}
+
+![](assets/illusions-corporelles.jpg){fig-alt="Trois dispositifs expérimentaux : illusion de la main en caoutchouc, illusion d’incorporation d’un autre visage et illusion de propriété d’un corps virtuel." height="640" fig-align="center"}
+
+::: {.credit .center}
+[Maister et al. (2015), « Changing bodies changes minds »](https://doi.org/10.1016/j.tics.2014.11.001)
+:::
+
+::: {.notes}
+Pointer le panneau B. La personne voit un autre visage touché au même moment où elle sent un contact sur son propre visage. La synchronisation peut modifier la façon dont elle se représente son visage. Relier ensuite cette manipulation au corps entier et à la synchronisation des mouvements dans mon étude. La figure vient d’un article de synthèse.
+:::
+
+## L’échange de corps en réalité virtuelle {#prise-perspective-incarnee}
+
+Dans une étude préenregistrée que j’ai réalisée avec **Jay Olson, Sonia Krol et Amir Raz**, nous avons comparé trois façons de prendre un point de vue.
+
+| Condition | Ce que la personne fait |
+|---|---|
+| **Perspective incarnée** | En réalité virtuelle, elle voit à la première personne le corps d’une personne noire qui collabore à l’étude et synchronise ses mouvements avec elle. |
+| **Perspective imaginée** | À partir d’une photo, elle imagine une journée du point de vue de cette personne. |
+| **Témoin** | Elle imagine une journée de sa propre vie. |
+
+**Prédiction : quels résultats changeraient, l’empathie, le sentiment de proximité ou le score au TAI?**
+
+::: {.notes}
+Relier au cours sur le soi : la synchronisation peut favoriser le sentiment de propriété de corps. Recueillir une prédiction distincte sur chaque mesure. Avant la vidéo, demander de repérer ce qui est synchronisé et le point de vue que la personne voit dans le casque.
+:::
+
+## L’illusion d’échange de corps — Le dispositif {#video-echange-corps}
+
+```{=html}
+<iframe src="https://player.vimeo.com/video/436234481?h=f8cb6583dd" title="The Body-Swap Illusion: Investigation at the Raz Lab" width="960" height="540" style="display:block; margin:0 auto; border:0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+```
+
+::: {.credit}
+Raz Lab · [Ouvrir sur Vimeo](https://vimeo.com/436234481) · 1 min 13 s
+:::
+
+::: {.notes}
+Utiliser la vidéo pour expliquer le dispositif de l’illusion. Après la vidéo, faire nommer la synchronisation des mouvements et la perspective à la première personne. Demander ce qui distingue cette expérience de l’activité où l’on imagine le point de vue d’une personne à partir d’une photo. Si le lecteur intégré ne démarre pas, ouvrir le lien Vimeo ou décrire ces deux éléments à l’oral.
+:::
+
+## La préoccupation empathique {#figure-echange-corps}
+
+![](assets/echange-corps-5-empathie.png){fig-alt="Le score de préoccupation empathique est plus élevé dans la condition incarnée que dans la condition témoin." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure 5A](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Présenter les trois conditions, de gauche à droite : incarnée, imaginée et témoin. La préoccupation empathique désigne le fait de se soucier d’autrui et d’éprouver de la compassion. Commenter le contraste incarnée–témoin.
+:::
+
+## La détresse personnelle {#figure-detresse}
+
+![](assets/echange-corps-5-detresse.png){fig-alt="Le score de détresse personnelle est plus élevé dans la condition incarnée que dans la condition témoin." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure 5B](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Distinguer la préoccupation pour autrui de son propre malaise devant une situation émotionnelle. Commenter le contraste incarnée–témoin.
+:::
+
+## La réactivité périphérique {#figure-reactivite}
+
+![](assets/echange-corps-5-reactivite.png){fig-alt="Le score de réactivité périphérique est plus élevé dans la condition incarnée que dans la condition témoin." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure 5C](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Expliquer que cette mesure du QCAE porte sur les réactions émotionnelles à des situations indirectes, par exemple à ce qui arrive à un personnage de film.
+:::
+
+## Le sentiment de proximité {#figure-proximite}
+
+![](assets/echange-corps-5-proximite.png){fig-alt="La proximité est la plus forte dans la condition incarnée, suivie de la condition imaginée puis du groupe témoin." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure 5D](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Présenter l’inclusion de l’autre dans le soi (IOS) comme une mesure exploratoire du sentiment de proximité avec la personne rencontrée.
+:::
+
+## Le chevauchement entre soi et autrui {#figure-chevauchement}
+
+![](assets/echange-corps-6.svg){fig-alt="Les cercles illustrent un chevauchement moyen plus marqué en condition incarnée, puis imaginée, puis témoin." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure 6](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Faire lire les cercles comme une illustration interpolée des moyennes sur l’échelle IOS, pas comme le pourcentage des personnes qui se sont rapprochées.
+:::
+
+## L’incarnation et la détresse personnelle {#figure-incarnation-detresse}
+
+![](assets/echange-corps-s1.png){fig-alt="Dans la condition incarnée, les scores d’incarnation et de détresse personnelle sont positivement associés." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure S1](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Analyse exploratoire dans la condition incarnée. L’axe horizontal indique l’intensité de l’incarnation, et l’axe vertical la détresse personnelle. Passer à la synthèse si le temps manque.
+:::
+
+## La proximité et la détresse personnelle {#figure-proximite-detresse}
+
+![](assets/echange-corps-s2.png){fig-alt="Dans l’ensemble, les scores de proximité et de détresse personnelle sont positivement associés." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure S2](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Analyse exploratoire. La droite noire résume l’association globale et les couleurs repèrent les conditions. Passer à la synthèse si le temps manque.
+:::
+
+## L’échange de corps — Les associations implicites {#prise-perspective-resultats}
+
+![](assets/echange-corps-s3.png){fig-alt="Les scores moyens au test d’associations implicites sont proches de zéro dans les trois conditions." height="630" fig-align="center"}
+
+::: {.credit .center}
+[Thériault et al. (2021), figure S3](https://doi.org/10.1177/17470218211024826)
+:::
+
+::: {.notes}
+Revenir aux prédictions. Notre étude a relevé des différences pour des composantes de l’empathie et pour le sentiment de proximité. Les analyses des mesures de préjugés implicites et explicites ne mettent pas en évidence de différence claire entre les conditions. Faire nommer une conduite observable qui permettrait de prolonger la recherche, par exemple la manière d’accueillir une personne ou de distribuer des responsabilités.
+:::
+
+## Connectez-vous à Wooclap {#ronde-2}
+
+**Ronde 2 — Appartenances et interventions**
+
+{{< include _reconnexion.qmd >}}
+
+[Reprendre au rappel de l’examen](#rappels-fin){.btn .btn-primary}
+
+::: {.notes}
+Trois questions en huit minutes avec débreffage. Repli sur les archives et le papier. Après Q6, passer directement au rappel de l’examen.
+:::
+
+## Ronde 2 — Q4. Sélina répartit les créneaux entre deux équipes. À besoins égaux, elle en réserve davantage à la sienne. Quel processus décrit cette décision?
+
+**A.** Compétition intergroupe
+
+**B.** Homogénéité de l’exogroupe
+
+**C.** Influence informationnelle
+
+**D.** Favoritisme proendogroupe
+
+::: {.notes}
+Bonne réponse : D. Le critère décisif est sa propre appartenance, à besoins égaux. Une ressource limitée est le contexte, mais le choix différentiel est ici le favoritisme. Faire proposer une règle de répartition préalable et commune.
+:::
+
+## Ronde 2 — Q5. Deux équipes se croisent chaque jour, mais concourent pour une récompense unique. Quel changement introduit une coopération vers un but commun?
+
+**A.** Afficher les classements plus souvent.
+
+**B.** Produire un accueil commun nécessitant les apports des deux équipes.
+
+**C.** Attribuer la récompense à l’équipe la plus rapide.
+
+**D.** Installer les équipes dans deux salles distinctes.
+
+::: {.notes}
+Bonne réponse : B. Les apports deviennent complémentaires pour une réussite commune. Faire comparer proximité physique et interdépendance. Les autres changements conservent la compétition ou séparent les équipes.
+:::
+
+## Ronde 2 — Q6. Une responsable utilise les mêmes critères d’expérience et demande les préférences avant de répartir les tâches. Quelle action décrit cette procédure?
+
+**A.** Organiser une comparaison entre groupes concurrents.
+
+**B.** Demander aux personnes de renoncer à leurs appartenances.
+
+**C.** Fonder la décision sur des informations individuelles pertinentes.
+
+**D.** Déduire les compétences du programme d’études.
+
+::: {.notes}
+Bonne réponse : C. Revenir au cas initial et faire nommer une information vérifiable. Pour la prochaine décision en stage, quelle question concrète remplacerait une impression sur le groupe? Recueillir une formulation pendant le débreffage, puis passer au rappel de l’examen.
+:::
+
+## Quiz et examen — quoi préparer? {#rappels-fin}
+
+**Examen 3 · 15 décembre · 35 % · 180 minutes (3 heures) maximum**
+
+Cours **9, 10 et 12** · Chapitres **10, 11 et 13**.
+
+32 QCM + 8 réponses courtes · 56 points · **28 points cours / 28 points manuel**.
+
+**Carte étudiante · Matériel d’écriture · Identifiant UQAR**
+
+Aucun quiz 10 · Les 8 meilleurs quiz sur 9 : 10 %.
+
+::: {.notes}
+Renvoyer au guide d’étude de l’examen 3 pour le bassin de matière et aux consignes pour la logistique. Le chapitre 12 reste facultatif. Les définitions correctes du cours, du manuel ou du glossaire sont acceptées telles quelles. Pour les questions, utiliser le forum Moodle ou venir me voir après la séance. Remercier le groupe pour le trimestre.
+:::

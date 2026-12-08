@@ -8,12 +8,12 @@ Bienvenue sur le site des diapositives du cours **PSY1703 — Psychologie social
 
 ## Prochaine séance
 
-### Cours 10 — L’influence sociale et le conformisme
+### Cours 12 — Les relations intergroupes
 
-**Mardi 1er décembre 2026 · 13 h 15**<br>
+**Mardi 8 décembre 2026 · 13 h 15**<br>
 **Campus de Rimouski · Local J462**
 
-[Voir la page du cours 10](cours/10/index.qmd){.btn .btn-primary .btn-lg}
+[Voir la page du cours 12](cours/12/index.qmd){.btn .btn-primary .btn-lg}
 
 ## Comment utiliser ce site
 

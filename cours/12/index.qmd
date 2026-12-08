@@ -1,0 +1,34 @@
+---
+title: "Cours 12 — Les relations intergroupes"
+description: "Identité sociale, stéréotypes, préjugés, discrimination et coopération entre groupes."
+open-graph:
+  title: "PSY1703 — Cours 12 — Les relations intergroupes"
+  image: "https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg"
+twitter-card:
+  title: "PSY1703 — Cours 12 — Les relations intergroupes"
+  image: "https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg"
+---
+
+**8 décembre 2026** · Lecture : chapitre 13 du manuel de Vallerand.
+
+::: {.callout-note title="Version de séance"}
+Première version des diapositives du 8 décembre.
+:::
+
+[Ouvrir les diapositives](diapositives.qmd){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+
+## À retenir
+
+- Expliquer comment une appartenance devient saillante et peut orienter une décision.
+- Distinguer les stéréotypes, les préjugés et les comportements discriminatoires.
+- Examiner comment le contact et la coopération peuvent modifier les relations entre groupes.
+
+## Pour participer
+
+Apportez un appareil chargé pour Wooclap et les quiz évalués obligatoires. Le quiz 9 porte sur le cours 10 et le chapitre 11. Il compte pour 1,25 % s’il fait partie de vos huit meilleurs quiz.
+
+## Après le cours
+
+L’examen 3 a lieu le 15 décembre et couvre les cours 9, 10 et 12 ainsi que les chapitres 10, 11 et 13.
+
+[Guide d’étude de l’examen 3](../../examens/03/guide.qmd)

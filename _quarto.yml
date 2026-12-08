@@ -68,6 +68,8 @@ website:
             href: cours/09/index.qmd
           - text: "10 · L’influence sociale"
             href: cours/10/index.qmd
+          - text: "12 · Les relations intergroupes"
+            href: cours/12/index.qmd
           - text: "Examen 3 — 15 décembre"
             href: examens/03/index.qmd
   page-footer:

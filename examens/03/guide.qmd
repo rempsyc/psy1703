@@ -8,7 +8,7 @@ date-format: "D MMMM YYYY"
 ## Repères
 
 - Date : 15 décembre 2026.
-- Durée maximale : 120 minutes; vous pourrez remettre votre copie plus tôt.
+- Durée maximale : 180 minutes (3 heures). Vous pourrez remettre votre copie plus tôt.
 - Pondération : 35 % de la note finale.
 - Matière : cours 9, 10 et 12 et chapitres 10, 11 et 13 du manuel.
 - L’examen comportera 32 questions à choix multiples et 8 questions à développement très court.
@@ -104,9 +104,25 @@ Pour commencer la relecture, comparez le conformisme, l’acquiescement et l’o
 
 **Cours 12 et chapitre 13**
 
-Pour commencer la relecture du chapitre, repérez les distinctions entre stéréotypes, préjugés et discrimination, puis les processus qui interviennent dans les relations entre groupes.
+**Chapitre 13**
 
-La liste du bloc 3 sera complétée lors de la préparation du cours 12, puis vérifiée après la séance.
+- Catégorisation sociale, endogroupe et exogroupe, assimilation-différenciation, autocatégorisation, dépersonnalisation, entitativité et essentialisme psychologique.
+- Stéréotypes descriptifs et prescriptifs, autostéréotypes, modèle du contenu des stéréotypes, technique du locuteur masqué, attributions intergroupes et effet du cas exceptionnel.
+- Préjugés conscients et implicites, distance sociale, test d’association implicite et modèle intégré de la menace. Racisme hiérarchique et différentialiste, néoracisme, déshumanisation, privilège blanc et microagressions.
+- Discrimination directe, indirecte et systémique, favoritisme proendogroupe et discrimination antiexogroupe. Profilage racial, étude sur l’accent et les jugements en emploi, méthode du testing et conséquences de la discrimination.
+- Explications intrapersonnelles, interpersonnelles, intergroupes et idéologiques. Personnalité autoritaire, ethnocentrisme, autoritarisme de droite, théorie du bouc émissaire et apprentissage social.
+- Théorie des conflits réels et étude de la colonie de vacances. Théorie de l’identité sociale, paradigme des groupes minimaux et stratégies pour une identité sociale positive. Dominance sociale et justification du statu quo.
+- Modèle d’acculturation interactif et relations entre majorité d’accueil et minorités immigrantes. Information et éducation, hypothèse du contact et formes de contact, classes interdépendantes, jumelages interculturels, interventions légales et programmes d’accès à l’égalité en emploi.
+
+**Cours 12 — à confirmer après la séance**
+
+- Appliquer la catégorisation, l’autocatégorisation, l’identité sociale, la comparaison intergroupe et le favoritisme proendogroupe. Expliquer la logique des études de groupes minimaux et les comparer à une situation de compétition pour une ressource limitée.
+- Distinguer et appliquer les concepts de stéréotype, de préjugé et de discrimination. Comparer les formes de discrimination dans un cas et interpréter la comparaison centrale de l’étude sur l’accent.
+- Examiner les conditions du contact intergroupe et l’effet recherché d’un but commun. Appliquer ces notions à une décision ou à une intervention concrète.
+- Interpréter les résultats généraux des interventions sur les associations implicites et comparer la mesure immédiate au suivi.
+- Comparer la prise de perspective incarnée et imaginée. Distinguer ce que l’étude d’échange de corps mesure au sujet de l’empathie, de la proximité et des préjugés.
+
+La sélection de matière vue en classe sera confirmée après la séance du 8 décembre.
 
 ## Une méthode de préparation
 
