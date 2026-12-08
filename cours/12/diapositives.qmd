@@ -529,16 +529,22 @@ Manuel p. 410–411. Deux ensembles de locuteurs, accent canadien-anglais local 
 Comparer d’abord les deux postes aux extrémités, puis l’assemblage. L’évaluation relative s’inverse à l’entretien. Relier cette variation aux attentes associées au statut du poste. En stage, décider d’avance quels indices attestent une compétence de communication et appliquer le même critère à toutes les candidatures.
 :::
 
-## La théorie des conflits réels
+## La théorie des conflits réels {#la-théorie-des-conflits-réels}
 
-La **théorie des conflits réels** explique le comportement intergroupe des membres de groupes en fonction de la compétition entre les groupes pour l’accès à des ressources limitées.
+Selon la **théorie des conflits réels**, la compétition pour une même ressource ou une récompense limitée peut rendre deux groupes plus hostiles l’un envers l’autre.
 
-Une seule aire d’entrainement est disponible et les deux équipes des olympiades fictives veulent l’utiliser au même moment.
+**L’étude de Sherif à la colonie de vacances de Robbers Cave**
 
-**La contrainte porte ici sur une ressource.**
+1. Deux équipes se forment séparément dans un camp de vacances.
+2. Elles se disputent des prix lors d’un tournoi. L’hostilité monte.
+3. Elles doivent résoudre ensemble des problèmes, comme rétablir l’eau au camp. Les tensions diminuent au fil de ces activités.
+
+::: {.credit}
+[Sherif et al. (1961)](https://psychclassics.yorku.ca/Sherif/chap8.htm)
+:::
 
 ::: {.notes}
-Manuel p. 419–420 et glossaire p. 449. Faire comparer le créneau attribué par préférence et l’impossibilité de satisfaire deux demandes simultanées. Raconter l’étude de Sherif en trois temps : équipes dans un camp, compétition pour des prix, puis problèmes exigeant leurs efforts conjoints. Faire prédire si le simple fait de se côtoyer suffira.
+Manuel p. 419–420 et glossaire p. 449. Revenir à la robe et à Tajfel : une simple appartenance peut suffire à orienter la répartition de points. Chez Sherif, les prix sont disputés et l’hostilité monte avec la compétition. Faire le lien avec les olympiades fictives : que se passe-t-il si les deux équipes ont besoin de la seule aire d’entrainement en même temps? Revenir ensuite à l’eau du camp : le problème devient commun et sa résolution exige les efforts des deux équipes. Demander si se côtoyer aurait produit le même effet pour introduire l’hypothèse d’Allport.
 :::
 
 ## L’hypothèse du contact d’Allport {#contact}
