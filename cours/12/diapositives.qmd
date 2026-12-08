@@ -193,28 +193,14 @@ Projeter de 0:00 à 7:40. Si le lecteur intégré ne démarre pas, ouvrir le pre
 
 ## La théorie de l’identité sociale {#identite-sociale}
 
-L’**identité sociale** est la part de la définition de soi liée à nos appartenances à des groupes, à la valeur que nous leur accordons et aux émotions qu’elles suscitent.
+L’**identité sociale** est la partie du concept de soi qui provient de l’appartenance à un groupe social, de la valeur qu’on accorde à cette appartenance et de sa signification affective.
 
-Selon la **théorie de l’identité sociale de Tajfel et Turner**, nous cherchons à maintenir une identité sociale positive. Quand un groupe compte pour nous, nous cherchons à le voir sous un jour favorable en le comparant à d’autres groupes. Une comparaison favorable peut alors nous valoriser en tant que membres du groupe.
+Selon la **théorie de l’identité sociale de Tajfel et Turner**, nous cherchons à acquérir ou à maintenir une **identité sociale positive**. Une **comparaison sociale favorable à l’endogroupe** valorise notre appartenance quand notre groupe se distingue d’un exogroupe sur une dimension qui compte pour nous.
 
 **Variante fictive des olympiades.** Sélina se reconnait dans l’équipe des filles. Quand l’équipe remporte le relais, elle s’exclame « On a gagné! », même si elle n’a pas couru.
 
 ::: {.notes}
-Manuel p. 420–423. L’identité sociale est la part de la définition de soi qui vient des appartenances, de leur valeur et de leur signification affective. Faire décomposer « On a gagné! » : Sélina se reconnait dans l’équipe, le résultat est favorable par rapport à l’autre équipe et la fierté tient au fait d’en être membre. Comme spectatrice qui ne s’identifie pas à l’équipe, elle pourrait apprécier le relais et ressentir moins de fierté liée à cette victoire. L’autocatégorisation (p. 391–393) aide à expliquer quand elle pense en termes de « nous ». Ici, faire ressortir comment la comparaison entre les équipes donne de la valeur à cette appartenance. [Tajfel et Turner (1986)](https://ia802305.us.archive.org/23/items/15341_Readings/15341_Readings/Intergroup_Conflict/Tajfel_%26_Turner_Psych_of_Intergroup_Relations_CH1_Social_Identity_Theory_text.pdf#page=6).
-:::
-
-## La comparaison sociale entre groupes
-
-**Variante fictive.** L’équipe de Sélina a terminé le parcours moins vite, mais elle a réussi plus de cibles.
-
-**L’autre équipe** — « Nous avons terminé le parcours plus vite. »
-
-**L’équipe de Sélina** — « Nous avons réussi plus de cibles. »
-
-**Créativité sociale.** En mettant l’accent sur la précision, l’équipe de Sélina change le critère sur lequel elle se compare et retrouve un motif de fierté.
-
-::: {.notes}
-Demander si le temps du parcours a changé. Le résultat est le même et l’équipe met désormais en valeur une dimension où elle se distingue favorablement. C’est un exemple de créativité sociale. Si le temps le permet, évoquer deux autres réponses à une comparaison défavorable selon Tajfel et Turner : rejoindre un autre groupe quand c’est possible (mobilité individuelle) ou agir ensemble pour améliorer la position de son groupe sur le critère valorisé (compétition sociale). Transfert : annoncer les critères de réussite avant de connaitre le bilan de chaque équipe.
+Manuel p. 422. Faire décomposer « On a gagné! » : Sélina se reconnait dans l’équipe, son équipe a mieux réussi le relais que l’autre et la victoire est une source de fierté liée à son appartenance. L’autocatégorisation (p. 391–393 et glossaire p. 443) aide à expliquer quand elle pense en termes de « nous ». La théorie de l’identité sociale explique ici pourquoi la comparaison entre les équipes donne de la valeur à cette appartenance. [Tajfel et Turner (1986)](https://ia802305.us.archive.org/23/items/15341_Readings/15341_Readings/Intergroup_Conflict/Tajfel_%26_Turner_Psych_of_Intergroup_Relations_CH1_Social_Identity_Theory_text.pdf#page=6).
 :::
 
 ## Le favoritisme proendogroupe
