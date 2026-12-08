@@ -428,26 +428,34 @@ Radio-Canada · Jean-Philippe Robillard · 2017 · 6 min 34 s
 Faire défiler la fenêtre de Radio-Canada jusqu’au reportage « La Commission Viens commence ses travaux à Val-d’Or », puis lancer la lecture dans la page. Situer le reportage au début des travaux de la commission Viens, à Val-d’Or en 2017. Le relier aux témoignages sur les services publics et demander ce qui relève des gestes individuels et ce qui relève des pratiques institutionnelles. Si j’évoque Joyce Echaquan, rappeler que son décès a eu lieu à Joliette en 2020.
 :::
 
-## L’accent et l’évaluation de candidatures {#accent-prediction}
+## La technique du locuteur masqué {#accent-prediction}
 
-À Kingston, des personnes étudiantes jouent le rôle de responsables du recrutement. Elles écoutent des extraits en anglais et évaluent l’aptitude de chaque candidat pour **quatre postes**.
+La **technique du locuteur masqué** consiste à faire évaluer une même personne qui lit le même texte dans deux langues ou avec deux accents. Les personnes qui écoutent croient entendre des locuteurs différents.
 
-L’étude compare les évaluations selon **l’accent du candidat** et **le poste à pourvoir**.
-
-::: {.notes}
-Manuel p. 410–411. Deux ensembles de locuteurs, accent canadien-anglais local ou accent étranger. Profils comparables et accents jugés aussi compréhensibles. Faire prédire avant de montrer le graphique. L’étude mesure des jugements d’aptitude dans une simulation.
-:::
-
-## L’accent et l’évaluation selon le poste {#accent-resultats}
-
-![](assets/accent-candidatures.png){fig-alt="Pour les deux postes les plus élevés, l’accent local obtient les meilleures évaluations. L’écart est faible pour l’assemblage et s’inverse pour l’entretien." width="1050"}
+À **Montréal**, des étudiants francophones et anglophones ont écouté des locuteurs bilingues lire un même passage en français et en anglais. Après chaque enregistrement, ils attribuaient des traits à la personne entendue, comme l’intelligence ou la sociabilité. Le fait de comparer les deux versions d’une même voix permet d’étudier le rôle de la langue dans ces jugements.
 
 ::: {.credit}
-[Kalin et Rayko (1978)](https://doi.org/10.2466/pr0.1978.43.3f.1203) · Valeurs approximatives relevées dans la figure 13.1.
+[Lambert et al. (1960)](https://doi.org/10.1037/h0044430)
 :::
 
 ::: {.notes}
-Comparer d’abord les deux postes aux extrémités, puis l’assemblage. L’évaluation relative s’inverse à l’entretien. Relier cette variation aux attentes associées au statut du poste. En stage, décider d’avance quels indices attestent une compétence de communication et appliquer le même critère à toutes les candidatures.
+Manuel p. 396. Les mêmes locuteurs bilingues lisaient les deux versions du passage. Les étudiants évaluaient leur impression de la personne à partir de l’enregistrement. Préciser que les évaluations portent ici sur des traits attribués au locuteur.
+:::
+
+## Le favoritisme proexogroupe à Montréal {#accent-resultats}
+
+**En 1960**, les étudiants francophones attribuaient aux mêmes locuteurs davantage d’intelligence, d’ambition et de sociabilité lorsqu’ils les entendaient **en anglais**. La gentillesse faisait exception : elle était mieux évaluée dans la version française.
+
+Le **favoritisme proexogroupe** apparaît lorsque les étudiants francophones évaluent plus favorablement les locuteurs qu’ils perçoivent comme anglophones que ceux qu’ils perçoivent comme francophones.
+
+**Dans l’étude québécoise de 1989**, chez les répondants francophones, l’avantage de l’anglais persiste sur plusieurs traits de **compétence**, tandis que les évaluations des voix en français et en anglais se rapprochent sur les traits de **cordialité**.
+
+::: {.credit}
+[Lambert et al. (1960)](https://doi.org/10.1037/h0044430) · [Genesee et Holobow (1989)](https://doi.org/10.1177/0261927X8900800102)
+:::
+
+::: {.notes}
+Manuel p. 396–397. À l’époque de la première étude, l’anglais jouissait d’un statut économique élevé à Montréal. Présenter les conclusions comme des résultats historiques sur les traits attribués, dans les échantillons étudiés. Chez les répondants anglophones de 1960, évaluer plus favorablement les voix entendues en anglais correspond au favoritisme proendogroupe. La comparaison avec 1989 montre que compétence et cordialité peuvent évoluer différemment. Le rapprochement sur la cordialité est décrit à la p. 397 chez les répondants francophones. Le rôle du contexte linguistique est une interprétation, et le devis ne permet pas d’attribuer le changement à une cause unique.
 :::
 
 ## La théorie des conflits réels {#la-théorie-des-conflits-réels}
