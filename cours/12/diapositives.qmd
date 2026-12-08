@@ -432,7 +432,7 @@ Faire défiler la fenêtre de Radio-Canada jusqu’au reportage « La Commission
 
 La **technique du locuteur masqué** consiste à faire évaluer une même personne qui lit le même texte dans deux langues ou avec deux accents. Les personnes qui écoutent croient entendre des locuteurs différents.
 
-À **Montréal**, des étudiants francophones et anglophones ont écouté des locuteurs bilingues lire un même passage en français et en anglais. Après chaque enregistrement, ils attribuaient des traits à la personne entendue, comme l’intelligence ou la sociabilité. Le fait de comparer les deux versions d’une même voix permet d’étudier le rôle de la langue dans ces jugements.
+À **Montréal**, des étudiants francophones d’un collège classique et des étudiants anglophones de l’Université McGill ont écouté des locuteurs bilingues lire un même passage en français et en anglais. Après chaque enregistrement, ils attribuaient des traits à la personne entendue, comme l’intelligence ou la sociabilité.
 
 ::: {.credit}
 [Lambert et al. (1960)](https://doi.org/10.1037/h0044430)
@@ -444,18 +444,18 @@ Manuel p. 396. Les mêmes locuteurs bilingues lisaient les deux versions du pass
 
 ## Le favoritisme proexogroupe à Montréal {#accent-resultats}
 
-**En 1960**, les étudiants francophones attribuaient aux mêmes locuteurs davantage d’intelligence, d’ambition et de sociabilité lorsqu’ils les entendaient **en anglais**. La gentillesse faisait exception : elle était mieux évaluée dans la version française.
+**Montréal, 1960.** Les étudiants francophones d’un collège classique de Montréal ont évalué plusieurs traits plus favorablement lorsque les mêmes locuteurs parlaient anglais. C’est un exemple de **favoritisme proexogroupe**.
 
-Le **favoritisme proexogroupe** apparaît lorsque les étudiants francophones évaluent plus favorablement les locuteurs qu’ils perçoivent comme anglophones que ceux qu’ils perçoivent comme francophones.
+![](assets/lambert1960-jugements.png){fig-alt="Cinq traits chez deux groupes étudiants à Montréal. L’intelligence et l’ambition favorisent la version anglaise dans les deux groupes. Le leadership et la sociabilité favorisent l’anglais chez les francophones, avec un écart non concluant chez les anglophones. Pour la gentillesse, chaque groupe favorise la version dans sa propre langue." width="1300" fig-align="center"}
 
-**Dans l’étude québécoise de 1989**, chez les répondants francophones, l’avantage de l’anglais persiste sur plusieurs traits de **compétence**, tandis que les évaluations des voix en français et en anglais se rapprochent sur les traits de **cordialité**.
+**Suivi québécois, 1989.** Chez les répondants francophones, l’anglais reste avantagé sur plusieurs traits de **compétence**. Les évaluations se rapprochent sur la **cordialité**.
 
 ::: {.credit}
-[Lambert et al. (1960)](https://doi.org/10.1037/h0044430) · [Genesee et Holobow (1989)](https://doi.org/10.1177/0261927X8900800102)
+Figure d’après [Lambert et al. (1960), tableau 1](https://doi.org/10.1037/h0044430) · Suivi de [Genesee et Holobow (1989)](https://doi.org/10.1177/0261927X8900800102)
 :::
 
 ::: {.notes}
-Manuel p. 396–397. À l’époque de la première étude, l’anglais jouissait d’un statut économique élevé à Montréal. Présenter les conclusions comme des résultats historiques sur les traits attribués, dans les échantillons étudiés. Chez les répondants anglophones de 1960, évaluer plus favorablement les voix entendues en anglais correspond au favoritisme proendogroupe. La comparaison avec 1989 montre que compétence et cordialité peuvent évoluer différemment. Le rapprochement sur la cordialité est décrit à la p. 397 chez les répondants francophones. Le rôle du contexte linguistique est une interprétation, et le devis ne permet pas d’attribuer le changement à une cause unique.
+Manuel p. 396–397. La figure présente cinq des quatorze traits du tableau 1. Pour chaque groupe et chaque trait, le point indique la langue avantagée si l’écart entre versions est statistiquement significatif selon l’article. Le point au centre indique que l’écart est non concluant. Les positions représentent des catégories et non des tailles d’effet ni des différences testées directement entre les deux groupes étudiants. Faire remarquer que la gentillesse est mieux évaluée dans la propre langue des deux groupes. L’échantillon francophone était masculin et a été recruté dans un collège classique de Montréal. À l’époque, l’anglais jouissait d’un statut économique élevé à Montréal. Le résultat québécois de 1989 est une comparaison historique présentée séparément de la figure.
 :::
 
 ## La théorie des conflits réels {#la-théorie-des-conflits-réels}
