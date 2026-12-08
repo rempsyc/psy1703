@@ -1,0 +1,2842 @@
+<!DOCTYPE html>
+<html lang="fr-CA"><head>
+<link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
+
+  <meta name="author" content="Rémi Thériault">
+  <title>PSY1703 — Psychologie sociale – Cours 12 — Les relations intergroupes</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-ecf95ce5bef098ae4da9162d76d7af87.css">
+  <link rel="stylesheet" href="../../_themes/title-photo.css">
+  <link rel="stylesheet" href="assets/cours12.css">
+  <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <script>
+  // Conserver le lien demandé avant l’activation automatique du mode défilement.
+  (() => {
+    const initialHash = window.location.hash;
+    if (!initialHash || initialHash === '#' || initialHash === '#/') return;
+    let interacted = false;
+    for (const event of ['pointerdown', 'touchstart', 'wheel', 'keydown']) {
+      window.addEventListener(event, () => { interacted = true; }, { once: true, passive: true });
+    }
+    function restoreRequestedSlide() {
+      const deck = window.Reveal;
+      if (interacted || !deck || !deck.isScrollView()) return;
+      let indices;
+      let target;
+      const numeric = initialHash.match(/^#\/(\d+)(?:\/(\d+))?(?:\/(\d+))?$/);
+      if (numeric) {
+        const base = deck.getConfig().hashOneBasedIndex ? 1 : 0;
+        indices = { h: Number(numeric[1]) - base, v: Number(numeric[2] || base) - base };
+        target = Array.from(document.querySelectorAll('.slides section[data-index-h]')).find(
+          slide => Number(slide.dataset.indexH) === indices.h && Number(slide.dataset.indexV || 0) === indices.v
+        );
+      } else {
+        let id;
+        try { id = decodeURIComponent(initialHash.replace(/^#\/?/, '').split('/')[0]); }
+        catch (_) { return; }
+        target = document.getElementById(id)?.closest('.slides section');
+        if (!target) return;
+        indices = deck.getIndices(target);
+      }
+      const page = target?.closest('.scroll-page');
+      const viewport = deck.getViewportElement();
+      if (!page || !viewport) return;
+      // Viser la page réelle : le calcul proportionnel de Reveal peut tomber
+      // dans la page précédente après l’arrondi et le scroll-snap.
+      viewport.scrollTop += page.getBoundingClientRect().top - viewport.getBoundingClientRect().top;
+    }
+    window.addEventListener('load', () => {
+      // Attendre le layout final et la restauration de position de Reveal.
+      const restore = () => requestAnimationFrame(() => requestAnimationFrame(restoreRequestedSlide));
+      if (window.Reveal?.isReady()) restore();
+      else window.Reveal?.on('ready', restore);
+    }, { once: true });
+  })();
+  </script>
+<meta property="og:title" content="PSY1703 — Psychologie sociale — Cours 12 — Les relations intergroupes">
+<meta property="og:description" content="Stéréotypes, préjugés, discrimination et identité sociale.">
+<meta property="og:image" content="https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg">
+<meta property="og:site_name" content="PSY1703 — Psychologie sociale">
+<meta property="og:image:alt" content="Un soldat canadien et un manifestant autochtone se font face lors de la résistance de Kanesatake en 1990.">
+<meta name="twitter:title" content="PSY1703 — Psychologie sociale — Cours 12 — Les relations intergroupes">
+<meta name="twitter:description" content="Stéréotypes, préjugés, discrimination et identité sociale.">
+<meta name="twitter:image" content="https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg">
+<meta name="twitter:image:alt" content="Un soldat canadien et un manifestant autochtone se font face lors de la résistance de Kanesatake en 1990.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="image-title center">
+  <div class="cover-copy">
+  <h1 class="title">Psychologie sociale</h1>
+  <p class="subtitle">Cours 12 — Les relations intergroupes</p>
+  <p class="author">Rémi Thériault</p>
+  <p class="institute">UQAR — PSY1703</p>
+  <p class="date">8 décembre 2026</p>
+  </div>
+  <figure class="cover-photo">
+    <img src="https://d14fiu1i7ba797.cloudfront.net/720x439/media/media/af36926e-717c-45ef-91cc-f00a20c1faeb.jpg" alt="Un soldat canadien et un manifestant autochtone se font face lors de la résistance de Kanesatake en 1990." style="object-position:50% 50%;object-fit:contain;">
+    <figcaption><a href="https://artsandculture.google.com/asset/canadian-soldier-patrick-cloutier-and-protester-brad-laroque-come-face-to-face-during-a-standoff-at-the-kanesatake-reserve-in-oka-quebec-shaney-komulainen-canadian-press/wAEOuGW7plEBYw?hl=en" target="_blank" rel="noopener noreferrer">Résistance de Kanesatake (crise d’Oka), 1990 · Shaney Komulainen / La Presse canadienne</a></figcaption>
+  </figure>
+</section>
+<section id="quiz-9" class="slide level2">
+<h2>Quiz de lecture 9 — 1,25 %</h2>
+<p><strong>Cours 10 et chapitre 11 · 8 questions · 10 minutes · Travail individuel</strong></p>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<div class="columns">
+<div class="column" style="width:58%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/DYTJSSK" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : DYTJSSK</strong></p>
+<p>Utilisez votre identifiant UQAR selon les consignes.</p>
+</div><div class="column" style="width:42%;">
+<p><a href="https://app.wooclap.com/DYTJSSK?from=qr-code" target="_blank" rel="noopener noreferrer"><img data-src="assets/qr-quiz09.png" alt="Code QR du quiz 9, évènement Wooclap DYTJSSK" width="380"></a></p>
+</div></div>
+<aside class="notes">
+<p>Vérifier l’accès institutionnel avant de lancer les dix minutes. Les huit meilleurs quiz sur neuf comptent pour 10 %. Les questions et la clé sont conservées séparément; aucune question évaluée dans cette présentation. Prévoir la version papier si nécessaire.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="evaluations-debut" class="slide level2">
+<h2>Quiz et examen — quoi préparer?</h2>
+<p><strong>Examen 3 · 15 décembre · 35 % · 180 minutes (3 heures) maximum</strong></p>
+<p>Cours <strong>9, 10 et 12</strong> · Chapitres <strong>10, 11 et 13</strong>.</p>
+<p>32 QCM + 8 réponses courtes · 56 points · <strong>28 points cours / 28 points manuel</strong>.</p>
+<p>Cours 11 annulé · Chapitre 12 facultatif, hors des lectures évaluées.</p>
+<p><strong>Aucun autre quiz : les 8 meilleurs sur 9 comptent pour 10 %.</strong></p>
+<aside class="notes">
+<p>Le quiz terminé portait sur l’influence, pas sur le chapitre 13 lu pour aujourd’hui. L’identité sociale présentée aujourd’hui pourra faire partie de la matière du cours indiquée au guide; cela ne rend pas le chapitre 12 obligatoire. Rappeler carte étudiante, matériel d’écriture et identifiant UQAR. Les mesures individuelles confirmées s’appliquent.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="appreciations" class="slide level2">
+<h2>Appréciation étudiante de l’enseignement</h2>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<p>Remplissez le questionnaire du cours <strong>PSY1703</strong> maintenant, en classe.</p>
+<ol type="1">
+<li>Ouvrez le portail étudiant de l’UQAR.</li>
+<li>Dans <strong>Mon dossier</strong>, ouvrez l’avis d’appréciation et choisissez <strong>PSY1703</strong>.</li>
+</ol>
+<p><a href="https://portail.uqar.ca/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Ouvrir le portail étudiant de l’UQAR</a></p>
+<aside class="notes">
+<p>Montrer le chemin Portail étudiant → Mon dossier et laisser le temps d’ouvrir le questionnaire. Lancer le minuteur de dix minutes, sortir du local et laisser le décompte projeté. Revenir à la fin du décompte et passer au plan de la séance.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="plan" class="slide level2">
+<h2>Plan de la séance</h2>
+<ol type="1">
+<li><strong>La catégorisation et l’identité sociale</strong> — comprendre comment se forme un « nous ».</li>
+<li><strong>Les stéréotypes, les préjugés et la discrimination</strong> — distinguer croyance, attitude et conduite.</li>
+<li><strong>La rivalité et la coopération entre groupes</strong> — examiner comment réduire les préjugés et la discrimination.</li>
+</ol>
+<aside class="notes">
+<p>Revenir un instant à la photo de couverture. En 1990, des Kanien’kehá:ka (Mohawks) de Kanesatake défendent des terres qu’ils revendiquent devant un projet d’agrandissement d’un golf. Demander : « Que voit-on sur la photo? Qu’est-ce que le cadrage laisse hors champ, par exemple l’histoire du territoire et les revendications de la communauté? » Relier les tensions intergroupes aux rapports de pouvoir, à la justice et aux préjugés envers les peuples autochtones.</p>
+<p>Passer directement à l’extrait de Ramdam. Après le visionnement, présenter les cas du kiosque comme des prolongements fictifs de l’extrait. Pour une question de compréhension, utiliser la classe, le forum Moodle ou venir me voir après la séance.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ramdam-olympiades" class="slide level2">
+<h2>Les stéréotypes de genre dans Ramdam</h2>
+<iframe id="ramdam-olympiades-player" width="1450" height="540" src="https://www.youtube.com/embed/0MKucbKWqT4?rel=0&amp;end=82" title="Ramdam — Les Olympiades, scène du journal" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+<div style="margin-top:12px">
+<button type="button" onclick="document.getElementById('ramdam-olympiades-player').src='https://www.youtube.com/embed/0MKucbKWqT4?rel=0&amp;end=82&amp;autoplay=1'" style="font:inherit;font-size:26px;padding:8px 18px;cursor:pointer">Rejouer</button>
+</div>
+<div class="credit">
+<p>Ramdam · saison 2, épisode 1 · <em>Les Olympiades</em> · <a href="https://www.youtube.com/watch?v=0MKucbKWqT4" target="_blank" rel="noopener noreferrer">Ouvrir sur YouTube</a> · <a href="https://www.youtube.com/watch?v=KBetSa3Hs3M" target="_blank" rel="noopener noreferrer">Version de la banque</a></p>
+</div>
+<aside class="notes">
+<p>Si le lecteur intégré ne démarre pas, ouvrir le premier lien et arrêter au début du générique, vers 1:20. Faire relever le passage de « Simon et Sélina » à « les hommes et les femmes ». Garder un exemple de généralisation au tableau pour y revenir quand j’introduirai la distinction entre croyance, attitude et conduite.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="categorisation" class="slide level2">
+<h2>La catégorisation sociale</h2>
+<p>La <strong>catégorisation sociale</strong> applique aux êtres humains le processus qui segmente et classe les éléments de notre environnement en catégories.</p>
+<p><strong>Catégorie → attentes sur le groupe → interprétation de la personne</strong></p>
+<p>« Une personne du programme X » devient « une personne peu sociable », avant même une conversation.</p>
+<aside class="notes">
+<p>Manuel p.&nbsp;391–392 et glossaire p.&nbsp;439. La catégorie organise l’information. Demander ce que l’étiquette nous apprend réellement sur l’expérience d’accueil de Constance. Relier au cours sur la cognition sociale.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lhomogénéité-de-lexogroupe" class="slide level2">
+<h2>L’homogénéité de l’exogroupe</h2>
+<p>L’<strong>exogroupe</strong> est un groupe auquel on ne s’identifie pas; l’<strong>endogroupe</strong>, un groupe auquel on s’identifie.</p>
+<p>L’<strong>effet d’homogénéité de l’exogroupe</strong> consiste à percevoir les membres de l’autre groupe comme plus semblables entre eux.</p>
+<p>« Dans notre programme, les personnes sont très différentes. Dans l’autre, elles sont toutes pareilles. »</p>
+<aside class="notes">
+<p>Faire distinguer l’évaluation négative et la ressemblance perçue : homogénéité ne veut pas simplement dire hostilité. Revenir aux critères du tableau d’ouverture : demander les expériences individuelles rend visible une diversité que l’étiquette masque. Une personne peut appartenir à plusieurs groupes selon la comparaison en cours.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="autocategorisation" class="slide level2">
+<h2>La théorie de l’autocatégorisation</h2>
+<p>L’<strong>autocatégorisation</strong> est la mise en avant d’une de ses appartenances selon la situation.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Le « nous » pertinent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Simon et Sélina comparent les hommes et les femmes.</td>
+<td>« Nous, les gars » ou « nous, les filles ».</td>
+</tr>
+<tr class="even">
+<td>Ils préparent ensemble une activité à la maison.</td>
+<td>« Nous, la famille qui organise l’activité ».</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La même personne peut se penser comme membre de différents groupes.</strong></p>
+<aside class="notes">
+<p>Chapitre 13, p.&nbsp;391–393 et glossaire p.&nbsp;438. La première situation vient de l’extrait, la seconde est fictive. Demander ce qui a changé : la comparaison et l’appartenance mise en avant. La théorie de l’autocatégorisation explique quand et comment on se perçoit comme membre d’un groupe. En stage, penser « nous, les stagiaires » ou « nous, l’équipe qui accueille » ne rend pas les mêmes appartenances saillantes.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="video-herzogenaurach" class="slide level2">
+<h2>Herzogenaurach — La rivalité Adidas–Puma</h2>
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/i9225yKHUKc?rel=0&amp;end=460" title="Adidas contre Puma : la haine qui a créé deux empires — GRANDEUR &amp; CHUTE" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+<div class="credit">
+<p><a href="https://www.youtube.com/watch?v=i9225yKHUKc" target="_blank" rel="noopener noreferrer">GRANDEUR &amp; CHUTE · Adidas contre Puma</a> · 0:00–7:40 · <a href="https://www.youtube.com/watch?v=fNUQ8RnuUFk" target="_blank" rel="noopener noreferrer">Version TED-Ed · Van Bavel et Packer</a></p>
+</div>
+<aside class="notes">
+<p>Projeter de 0:00 à 7:40. Si le lecteur intégré ne démarre pas, ouvrir le premier lien et arrêter à 7:40. Faire distinguer le signe observable (les chaussures) de ce que les personnes en déduisent. Demander comment la même paire peut devenir un signe de loyauté dans cette ville. L’animation TED-Ed est une solution de rechange. Revenir au match mixte au bloc sur la coopération.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="identite-sociale" class="slide level2">
+<h2>L’identité sociale</h2>
+<p>L’<strong>identité sociale</strong> est la part de la définition de soi liée à ses appartenances, à la valeur qu’on leur accorde et à ce qu’elles nous font ressentir.</p>
+<p>« Je suis Constance » · « Nous sommes l’équipe du kiosque ».</p>
+<p><strong>Pourquoi le succès de cette équipe pourrait-il rendre Constance fière?</strong></p>
+<aside class="notes">
+<p>Manuel p.&nbsp;420–423. Le glossaire p.&nbsp;443 donne aussi le sens de l’identité sociale dans la théorie de l’autocatégorisation : « catégorisation de soi comme membre d’un groupe ». Faire distinguer se reconnaitre dans une équipe et accorder de la valeur à cette appartenance. Si le temps le permet, illustrer la mobilité individuelle et la créativité sociale quand les comparaisons sont défavorables.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="la-comparaison-sociale-entre-groupes" class="slide level2">
+<h2>La comparaison sociale entre groupes</h2>
+<p>Les deux équipes ont des points forts différents. Chacune valorise le sien :</p>
+<p><strong>« Nous avons accueilli plus de monde. »</strong></p>
+<p><strong>« Nous avons pris plus de temps avec chaque personne. »</strong></p>
+<p><strong>Choisir le critère de comparaison peut rendre son groupe plus valorisant.</strong></p>
+<aside class="notes">
+<p>Les deux indicateurs peuvent être utiles. Faire demander le but commun avant de désigner une équipe meilleure. Relier à l’identité sociale : l’évaluation du groupe auquel je m’identifie peut contribuer à ma définition de moi. Transfert : annoncer les critères de réussite avant de connaitre le bilan de chaque équipe.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="le-favoritisme-proendogroupe" class="slide level2">
+<h2>Le favoritisme proendogroupe</h2>
+<p>Le <strong>favoritisme proendogroupe</strong> est la tendance à adopter une attitude plus favorable à l’égard des membres de son endogroupe qu’à l’égard de ceux d’exogroupes.</p>
+<p>Deux équipes demandent chacune une heure supplémentaire au kiosque. Sans comparer leurs besoins, Sélina réserve l’heure à son équipe.</p>
+<p><strong>Avantager « nous » peut créer une inégalité sans insulte envers « eux ».</strong></p>
+<aside class="notes">
+<p>Glossaire p.&nbsp;442 et chapitre p.&nbsp;406. Faire distinguer donner davantage à son groupe et désavantager ou punir activement l’autre. Ici Sélina répartit l’heure pour les deux équipes. Décrire les critères de répartition permet de discuter la décision.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="demonstration" class="slide level2">
+<h2>Les appartenances — Démonstration</h2>
+<p>Deux équipes fictives, <strong>A</strong> et <strong>B</strong>, ont des dossiers d’expérience identiques.</p>
+<p>Vous proposez une répartition de <strong>six créneaux de présentation</strong> entre elles.</p>
+<p>Réfléchissez une première fois. Imaginez ensuite que vous appartenez à A.</p>
+<p><strong>Quelle raison justifierait de changer votre répartition?</strong></p>
+<aside class="notes">
+<p>Recueillir une prédiction et garder les décisions privées. Si rien ne change, le dire. Passer ensuite au protocole étudié dans le chapitre.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="le-paradigme-des-groupes-minimaux" class="slide level2">
+<h2>Le paradigme des groupes minimaux</h2>
+<p>Des personnes sont réparties en <strong>deux groupes arbitraires</strong>. Elles distribuent des ressources à des membres anonymes de leur groupe et de l’autre groupe.</p>
+<p><strong>Un avantage pour son groupe peut apparaitre sans rivalité préalable.</strong></p>
+<aside class="notes">
+<p>Dans les études classiques (manuel, p.&nbsp;420–421 et glossaire p.&nbsp;445), les décisions de répartition sont anonymes, sans interaction directe, sans conflit antérieur ni gain personnel lié à sa propre décision.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="robe-cours-1" class="slide level2" data-menu-title="La robe du cours 1" aria-label="La robe du cours 1">
+<h2></h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c6bd/5812438/a14f8c3dad28/emss-76109-f001.jpg" class="quarto-figure quarto-figure-center" alt="Photographie d’une robe perçue comme bleue et noire par certaines personnes et comme blanche et dorée par d’autres." height="730"></p>
+</figure>
+</div>
+<aside class="notes">
+<p>Rappeler pourquoi j’ai formé les équipes « blanc et or » et « bleu et noir » au cours 1. Demander si l’exercice a donné l’occasion de faire connaissance ou de se rapprocher. Les équipes du cours ont discuté ensemble, alors que les tâches des études classiques étaient anonymes.</p>
+<p>Photographie de Cecilia Bleasdale (2015), reprise du cours 1. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5812438/figure/F1/" target="_blank" rel="noopener noreferrer">Source scientifique</a></p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="groupes-minimaux-etudes" class="slide level2">
+<h2>Les groupes minimaux — Les études classiques</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Étude</th>
+<th>Comparaison et résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Tajfel et ses collègues</strong></td>
+<td>Dans une tâche de répartition, les élèves favorisent leur groupe. Certaines décisions creusent l’écart, même au prix de gains plus faibles pour leur propre groupe.</td>
+</tr>
+<tr class="even">
+<td><strong>Billig et Tajfel</strong></td>
+<td>Même avec une attribution au hasard, le fait d’introduire des groupes peut orienter la répartition. L’équité compte aussi dans les choix.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Une appartenance suffit parfois à modifier une décision, même sans rivalité préalable.</strong></p>
+<div class="credit">
+<p><a href="https://doi.org/10.1002/ejsp.2420010202" target="_blank" rel="noopener noreferrer">Tajfel et al.&nbsp;(1971)</a> · <a href="https://doi.org/10.1002/ejsp.2420030103" target="_blank" rel="noopener noreferrer">Billig et Tajfel (1973)</a></p>
+</div>
+<aside class="notes">
+<p>Comparer deux répartitions fictives : 10 à son groupe et 8 à l’autre, ou 12 à chacun. Dans le premier choix, son groupe obtient moins en valeur absolue, mais mène de deux points. Expliquer que les études portent sur des choix de répartition. Elles n’établissent pas que chaque personne préfère son groupe ni que les personnes développent forcément de l’hostilité. Revenir à la scène du journal : les catégories deviennent saillantes et peuvent orienter ce qu’on attribue aux personnes. Introduire ensuite ce que l’on croit, ressent et fait.</p>
+<p>Si j’ai une minute, mentionner <a href="https://doi.org/10.1111/j.1467-9280.2008.02214.x" target="_blank" rel="noopener noreferrer">Van Bavel, Packer et Cunningham (2008)</a>. Les personnes sont assignées au hasard à des équipes comprenant des personnes noires et blanches. En IRMf, l’amygdale répond davantage aux visages de leur nouvelle équipe qu’à ceux de l’autre équipe. Demander si cette activité suffit à conclure à la peur ou à l’hostilité : la comparaison porte sur des visages de son groupe et suggère que le contexte d’appartenance compte dans la réponse. Garder la carte des régions cérébrales en réserve dans la capsule.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="video-lecon-discrimination" class="slide level2">
+<h2>La catégorisation et les groupes en classe</h2>
+<iframe width="1450" height="540" src="https://www.youtube.com/embed/iDyZf5xOLVY?rel=0&amp;end=574" title="Enjeux | La leçon de discrimination — Radio-Canada" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen=""></iframe>
+<div class="credit">
+<p><a href="https://www.youtube.com/watch?v=iDyZf5xOLVY" target="_blank" rel="noopener noreferrer">Radio-Canada · Enjeux · La leçon de discrimination</a> · Extrait de 0:00 à 9:34</p>
+</div>
+<aside class="notes">
+<p>Après l’extrait, revenir à la formation des groupes sur la base de la taille. Demander à quel moment le classement devient une appartenance qui compte. Comparer à la robe, puis aux études de Tajfel. Dans le reportage, l’enseignante ajoute des jugements et des privilèges à la répartition. Chez Tajfel, les personnes prennent des décisions anonymes après une catégorisation minimale. Le passage sert d’abord à discuter de la création des groupes.</p>
+<p>Reportage initial de 2006 (Pasquale Turbide, Lucie Payeur). <a href="https://actualites.uqam.ca/2008/la-lecon-de-discrimination/" target="_blank" rel="noopener noreferrer">Contexte et guide pédagogique à l’UQAM</a>. Si le lecteur intégré ne démarre pas, ouvrir le lien et arrêter à 9:34.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="les-catégories-sociales-au-kiosque" class="slide level2">
+<h2>Les catégories sociales au kiosque</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<p>Pour un kiosque d’accueil, Manolo répartit deux tâches : <strong>présenter le projet au public</strong> et <strong>préparer le matériel</strong>.</p>
+<p>Il connait le programme d’études des personnes volontaires, mais pas leur expérience.</p>
+<p><strong>Avant de choisir : quelle information demanderiez-vous?</strong></p>
+</div><div class="column" style="width:45%;">
+<p><img data-src="https://i.imgflip.com/1o00in.jpg" alt="Un personnage pointe un papillon en le prenant pour un pigeon." width="500"></p>
+<p><strong>« Un programme d’études… un indice d’aisance? »</strong></p>
+<div class="credit">
+<p><a href="https://imgflip.com/meme/Is-This-A-Pigeon" target="_blank" rel="noopener noreferrer">Modèle du mème « Is This a Pigeon? » · Imgflip</a></p>
+</div>
+</div></div>
+<aside class="notes">
+<p>Prendre trente secondes de réflexion, puis deux propositions. Dans le mème, le personnage voit un papillon et lui attribue une autre identité. Ici, Manolo connait le programme et risque d’en déduire une compétence qu’il n’a pas observée. Écrire au tableau « expérience de présentation », « préférence », « disponibilité ». Faire réutiliser ces critères pendant le débreffage de la ronde 2.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="distinctions" class="slide level2">
+<h2>Les stéréotypes, les préjugés et la discrimination</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Notion</th>
+<th>Définition courte</th>
+<th>Au kiosque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Stéréotype</strong></td>
+<td>Croyance qu’un groupe de personnes entretient au sujet des caractéristiques des membres d’un groupe social.</td>
+<td>« Les personnes de ce programme sont peu sociables. »</td>
+</tr>
+<tr class="even">
+<td><strong>Préjugé</strong></td>
+<td>Attitude négative généralisée envers les membres d’un exogroupe et fondée uniquement sur leur appartenance à ce groupe.</td>
+<td>Éprouver de l’hostilité envers ces personnes.</td>
+</tr>
+<tr class="odd">
+<td><strong>Discrimination</strong></td>
+<td>Tout comportement négatif dirigé contre une personne et reflétant une attitude défavorable uniquement fondée sur l’appartenance à un exogroupe donné.</td>
+<td>Les écarter des présentations en raison de leur programme.</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Glossaire p.&nbsp;448 (stéréotype), p.&nbsp;446 (préjugé), p.&nbsp;440 (discrimination). Faire comparer ce qui est cru, ce qui est ressenti et ce qui est fait. Un comportement discriminatoire peut aussi découler d’une pratique organisationnelle sans intention individuelle établie (p.&nbsp;407).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="la-discrimination-dans-la-répartition-des-tâches" class="slide level2">
+<h2>La discrimination dans la répartition des tâches</h2>
+<p>Constance a déjà animé trois kiosques. Manolo la place au matériel :</p>
+<p>« Les personnes de ton programme sont moins à l’aise avec le public. »</p>
+<p><strong>La croyance sur le groupe remplace ici l’information sur Constance.</strong></p>
+<p>Que faudrait-il changer dans la décision, au-delà de rendre la phrase plus polie?</p>
+<aside class="notes">
+<p>Faire relever la compétence connue et le motif explicitement lié au programme. Une formulation aimable ne change pas l’exclusion. Transfert : définir les critères, examiner l’expérience de toutes les personnes et leur demander leurs préférences avant d’assigner les tâches. Ne pas conclure que chaque tâche de préparation est inférieure; c’est l’exclusion fondée sur le groupe qui est en jeu.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="la-confirmation-des-stéréotypes" class="slide level2">
+<h2>La confirmation des stéréotypes</h2>
+<p>Manolo demande à Constance si elle préfère « rester à l’arrière ». Il lui pose peu de questions et répond à sa place.</p>
+<p>Il conclut ensuite : « Tu vois, elle parle peu. »</p>
+<p><strong>L’attente influence l’interaction; l’interaction devient ensuite une confirmation apparente.</strong></p>
+<aside class="notes">
+<p>Jouer deux versions de trente secondes avec une réponse lue volontairement par une personne : dans la première, interrompre la réponse; dans la seconde, laisser finir. Demander une prédiction avant la seconde version. Débreffage : la même personne n’a pas eu les mêmes occasions de parler. Il s’agit d’une scène préparée, sans résultat expérimental mesuré. Faire proposer une question ouverte identique pour chaque personne candidate.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-1" class="slide level2">
+<h2>Connectez-vous à Wooclap</h2>
+<p><strong>Ronde 1 — Distinguer les processus</strong></p>
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/XIXLMBZ" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : XIXLMBZ</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les activités de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/XIXLMBZ?from=qr-code" target="_blank" rel="noopener noreferrer"><img data-src="assets/qr-engagement.png" alt="Code QR Wooclap XIXLMBZ pour les activités d’engagement" width="300"></a></p>
+</div></div>
+<p><a href="#/pause-1" class="btn btn-primary">Reprendre à la pause</a></p>
+<aside class="notes">
+<p>Trois questions, huit minutes avec débreffage. Si l’évènement n’est pas prêt, utiliser les archives suivantes et demander une réponse individuelle sur papier. Le lien de reprise saute seulement les archives. Ne pas utiliser le code du quiz pour les activités sans vérification.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-1-q1.-manolo-croit-que-toutes-les-personnes-dun-programme-sont-peu-sociables.-quelle-notion-décrit-cette-croyance" class="slide level2">
+<h2>Ronde 1 — Q1. Manolo croit que toutes les personnes d’un programme sont peu sociables. Quelle notion décrit cette croyance?</h2>
+<p><strong>A.</strong> Discrimination</p>
+<p><strong>B.</strong> Stéréotype</p>
+<p><strong>C.</strong> Préjugé</p>
+<p><strong>D.</strong> Identité sociale</p>
+<aside class="notes">
+<p>Bonne réponse : B. L’énoncé rapporte une croyance sur les caractéristiques d’un groupe. Pour illustrer le préjugé, ajouter une attitude hostile; pour la discrimination, une décision défavorable fondée sur cette appartenance. Ne pas inférer ces éléments absents.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-1-q2.-malgré-son-expérience-constance-est-écartée-des-présentations-en-raison-de-son-programme.-quelle-notion-décrit-cette-décision" class="slide level2">
+<h2>Ronde 1 — Q2. Malgré son expérience, Constance est écartée des présentations en raison de son programme. Quelle notion décrit cette décision?</h2>
+<p><strong>A.</strong> Homogénéité de l’exogroupe</p>
+<p><strong>B.</strong> Identité sociale</p>
+<p><strong>C.</strong> Discrimination</p>
+<p><strong>D.</strong> Catégorisation sociale</p>
+<aside class="notes">
+<p>Bonne réponse : C. La décision constitue le traitement défavorable. Faire souligner le motif et la conduite, puis distinguer la croyance qui pourrait l’accompagner. Le nom du programme suffit à catégoriser; l’exclusion ajoute autre chose.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-1-q3.-sélina-distingue-les-personnalités-de-son-équipe-mais-trouve-les-membres-de-lautre-équipe-tous-pareils-.-quel-phénomène-décrit-ce-contraste" class="slide level2">
+<h2>Ronde 1 — Q3. Sélina distingue les personnalités de son équipe, mais trouve les membres de l’autre équipe « tous pareils ». Quel phénomène décrit ce contraste?</h2>
+<p><strong>A.</strong> Homogénéité de l’exogroupe</p>
+<p><strong>B.</strong> Discrimination</p>
+<p><strong>C.</strong> Conformisme informationnel</p>
+<p><strong>D.</strong> Polarisation idéologique</p>
+<aside class="notes">
+<p>Bonne réponse : A. La comparaison porte sur la diversité perçue. Aucun changement d’opinion après discussion ni décision d’exclusion n’est décrit. Demander quelle information individuelle pourrait nuancer cette perception.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="pause-1" class="slide level2">
+<h2>Pause — 10 minutes</h2>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<p>Proposez une chanson ou une photo de votre animal de compagnie.</p>
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/XIXLMBZ" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : XIXLMBZ</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les activités de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/XIXLMBZ?from=qr-code" target="_blank" rel="noopener noreferrer"><img data-src="assets/qr-engagement.png" alt="Code QR Wooclap XIXLMBZ pour les activités d’engagement" width="300"></a></p>
+</div></div>
+<aside class="notes">
+<p>Annoncer oralement l’heure de retour. Tirage indépendant habituel si les propositions sont disponibles. Pour la question ouverte de pause : réponses multiples, J’aime et images activés, minuterie dix minutes, modération désactivée; vérifier avant de projeter. Au retour, atelier.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="atelier" class="slide level2">
+<h2>Les préjugés et la discrimination — Atelier</h2>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<p><strong>Équipes de trois ou quatre · 10 minutes de travail après les consignes</strong></p>
+<ol type="1">
+<li>Quels <strong>préjugés avez-vous entendus</strong> dans votre entourage, au Québec ou ailleurs?</li>
+<li>Quels <strong>gestes discriminatoires avez-vous observés</strong>? Décrivez le traitement différent.</li>
+<li>Comment <strong>avez-vous réagi ou vu quelqu’un réagir</strong>? Que pourriez-vous faire dans une situation semblable?</li>
+</ol>
+<p>Vous pouvez partir d’un cas public. Partagez ce que vous souhaitez, sans nommer les personnes.</p>
+<aside class="notes">
+<p>Prendre trois minutes de consignes, puis lancer dix minutes pleines. Laisser un moment de réflexion avant les échanges. Inviter à reformuler les propos sans répéter les insultes. Chacun peut passer son tour, travailler par écrit ou choisir un cas public, par exemple dans l’actualité ou dans une vidéo du cours. À cinq minutes, inviter à passer aux gestes de réponse. Chaque équipe choisit une personne porte-parole et un geste à partager. Demander l’accord avant de relayer une situation racontée par quelqu’un d’autre.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="debreffage" class="slide level2">
+<h2>La discrimination — Débreffage de l’atelier</h2>
+<p><strong>Qu’avez-vous remarqué dans les situations discutées?</strong></p>
+<ul>
+<li>Quel jugement portait sur un groupe? Quel traitement différent était observable?</li>
+<li>Quel geste a aidé ou aurait pu aider?</li>
+</ul>
+<p><strong>En stage ou au travail, à qui pourriez-vous demander du soutien pour agir?</strong></p>
+<aside class="notes">
+<p>Donner neuf minutes au partage, au débreffage et au transfert. Accueillir deux ou trois exemples volontaires, puis demander ce qui relie le propos, l’attitude et le traitement. Reconnaître que ces récits montrent des situations qui existent autour de nous. Les récits partagés en classe ne permettent pas d’en estimer la fréquence. Au tableau, relever des gestes sans détails personnels : demander sur quel critère repose la décision, soutenir la personne concernée en privé, solliciter une personne responsable ou revoir une pratique avec l’équipe. Faire préciser ce qu’une personne témoin pourrait faire sur le moment et après.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="les-niveaux-dexplication-des-préjugés" class="slide level2">
+<h2>Les niveaux d’explication des préjugés</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Ce qu’on examine</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Intrapersonnel</strong></td>
+<td>Les dispositions et les réactions de la personne.</td>
+</tr>
+<tr class="even">
+<td><strong>Interpersonnel</strong></td>
+<td>Ce qu’elle apprend de sa famille, de ses pairs ou des médias.</td>
+</tr>
+<tr class="odd">
+<td><strong>Intergroupes</strong></td>
+<td>La rivalité ou la coopération entre ses groupes et les autres.</td>
+</tr>
+<tr class="even">
+<td><strong>Idéologique</strong></td>
+<td>Les croyances qui justifient l’ordre social et les inégalités.</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Manuel p.&nbsp;414–429. Proposer quatre hypothèses sur le kiosque : on cherche un responsable après un échec, on reprend une blague du groupe d’amis, les équipes convoitent la même salle, ou l’on pense que la hiérarchie entre programmes est méritée. Faire préciser ce qu’il faudrait observer pour examiner chaque hypothèse. Les pistes peuvent se combiner. Utiliser ce tableau comme transition vers l’identité sociale, selon le temps.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="les-stéréotypes-descriptifs-et-prescriptifs" class="slide level2">
+<h2>Les stéréotypes descriptifs et prescriptifs</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Au kiosque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Descriptif</strong> · Ce que les membres d’un groupe sont censés faire.</td>
+<td>« Ces personnes restent habituellement à l’arrière. »</td>
+</tr>
+<tr class="even">
+<td><strong>Prescriptif</strong> · Ce que les membres d’un groupe sont censés devoir faire.</td>
+<td>« Ces personnes devraient rester à l’arrière. »</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La prescription ajoute une attente sur la conduite à adopter.</strong></p>
+<aside class="notes">
+<p>Manuel p.&nbsp;393–394. Faire distinguer la description généralisée de l’attente imposée. Demander comment le groupe pourrait réagir à Constance si elle choisit de présenter. Distinguer aussi connaitre un stéréotype et y adhérer.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="les-préjugés-conscients-et-implicites" class="slide level2">
+<h2>Les préjugés conscients et implicites</h2>
+<p><strong>Préjugé conscient</strong> · Attitude défavorable que la personne peut rapporter.</p>
+<p><strong>Préjugé implicite</strong> · Préjugé que la personne ne rapporte pas ou ne souhaite pas rapporter consciemment.</p>
+<p>Le <strong>test d’association implicite (TAI)</strong> compare la rapidité avec laquelle on classe des mots ou images selon différentes combinaisons de catégories.</p>
+<aside class="notes">
+<p>Manuel p.&nbsp;397–399 et 403–404. Faire un rappel d’environ une minute de l’activité de cognition sociale. Comparer « jeune + bon » et « vieux + bon » lorsque le classement d’une combinaison est plus rapide. Le contraste renseigne sur des associations relatives dans la tâche. Ces scores reviendront à la fin dans les études d’intervention.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="les-discriminations-directe-indirecte-et-systémique" class="slide level2">
+<h2>Les discriminations directe, indirecte et systémique</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Forme</th>
+<th>Exemple dans un service d’accueil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Directe</strong> · Traiter une personne différemment en raison de son groupe.</td>
+<td>Refuser explicitement son inscription en raison de sa religion.</td>
+</tr>
+<tr class="even">
+<td><strong>Indirecte</strong> · Une règle en apparence neutre désavantage un groupe.</td>
+<td>Une séance obligatoire est toujours prévue lors de la fête religieuse d’un groupe.</td>
+</tr>
+<tr class="odd">
+<td><strong>Systémique</strong> · Des pratiques et règles se combinent et produisent un désavantage durable.</td>
+<td>Recrutement par réseau, horaires et critères d’avancement réduisent ensemble l’accès à certains postes.</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Manuel p.&nbsp;406–410 et glossaire p.&nbsp;440. Faire comparer le critère explicite, la règle et le cumul de pratiques. Le dernier exemple est fictif. Demander quel effet observer et quelle règle examiner en premier. Évoquer les effets possibles sur le sentiment d’appartenance et le stress chronique, p.&nbsp;413–414.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="video-val-dor" class="slide level2">
+<h2>Les relations entre Autochtones et non-Autochtones à Val-d’Or</h2>
+<div id="lecteur-val-dor" style="width:960px; aspect-ratio:16/9; margin:0 auto;" aria-label="La Commission Viens commence ses travaux à Val-d’Or"></div>
+<script>
+(() => {
+  let player;
+  let requested = false;
+  const showError = () => {
+    const container = document.getElementById('lecteur-val-dor');
+    container.textContent = 'Le lecteur de Radio-Canada est temporairement indisponible.';
+  };
+  const onSlide = ({ currentSlide }) => {
+    if (currentSlide.id !== 'video-val-dor') {
+      player?.api.pause();
+      return;
+    }
+    if (requested) return;
+    requested = true;
+    const script = document.createElement('script');
+    script.src = 'https://services.radio-canada.ca/media/player/js/prod?version=latest';
+    script.addEventListener('error', showError);
+    script.addEventListener('load', () => {
+      try {
+        player = RadioCanadaPlayer.initPlayerJs('lecteur-val-dor', 7733511, 'medianet', { autoplay: false });
+      } catch {
+        showError();
+      }
+    });
+    document.head.append(script);
+  };
+  document.addEventListener('DOMContentLoaded', () => {
+    Reveal.on('ready', onSlide);
+    Reveal.on('slidechanged', onSlide);
+    if (Reveal.isReady()) onSlide({ currentSlide: Reveal.getCurrentSlide() });
+  });
+})();
+</script>
+<div class="credit">
+<p>Radio-Canada · Jean-Philippe Robillard · 2017 · 6 min 34 s</p>
+</div>
+<aside class="notes">
+<p>Situer le reportage au début des travaux de la commission Viens, à Val-d’Or en 2017. Le relier aux témoignages sur les services publics et demander ce qui relève des gestes individuels et ce qui relève des pratiques institutionnelles. Si j’évoque Joyce Echaquan, rappeler que son décès a eu lieu à Joliette en 2020.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="accent-prediction" class="slide level2">
+<h2>L’accent et l’évaluation de candidatures</h2>
+<p>À Kingston, des personnes étudiantes jouent le rôle de responsables du recrutement. Elles écoutent des extraits en anglais et évaluent l’aptitude de chaque candidat pour <strong>quatre postes</strong>.</p>
+<p><strong>L’écart entre les accents sera-t-il semblable d’un poste à l’autre?</strong></p>
+<aside class="notes">
+<p>Manuel p.&nbsp;410–411. Deux ensembles de locuteurs, accent canadien-anglais local ou accent étranger. Profils comparables et accents jugés aussi compréhensibles. Faire prédire avant de montrer le graphique. L’étude mesure des jugements d’aptitude dans une simulation.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="accent-resultats" class="slide level2">
+<h2>L’accent et l’évaluation selon le poste</h2>
+
+<img data-src="assets/accent-candidatures.png" alt="Pour les deux postes les plus élevés, l’accent local obtient les meilleures évaluations. L’écart est faible pour l’assemblage et s’inverse pour l’entretien." width="1050" class="r-stretch"><div class="credit">
+<p><a href="https://doi.org/10.2466/pr0.1978.43.3f.1203" target="_blank" rel="noopener noreferrer">Kalin et Rayko (1978)</a> · Valeurs approximatives relevées dans la figure 13.1.</p>
+</div>
+<aside class="notes">
+<p>Comparer d’abord les deux postes aux extrémités, puis l’assemblage. L’évaluation relative s’inverse à l’entretien. Relier cette variation aux attentes associées au statut du poste. En stage, décider d’avance quels indices attestent une compétence de communication et appliquer le même critère à toutes les candidatures.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="la-théorie-des-conflits-réels" class="slide level2">
+<h2>La théorie des conflits réels</h2>
+<p>La <strong>théorie des conflits réels</strong> explique le comportement intergroupe des membres de groupes en fonction de la compétition entre les groupes pour l’accès à des ressources limitées.</p>
+<p>Une seule salle est disponible et les deux équipes doivent y accueillir leur public au même moment.</p>
+<p><strong>La contrainte porte ici sur une ressource.</strong></p>
+<aside class="notes">
+<p>Manuel p.&nbsp;419–420 et glossaire p.&nbsp;449. Faire comparer le créneau attribué par préférence et l’impossibilité de satisfaire deux demandes simultanées. Raconter l’étude de Sherif en trois temps : équipes dans un camp, compétition pour des prix, puis problèmes exigeant leurs efforts conjoints. Faire prédire si le simple fait de se côtoyer suffira.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="contact" class="slide level2">
+<h2>Le contact intergroupe</h2>
+<p>Le <strong>contact intergroupe</strong> désigne les interactions entre membres de groupes différents.</p>
+<p><strong>Se côtoyer et coopérer dans de bonnes conditions ne sont pas la même situation.</strong></p>
+<p>Au kiosque : deux équipes installées côte à côte, mais mises en compétition pour une seule récompense.</p>
+<aside class="notes">
+<p>Faire prédire ce qui rendrait les échanges utiles ou tendus. Ne pas annoncer que la proximité suffit à réduire les préjugés. Préparer le tableau suivant : quel statut, quel objectif, quel mode de travail et quel soutien? Les noms exacts des conditions seront harmonisés au manuel au prochain tour.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="les-conditions-du-contact" class="slide level2">
+<h2>Les conditions du contact</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Condition</th>
+<th>Changement au kiosque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Statut égal dans la situation</strong></td>
+<td>Même droit de proposer et de décider.</td>
+</tr>
+<tr class="even">
+<td><strong>Buts communs</strong></td>
+<td>Réussir ensemble l’accueil des personnes visiteuses.</td>
+</tr>
+<tr class="odd">
+<td><strong>Coopération</strong></td>
+<td>Préparer un parcours nécessitant les apports des deux équipes.</td>
+</tr>
+<tr class="even">
+<td><strong>Soutien institutionnel</strong></td>
+<td>La coordination soutient les règles d’échange et les applique.</td>
+</tr>
+<tr class="odd">
+<td><strong>Possibilité de liens d’amitié</strong></td>
+<td>Prévoir des rencontres répétées où les personnes peuvent apprendre à se connaitre.</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Manuel p.&nbsp;430–432. Le chapitre regroupe la coopération et le but commun dans une même condition chez Allport. Les travaux présentés ensuite ajoutent l’amitié et la rencontre de membres variés de l’exogroupe. Demander quels éléments du kiosque soutiennent chacune des conditions et si cela aide à dépasser l’impression de « cas exceptionnel ».</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="pause-2" class="slide level2">
+<h2>Pause — 10 minutes</h2>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<p>Proposez une chanson ou une photo de votre animal de compagnie.</p>
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/XIXLMBZ" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : XIXLMBZ</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les activités de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/XIXLMBZ?from=qr-code" target="_blank" rel="noopener noreferrer"><img data-src="assets/qr-engagement.png" alt="Code QR Wooclap XIXLMBZ pour les activités d’engagement" width="300"></a></p>
+</div></div>
+<aside class="notes">
+<p>Annoncer l’heure de retour. Même réglage de pause et même rituel que pour la première. Au retour, reprendre le cas avec une coopération organisée, puis la dernière ronde.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="cooperation" class="slide level2">
+<h2>Les buts communs et la coopération</h2>
+<p>Les deux équipes doivent produire <strong>un seul parcours d’accueil</strong> : l’une recueille les besoins, l’autre prépare les démonstrations. Elles testent ensemble le résultat.</p>
+<p><strong>Un but commun devient mobilisateur quand les contributions se complètent.</strong></p>
+<p>Qu’est-ce qui manque si chaque équipe prépare tout de son côté et compare ensuite ses résultats?</p>
+<aside class="notes">
+<p>Faire nommer la dépendance entre contributions. Reprendre Sherif (p.&nbsp;419–420) : les jeunes des deux équipes doivent résoudre ensemble des problèmes qui les touchent tous, comme rétablir l’approvisionnement en eau. Les relations s’améliorent après plusieurs expériences de coopération. Faire le lien avec les classes interdépendantes où chaque élève détient une partie du matériel (p.&nbsp;432).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="tournois-intergroupes" class="slide level2">
+<h2>La compétition et la coopération — Deux tournois</h2>
+<p>Dans <em>La série du siècle</em>, Sélina propose un tournoi de ping-pong pour rapprocher les anciens et les nouveaux élèves.</p>
+<p>En 2009, à <strong>Herzogenaurach</strong>, des membres du personnel d’<strong>Adidas et de Puma</strong> jouent dans des équipes mêlant les deux entreprises, lors de la Journée internationale de la paix.</p>
+<p><strong>Comment modifier le tournoi de Sélina pour que les anciens et les nouveaux aient besoin les uns des autres?</strong></p>
+<div class="credit">
+<p><a href="https://www.youtube.com/watch?v=DdTO6e_o8M8" target="_blank" rel="noopener noreferrer">Ramdam — La série du siècle</a> · <a href="https://about.puma.com/en/newsroom/news/adidas-and-puma-together-peace-employees-play-football-global-peace-day-2009" target="_blank" rel="noopener noreferrer">Le match Adidas–Puma</a></p>
+</div>
+<aside class="notes">
+<p>Raconter en une phrase la situation de Ramdam. Le lien mène à l’épisode complet. Fixer des bornes vérifiées avant de l’utiliser comme extrait. Faire proposer un règlement où les anciens et les nouveaux jouent dans les mêmes équipes et où la réussite dépend des apports des deux. Dans le match Adidas–Puma, les marques étaient rivales avant l’évènement et le match poursuivait un objectif symbolique commun. L’évènement donne un exemple d’organisation du contact, sans permettre de savoir si les attitudes se sont durablement améliorées. Au kiosque ou en stage, demander quelle tâche oblige réellement à mettre en commun des compétences.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="les-identités-communes-et-les-appartenances-multiples" class="slide level2">
+<h2>Les identités communes et les appartenances multiples</h2>
+<p>« Notre programme » peut devenir <strong>« notre équipe d’accueil »</strong>.</p>
+<p>Les appartenances précédentes continuent d’exister.</p>
+<p><strong>Une identité commune peut élargir le “nous”; reconnaitre les différences permet aussi de nommer les besoins.</strong></p>
+<aside class="notes">
+<p>Demander si « nous sommes tous pareils » permet de voir qu’une équipe n’a pas accès au même matériel : non. Faire préciser une règle commune et un besoin à vérifier séparément. Éviter de demander l’effacement d’une identité. Transfert au stage : construire un objectif commun tout en demandant les contraintes de chaque métier.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lai-2014" class="slide level2">
+<h2>Les associations implicites — Les effets immédiats</h2>
+<div class="graphique-lai">
+<img src="assets/lai-2014.jpeg" alt="Les effets immédiats des interventions sur les scores d’associations implicites varient. Certaines estimations favorisent l’intervention et plusieurs se situent près de zéro.">
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1037/a0036260" target="_blank" rel="noopener noreferrer">Lai et al.&nbsp;(2014)</a></p>
+</div>
+<aside class="notes">
+<p>Avant les résultats, faire choisir entre deux stratégies, imaginer une situation vive qui contredit le stéréotype ou s’imaginer à la place d’une autre personne. Les équipes de recherche comparent des interventions brèves à une condition témoin et mesurent les associations implicites peu après. Sur la figure, le zéro indique une différence nulle avec le témoin et les cercles blancs résument les études. Comparer le scénario contre-stéréotypique et la prise de perspective seule. La ligne « Faking the IAT » constitue une condition de comparaison : modifier ses réponses à un test ne suffit pas à établir une modification de ses attitudes. Demander quelle mesure faire pour savoir si l’effet dure.</p>
+<p><a href="https://doi.org/10.1037/a0036260" target="_blank" rel="noopener noreferrer">Lai et al.&nbsp;(2014)</a> · Figure 1 de l’article, reprise de la capsule.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lai-2016" class="slide level2">
+<h2>Les associations implicites — Les effets au suivi</h2>
+<div class="graphique-lai">
+<img src="assets/lai-2016.jpeg" alt="À la mesure immédiate, les estimations sont à droite du zéro. Au suivi, les effets sont plus proches du zéro et les intervalles incluent zéro.">
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1037/xge0000179" target="_blank" rel="noopener noreferrer">Lai et al.&nbsp;(2016)</a></p>
+</div>
+<aside class="notes">
+<p>Faire prédire ce qui devrait arriver aux points si l’effet dure. Ici les points noirs sont les effets immédiats et les blancs sont les effets au suivi. Les neuf conditions comparées réduisent les scores immédiatement, mais aucune ne montre d’effet détectable après un délai de quelques heures à quelques jours. Comparer d’abord la même ligne aux deux moments. Les graphiques n’utilisent pas les mêmes échelles ni les mêmes conventions de symboles. Les résultats portent sur des scores dans des tâches, sans mesure d’un changement des décisions au kiosque. Demander ce qu’on voudrait mesurer ensuite : les décisions, leur répétition et leur maintien.</p>
+<p><a href="https://doi.org/10.1037/xge0000179" target="_blank" rel="noopener noreferrer">Lai et al.&nbsp;(2016)</a> · Figure 2 de l’article, reprise de la capsule.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="illusions-corporelles" class="slide level2">
+<h2>Les illusions corporelles</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/illusions-corporelles.jpg" class="quarto-figure quarto-figure-center" alt="Trois dispositifs expérimentaux : illusion de la main en caoutchouc, illusion d’incorporation d’un autre visage et illusion de propriété d’un corps virtuel." height="640"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1016/j.tics.2014.11.001" target="_blank" rel="noopener noreferrer">Maister et al.&nbsp;(2015), « Changing bodies changes minds »</a></p>
+</div>
+<aside class="notes">
+<p>Pointer le panneau B. La personne voit un autre visage touché au même moment où elle sent un contact sur son propre visage. La synchronisation peut modifier la façon dont elle se représente son visage. Relier ensuite cette manipulation au corps entier et à la synchronisation des mouvements dans mon étude. La figure vient d’un article de synthèse.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="prise-perspective-incarnee" class="slide level2">
+<h2>L’échange de corps en réalité virtuelle</h2>
+<p>Dans une étude préenregistrée que j’ai réalisée avec <strong>Jay Olson, Sonia Krol et Amir Raz</strong>, nous avons comparé trois façons de prendre un point de vue.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Condition</th>
+<th>Ce que la personne fait</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Perspective incarnée</strong></td>
+<td>En réalité virtuelle, elle voit à la première personne le corps d’une personne noire qui collabore à l’étude et synchronise ses mouvements avec elle.</td>
+</tr>
+<tr class="even">
+<td><strong>Perspective imaginée</strong></td>
+<td>À partir d’une photo, elle imagine une journée du point de vue de cette personne.</td>
+</tr>
+<tr class="odd">
+<td><strong>Témoin</strong></td>
+<td>Elle imagine une journée de sa propre vie.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Prédiction : quels résultats changeraient, l’empathie, le sentiment de proximité ou le score au TAI?</strong></p>
+<aside class="notes">
+<p>Relier au cours sur le soi : la synchronisation peut favoriser le sentiment de propriété de corps. Recueillir une prédiction distincte sur chaque mesure. Avant la vidéo, demander de repérer ce qui est synchronisé et le point de vue que la personne voit dans le casque.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="video-echange-corps" class="slide level2">
+<h2>L’illusion d’échange de corps — Le dispositif</h2>
+<iframe src="https://player.vimeo.com/video/436234481?h=f8cb6583dd" title="The Body-Swap Illusion: Investigation at the Raz Lab" width="960" height="540" style="display:block; margin:0 auto; border:0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe>
+<div class="credit">
+<p>Raz Lab · <a href="https://vimeo.com/436234481" target="_blank" rel="noopener noreferrer">Ouvrir sur Vimeo</a> · 1 min 13 s</p>
+</div>
+<aside class="notes">
+<p>Utiliser la vidéo pour expliquer le dispositif de l’illusion. Après la vidéo, faire nommer la synchronisation des mouvements et la perspective à la première personne. Demander ce qui distingue cette expérience de l’activité où l’on imagine le point de vue d’une personne à partir d’une photo. Si le lecteur intégré ne démarre pas, ouvrir le lien Vimeo ou décrire ces deux éléments à l’oral.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="figure-echange-corps" class="slide level2">
+<h2>La préoccupation empathique</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-5-empathie.png" class="quarto-figure quarto-figure-center" alt="Le score de préoccupation empathique est plus élevé dans la condition incarnée que dans la condition témoin." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure 5A</a></p>
+</div>
+<aside class="notes">
+<p>Présenter les trois conditions, de gauche à droite : incarnée, imaginée et témoin. La préoccupation empathique désigne le fait de se soucier d’autrui et d’éprouver de la compassion. Commenter le contraste incarnée–témoin.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="figure-detresse" class="slide level2">
+<h2>La détresse personnelle</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-5-detresse.png" class="quarto-figure quarto-figure-center" alt="Le score de détresse personnelle est plus élevé dans la condition incarnée que dans la condition témoin." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure 5B</a></p>
+</div>
+<aside class="notes">
+<p>Distinguer la préoccupation pour autrui de son propre malaise devant une situation émotionnelle. Commenter le contraste incarnée–témoin.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="figure-reactivite" class="slide level2">
+<h2>La réactivité périphérique</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-5-reactivite.png" class="quarto-figure quarto-figure-center" alt="Le score de réactivité périphérique est plus élevé dans la condition incarnée que dans la condition témoin." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure 5C</a></p>
+</div>
+<aside class="notes">
+<p>Expliquer que cette mesure du QCAE porte sur les réactions émotionnelles à des situations indirectes, par exemple à ce qui arrive à un personnage de film.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="figure-proximite" class="slide level2">
+<h2>Le sentiment de proximité</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-5-proximite.png" class="quarto-figure quarto-figure-center" alt="La proximité est la plus forte dans la condition incarnée, suivie de la condition imaginée puis du groupe témoin." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure 5D</a></p>
+</div>
+<aside class="notes">
+<p>Présenter l’inclusion de l’autre dans le soi (IOS) comme une mesure exploratoire du sentiment de proximité avec la personne rencontrée.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="figure-chevauchement" class="slide level2">
+<h2>Le chevauchement entre soi et autrui</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-6.svg" class="quarto-figure quarto-figure-center" alt="Les cercles illustrent un chevauchement moyen plus marqué en condition incarnée, puis imaginée, puis témoin." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure 6</a></p>
+</div>
+<aside class="notes">
+<p>Faire lire les cercles comme une illustration interpolée des moyennes sur l’échelle IOS, pas comme le pourcentage des personnes qui se sont rapprochées.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="figure-incarnation-detresse" class="slide level2">
+<h2>L’incarnation et la détresse personnelle</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-s1.png" class="quarto-figure quarto-figure-center" alt="Dans la condition incarnée, les scores d’incarnation et de détresse personnelle sont positivement associés." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure S1</a></p>
+</div>
+<aside class="notes">
+<p>Analyse exploratoire dans la condition incarnée. L’axe horizontal indique l’intensité de l’incarnation, et l’axe vertical la détresse personnelle. Passer à la synthèse si le temps manque.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="figure-proximite-detresse" class="slide level2">
+<h2>La proximité et la détresse personnelle</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-s2.png" class="quarto-figure quarto-figure-center" alt="Dans l’ensemble, les scores de proximité et de détresse personnelle sont positivement associés." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure S2</a></p>
+</div>
+<aside class="notes">
+<p>Analyse exploratoire. La droite noire résume l’association globale et les couleurs repèrent les conditions. Passer à la synthèse si le temps manque.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="prise-perspective-resultats" class="slide level2">
+<h2>L’échange de corps — Les associations implicites</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="assets/echange-corps-s3.png" class="quarto-figure quarto-figure-center" alt="Les scores moyens au test d’associations implicites sont proches de zéro dans les trois conditions." height="630"></p>
+</figure>
+</div>
+<div class="credit center">
+<p><a href="https://doi.org/10.1177/17470218211024826" target="_blank" rel="noopener noreferrer">Thériault et al.&nbsp;(2021), figure S3</a></p>
+</div>
+<aside class="notes">
+<p>Revenir aux prédictions. Notre étude a relevé des différences pour des composantes de l’empathie et pour le sentiment de proximité. Les analyses des mesures de préjugés implicites et explicites ne mettent pas en évidence de différence claire entre les conditions. Faire nommer une conduite observable qui permettrait de prolonger la recherche, par exemple la manière d’accueillir une personne ou de distribuer des responsabilités.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-2" class="slide level2">
+<h2>Connectez-vous à Wooclap</h2>
+<p><strong>Ronde 2 — Appartenances et interventions</strong></p>
+<div class="columns">
+<div class="column" style="width:68%;">
+<p>Scannez le <strong>code QR</strong> ou ouvrez <a href="https://app.wooclap.com/XIXLMBZ" target="_blank" rel="noopener noreferrer">Wooclap</a>.</p>
+<p><strong>Code de l’évènement : XIXLMBZ</strong></p>
+<p>Gardez cet onglet ouvert pour les rondes et les activités de pause.</p>
+</div><div class="column" style="width:32%;">
+<p><a href="https://app.wooclap.com/XIXLMBZ?from=qr-code" target="_blank" rel="noopener noreferrer"><img data-src="assets/qr-engagement.png" alt="Code QR Wooclap XIXLMBZ pour les activités d’engagement" width="300"></a></p>
+</div></div>
+<p><a href="#/rappels-fin" class="btn btn-primary">Reprendre au rappel de l’examen</a></p>
+<aside class="notes">
+<p>Trois questions en huit minutes avec débreffage. Repli sur les archives et le papier. Après Q6, passer directement au rappel de l’examen.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-2-q4.-sélina-répartit-les-créneaux-entre-deux-équipes.-à-besoins-égaux-elle-en-réserve-davantage-à-la-sienne.-quel-processus-décrit-cette-décision" class="slide level2">
+<h2>Ronde 2 — Q4. Sélina répartit les créneaux entre deux équipes. À besoins égaux, elle en réserve davantage à la sienne. Quel processus décrit cette décision?</h2>
+<p><strong>A.</strong> Compétition intergroupe</p>
+<p><strong>B.</strong> Homogénéité de l’exogroupe</p>
+<p><strong>C.</strong> Influence informationnelle</p>
+<p><strong>D.</strong> Favoritisme proendogroupe</p>
+<aside class="notes">
+<p>Bonne réponse : D. Le critère décisif est sa propre appartenance, à besoins égaux. Une ressource limitée est le contexte, mais le choix différentiel est ici le favoritisme. Faire proposer une règle de répartition préalable et commune.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-2-q5.-deux-équipes-se-croisent-chaque-jour-mais-concourent-pour-une-récompense-unique.-quel-changement-introduit-une-coopération-vers-un-but-commun" class="slide level2">
+<h2>Ronde 2 — Q5. Deux équipes se croisent chaque jour, mais concourent pour une récompense unique. Quel changement introduit une coopération vers un but commun?</h2>
+<p><strong>A.</strong> Afficher les classements plus souvent.</p>
+<p><strong>B.</strong> Produire un accueil commun nécessitant les apports des deux équipes.</p>
+<p><strong>C.</strong> Attribuer la récompense à l’équipe la plus rapide.</p>
+<p><strong>D.</strong> Installer les équipes dans deux salles distinctes.</p>
+<aside class="notes">
+<p>Bonne réponse : B. Les apports deviennent complémentaires pour une réussite commune. Faire comparer proximité physique et interdépendance. Les autres changements conservent la compétition ou séparent les équipes.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde-2-q6.-une-responsable-utilise-les-mêmes-critères-dexpérience-et-demande-les-préférences-avant-de-répartir-les-tâches.-quelle-action-décrit-cette-procédure" class="slide level2">
+<h2>Ronde 2 — Q6. Une responsable utilise les mêmes critères d’expérience et demande les préférences avant de répartir les tâches. Quelle action décrit cette procédure?</h2>
+<p><strong>A.</strong> Organiser une comparaison entre groupes concurrents.</p>
+<p><strong>B.</strong> Demander aux personnes de renoncer à leurs appartenances.</p>
+<p><strong>C.</strong> Fonder la décision sur des informations individuelles pertinentes.</p>
+<p><strong>D.</strong> Déduire les compétences du programme d’études.</p>
+<aside class="notes">
+<p>Bonne réponse : C. Revenir au cas initial et faire nommer une information vérifiable. Pour la prochaine décision en stage, quelle question concrète remplacerait une impression sur le groupe? Recueillir une formulation pendant le débreffage, puis passer au rappel de l’examen.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="rappels-fin" class="slide level2">
+<h2>Quiz et examen — quoi préparer?</h2>
+<p><strong>Examen 3 · 15 décembre · 35 % · 180 minutes (3 heures) maximum</strong></p>
+<p>Cours <strong>9, 10 et 12</strong> · Chapitres <strong>10, 11 et 13</strong>.</p>
+<p>32 QCM + 8 réponses courtes · 56 points · <strong>28 points cours / 28 points manuel</strong>.</p>
+<p><strong>Carte étudiante · Matériel d’écriture · Identifiant UQAR</strong></p>
+<p>Aucun quiz 10 · Les 8 meilleurs quiz sur 9 : 10 %.</p>
+<aside class="notes">
+<p>Renvoyer au guide d’étude de l’examen 3 pour le bassin de matière et aux consignes pour la logistique. Le chapitre 12 reste facultatif. Les définitions correctes du cours, du manuel ou du glossaire sont acceptées telles quelles. Pour les questions, utiliser le forum Moodle ou venir me voir après la séance. Remercier le groupe pour le trimestre.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<p>PSY1703 — Psychologie sociale · Automne 2026</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Menu des diapositives"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1600,
+
+        height: 900,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 8.0e-2,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copié");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copié");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp("https:\/\/rempsyc\.github\.io\/psy1703\/");
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+              if (!link.classList.contains('no-external-icon')) {
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>

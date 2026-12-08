@@ -180,7 +180,7 @@
 <section id="consignes" class="slide level2">
 <h2>Consignes</h2>
 <div id="exam-timer" class="exam-timer" role="timer" aria-live="polite">
-  <div id="exam-timer-display" class="exam-timer-display">120:00</div>
+  <div id="exam-timer-display" class="exam-timer-display">180:00</div>
   <div class="exam-timer-controls">
     <button id="exam-timer-start" type="button">Démarrer</button>
     <button id="exam-timer-pause" type="button" disabled="">Pause</button>
@@ -188,7 +188,7 @@
   </div>
 </div>
 <ul>
-<li><strong>120 minutes</strong> · 32 choix multiples · 8 développements courts</li>
+<li><strong>180 minutes (3 heures)</strong> · 32 choix multiples · 8 développements courts</li>
 <li>Seuls la <strong>carte étudiante UQAR</strong>, la <strong>copie d’examen</strong> et le <strong>matériel d’écriture</strong> sont permis.</li>
 <li>Gardez votre <strong>carte étudiante visible</strong> et inscrivez votre <strong>identifiant UQAR</strong> sur la copie.</li>
 <li>Manuel, notes, téléphone, ordinateur et IA : <strong>interdits</strong>.</li>
@@ -262,8 +262,8 @@
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const duration = 120 * 60 * 1000;
-  const storageKey = "psy1703-exam-timer-v2-120";
+  const duration = 180 * 60 * 1000;
+  const storageKey = "psy1703-exam-timer-v2-180";
   const timer = document.getElementById("exam-timer");
   const display = document.getElementById("exam-timer-display");
   const startButton = document.getElementById("exam-timer-start");
