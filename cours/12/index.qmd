@@ -11,8 +11,8 @@ twitter-card:
 
 **8 décembre 2026** · Lecture : chapitre 13 du manuel de Vallerand.
 
-::: {.callout-note title="Version de séance"}
-Première version des diapositives du 8 décembre.
+::: {.callout-note title="Version finale"}
+Diapositives du 8 décembre, version finale.
 :::
 
 [Ouvrir les diapositives](diapositives.qmd){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
