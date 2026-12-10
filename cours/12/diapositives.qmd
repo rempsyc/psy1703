@@ -287,14 +287,14 @@ Trois questions, huit minutes avec débreffage. Si l’évènement n’est pas p
 
 **A.** Elle décrit la prestation d’une personne en cuisine.
 
-**B.** Elle attribue une aptitude aux membres d’un groupe.
+**B.** Elle généralise une caractéristique aux membres d’un groupe.
 
 **C.** Elle exprime son gout pour un plat particulier.
 
 **D.** Elle recommande une façon d’apprendre à cuisiner.
 
 ::: {.notes}
-Bonne réponse : B. La remarque attribue une aptitude aux membres d’un groupe national. Le caractère favorable de l’aptitude n’enlève rien au fait qu’il s’agit d’une généralisation. Cet exemple reprend le type d’illustration du manuel (p. 393–394).
+Bonne réponse : B. La personne généralise une même caractéristique, le fait de bien cuisiner, aux membres d’un groupe national. Cet exemple reprend le type d’illustration du manuel (p. 393–394).
 :::
 
 ## Ronde 1 — Q2. Dans une variante des olympiades, Sélina est écartée d’une épreuve parce que c’est une fille. Quelle notion décrit cette décision?
@@ -732,18 +732,18 @@ Bonne réponse : D. Le critère décisif est sa propre appartenance, à besoins 
 Bonne réponse : B. Les apports deviennent complémentaires pour une réussite commune. Faire comparer proximité physique et interdépendance. Les autres changements conservent la compétition ou séparent les équipes.
 :::
 
-## Ronde 2 — Q6. Aux olympiades fictives, l’arbitre examine l’expérience et les préférences de chaque personne avant de répartir les rôles. Quelle action décrit cette procédure?
+## Ronde 2 — Q6. Dans l’étude de Lai et collègues, quel résultat observe-t-on pour les scores d’associations implicites? {#ronde-2-q6}
 
-**A.** Organiser une comparaison entre groupes concurrents.
+**A.** Une baisse détectable au suivi seulement.
 
-**B.** Demander aux personnes de renoncer à leurs appartenances.
+**B.** Une baisse détectable aux deux mesures.
 
-**C.** Fonder la décision sur des informations individuelles pertinentes.
+**C.** Une baisse détectable à la mesure immédiate seulement.
 
-**D.** Déduire les compétences du genre des personnes.
+**D.** Aucune baisse détectable, ni immédiatement ni au suivi.
 
 ::: {.notes}
-Bonne réponse : C. Revenir au cas initial et faire nommer une information vérifiable. Pour la prochaine décision en stage, quelle question concrète remplacerait une impression sur le groupe? Recueillir une formulation pendant le débreffage, puis passer au rappel de l’examen.
+Bonne réponse : C. Revenir à la figure du suivi de Lai et al. (2016) et comparer les deux mesures pour une même intervention. La baisse des scores comparativement au groupe témoin est observable immédiatement. Au suivi, elle n’est plus détectable. Passer au rappel de l’examen.
 :::
 
 ## Quiz et examen — quoi préparer? {#rappels-fin}
