@@ -573,7 +573,7 @@ Dans une étude préenregistrée que j’ai réalisée avec **Jay Olson, Sonia K
 | Condition | Ce que la personne fait |
 |---|---|
 | **Perspective incarnée** | En réalité virtuelle, elle voit à la première personne le corps d’une personne noire qui collabore à l’étude et synchronise ses mouvements avec elle. |
-| **Perspective imaginée** | À partir d’une photo, elle imagine une journée du point de vue de cette personne. |
+| **Perspective mentale** | À partir d’une photo, elle imagine une journée du point de vue de cette personne. |
 | **Témoin** | Elle imagine une journée de sa propre vie. |
 
 Nous avons mesuré séparément **l’empathie**, **le sentiment de proximité** et **les associations implicites**.
@@ -605,7 +605,7 @@ Utiliser la vidéo pour expliquer le dispositif de l’illusion. Après la vidé
 :::
 
 ::: {.notes}
-Présenter les trois conditions, de gauche à droite : incarnée, imaginée et témoin. La préoccupation empathique désigne le fait de se soucier d’autrui et d’éprouver de la compassion. Commenter le contraste incarnée–témoin.
+Présenter les trois conditions, de gauche à droite : incarnée, mentale et témoin. La préoccupation empathique désigne le fait de se soucier d’autrui et d’éprouver de la compassion. Commenter le contraste incarnée–témoin.
 :::
 
 ## La détresse personnelle {#figure-detresse}
@@ -634,7 +634,7 @@ Expliquer que cette mesure du QCAE porte sur les réactions émotionnelles à de
 
 ## Le sentiment de proximité {#figure-proximite}
 
-![](assets/echange-corps-5-proximite.png){fig-alt="La proximité est la plus forte dans la condition incarnée, suivie de la condition imaginée puis du groupe témoin." height="630" fig-align="center"}
+![](assets/echange-corps-5-proximite.png){fig-alt="La proximité est la plus forte dans la condition incarnée, suivie de la condition mentale puis du groupe témoin." height="630" fig-align="center"}
 
 ::: {.credit .center}
 [Thériault et al. (2021), figure 5D](https://doi.org/10.1177/17470218211024826)
@@ -646,7 +646,7 @@ Présenter l’inclusion de l’autre dans le soi (IOS) comme une mesure explora
 
 ## Le chevauchement entre soi et autrui {#figure-chevauchement}
 
-![](assets/echange-corps-6.svg){fig-alt="Les cercles illustrent un chevauchement moyen plus marqué en condition incarnée, puis imaginée, puis témoin." height="630" fig-align="center"}
+![](assets/echange-corps-6.svg){fig-alt="Les cercles illustrent un chevauchement moyen plus marqué en condition incarnée, puis mentale, puis témoin." height="630" fig-align="center"}
 
 ::: {.credit .center}
 [Thériault et al. (2021), figure 6](https://doi.org/10.1177/17470218211024826)
