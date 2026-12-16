@@ -136,7 +136,7 @@ Si le lecteur intégré ne démarre pas, ouvrir le premier lien et arrêter au d
 
 ## La catégorisation sociale {#categorisation}
 
-La **catégorisation sociale** consiste à classer les personnes selon leur appartenance à des groupes sociaux.
+La **catégorisation sociale** consiste à classer les personnes selon leur appartenance **perçue** à des groupes sociaux.
 
 **Dans la scène du journal, le raisonnement passe des personnes au groupe.**
 
