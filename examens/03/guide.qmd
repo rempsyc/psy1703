@@ -51,7 +51,7 @@ Les huit questions à développement très court seront réparties entre les qua
 
 ## Bloc 1 — Les comportements d’aide
 
-**[Cours 9](../../cours/09/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 10**
+**Cours 9 et chapitre 10**
 
 - Comportement d’aide, altruisme, motivations altruiste et égoïste.
 - Normes de réciprocité, d’équité, de responsabilité sociale et de justice. Modèles, modelage et messages.
@@ -71,7 +71,7 @@ Les huit questions à développement très court seront réparties entre les qua
 
 ## Bloc 2 — L’influence sociale et le conformisme
 
-**[Cours 10](../../cours/10/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 11**
+**Cours 10 et chapitre 11**
 
 - Influence sociale, conformisme, acquiescement et obéissance.
 - Réponses face au groupe : conformisme, uniformité, indépendance, déviance et anticonformisme.
@@ -98,7 +98,7 @@ Les huit questions à développement très court seront réparties entre les qua
 
 ## Bloc 3 — Les processus de groupe
 
-**[Cours 11](../../cours/11/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 12**
+**Cours 11 et chapitre 12**
 
 - Approches de l’étude des groupes. Groupe, interdépendance et entitativité.
 - Groupes formels et informels, primaires et secondaires, d’appartenance et de référence. Groupe restreint, catégorie sociale et foule.
@@ -118,7 +118,7 @@ Les huit questions à développement très court seront réparties entre les qua
 
 ## Bloc 4 — Les relations intergroupes
 
-**[Cours 12](../../cours/12/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 13**
+**Cours 12 et chapitre 13**
 
 Comme annoncé en classe, aucune question ne vous demandera de choisir entre « stéréotype » et « préjugé » pour obtenir la bonne réponse.
 
