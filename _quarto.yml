@@ -25,23 +25,28 @@ website:
         href: index.qmd
       - text: "Calendrier"
         href: calendrier.qmd
-      - text: "Plan de cours"
-        href: plan-de-cours.qmd
+      - text: "Plan de cours (PDF)"
+        href: documents/plan-de-cours-psy1703-a2026_v2.pdf
+        target: _blank
+        rel: noopener noreferrer
       - text: "Examens"
         menu:
           - text: "Examen 1"
-            href: examens/01/index.qmd
+            href: examens/01/guide.qmd
           - text: "Examen 2"
-            href: examens/02/index.qmd
+            href: examens/02/guide.qmd
           - text: "Examen 3"
-            href: examens/03/index.qmd
+            href: examens/03/guide.qmd
   sidebar:
     style: docked
     search: true
     contents:
       - index.qmd
       - calendrier.qmd
-      - plan-de-cours.qmd
+      - text: "Plan de cours (PDF)"
+        href: documents/plan-de-cours-psy1703-a2026_v2.pdf
+        target: _blank
+        rel: noopener noreferrer
       - section: "Séances"
         contents:
           - text: "1 · Introduction"
@@ -61,7 +66,7 @@ website:
             target: _blank
             rel: noopener noreferrer
           - text: "Examen 1 — 29 septembre"
-            href: examens/01/index.qmd
+            href: examens/01/guide.qmd
           - text: "5 · L’attribution"
             href: cours/05/diapositives.qmd
             target: _blank
@@ -79,7 +84,7 @@ website:
             target: _blank
             rel: noopener noreferrer
           - text: "Examen 2 — 17 novembre"
-            href: examens/02/index.qmd
+            href: examens/02/guide.qmd
           - text: "9 · Les comportements d’aide"
             href: cours/09/diapositives.qmd
             target: _blank
@@ -93,7 +98,7 @@ website:
             target: _blank
             rel: noopener noreferrer
           - text: "Examen 3 — 15 décembre"
-            href: examens/03/index.qmd
+            href: examens/03/guide.qmd
   page-footer:
     left: "PSY1703 · UQAR · Automne 2026"
     right: "Matériel évolutif — vérifiez la date de mise à jour."

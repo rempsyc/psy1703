@@ -2,7 +2,7 @@
 title: "Calendrier"
 ---
 
-Le calendrier ci-dessous sert d'accès aux diapositives. Le [plan de cours officiel](plan-de-cours.qmd) reste la référence générale; les adaptations de fin de trimestre liées à la grève sont précisées ci-dessous.
+Le calendrier de l’automne 2026 donne accès aux diapositives et aux guides d’étude. Les adaptations liées à la grève sont précisées sous le tableau. Consultez aussi le [plan de cours officiel de l’automne 2026 (PDF)](documents/plan-de-cours-psy1703-a2026_v2.pdf){target="_blank" rel="noopener noreferrer"}.
 
 | Date | Cours ou examen | Lecture associée au thème du cours | État |
 |---|---|---|---|
@@ -10,19 +10,19 @@ Le calendrier ci-dessous sert d'accès aux diapositives. Le [plan de cours offic
 | 8 septembre | [Méthodes de recherche](cours/02/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 2 | Version finale |
 | 15 septembre | [Le soi](cours/03/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 3 | Version finale |
 | 22 septembre | [La cognition sociale](cours/04/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 4 | Version finale |
-| 29 septembre | [Examen 1](examens/01/index.qmd) | — | Version finale |
+| 29 septembre | [Examen 1](examens/01/guide.qmd) | — | Version finale |
 | 6 octobre | [L’attribution](cours/05/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 5 | Version finale |
 | 13 octobre | [Les attitudes](cours/06/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 6 | Version finale |
 | 20 octobre | [Les relations interpersonnelles](cours/07/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 8 | Version finale |
 | 27 octobre | Semaine de lecture | Chapitre 7 facultatif | Pas de cours |
 | 3 novembre | [L'agression](cours/08/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 9 | Version finale |
 | 10 novembre | Grève | — | Pas de cours |
-| 17 novembre | [Examen 2](examens/02/index.qmd) | — | Évaluation reportée |
+| 17 novembre | [Examen 2](examens/02/guide.qmd) | — | Évaluation reportée |
 | 24 novembre | [Les comportements d’aide — cours 9](cours/09/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 10 | Version finale |
 | 1er décembre | [L’influence sociale — cours 10](cours/10/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 11 | Version finale |
 | Annulé | ~~Les groupes — cours 11~~ | Chapitre 12 facultatif | Annulé en raison de la grève |
 | 8 décembre | [Les relations intergroupes — cours 12](cours/12/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 13 | Version finale |
-| 15 décembre | [Examen 3](examens/03/index.qmd) | — | Évaluation · [Guide final](examens/03/guide.qmd) |
+| 15 décembre | [Examen 3](examens/03/guide.qmd) | — | Évaluation |
 
 À la suite de la grève, le programme de fin de trimestre est adapté : le cours 11 consacré aux groupes est annulé. Certaines notions sur les groupes, dont l’identité sociale, seront intégrées au cours 12 du 8 décembre sur les relations intergroupes; la polarisation de groupe sera abordée le 1er décembre dans le cours sur l’influence sociale. **Le chapitre 12 est facultatif et ne constitue pas une lecture évaluée.** Les notions de ce thème présentées en classe pourront être évaluées et seront précisées dans le guide de l’examen 3. Ces ajustements remplacent les dates et les lectures correspondantes du plan de cours initial.
 

@@ -4,7 +4,9 @@ subtitle: "Cours 1–4 et chapitres 1–4"
 date: "2026-09-23"
 date-format: "D MMMM YYYY"
 ---
-## Repères
+[Consignes de l’examen pour 2027](../consignes.qmd) · Durée maximale : 180 minutes (3 heures).
+
+## Repères — Automne 2026
 
 - Date : 29 septembre 2026.
 - Durée : 90 minutes.
@@ -180,4 +182,4 @@ L’examen comprendra une question à développement très court associée à ch
 
 Pour chaque notion, essayez d’abord de la définir sans vos notes. Comparez-la ensuite à une notion proche et inventez un court exemple. Vérifiez votre réponse dans les diapositives, le chapitre ou le glossaire, puis notez les deux ou trois éléments que toute bonne définition devrait contenir. Pour les méthodes de recherche, entrainez-vous aussi à identifier les variables, le devis, la conclusion permise et une limite précise.
 
-[Retour aux ressources de l’examen 1](index.qmd)
+[Retour au calendrier](../../calendrier.qmd)

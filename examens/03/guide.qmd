@@ -5,7 +5,9 @@ date: "2026-12-09"
 date-format: "D MMMM YYYY"
 ---
 
-## Repères
+[Consignes de l’examen pour 2027](../consignes.qmd) · Durée maximale : 180 minutes (3 heures).
+
+## Repères — Automne 2026
 
 **Version finale du guide d’étude.**
 
@@ -123,4 +125,4 @@ Comme annoncé en classe, aucune question ne vous demandera de choisir entre « 
 
 Pour chaque notion, essayez d’abord de la définir sans vos notes. Comparez-la ensuite à une notion proche et inventez un court exemple. Vérifiez votre réponse dans les diapositives, le chapitre ou le glossaire, puis notez les deux ou trois éléments que toute bonne définition devrait contenir. Pour les études présentées, entrainez-vous aussi à identifier la comparaison importante, le résultat général et le mécanisme illustré.
 
-[Retour aux ressources de l’examen 3](index.qmd)
+[Retour au calendrier](../../calendrier.qmd)

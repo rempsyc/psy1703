@@ -15,5 +15,5 @@ Le [calendrier](calendrier.qmd) et le menu « Séances » ouvrent les diapositiv
 Apportez un appareil chargé pour les activités Wooclap et les quiz évalués. Les accès sont communiqués en classe et les consignes propres à chaque séance figurent dans les diapositives.
 
 ::: {.callout-important title="Document de référence"}
-En cas d'écart entre une page du site, une diapositive ou une communication, le [plan de cours officiel](plan-de-cours.qmd) demeure la référence.
+Le [plan de cours officiel de l’automne 2026 (PDF)](documents/plan-de-cours-psy1703-a2026_v2.pdf){target="_blank" rel="noopener noreferrer"} est disponible pour référence.
 :::
