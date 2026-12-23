@@ -46,12 +46,12 @@ Par exemple, vous pourriez devoir expliquer ce qu’illustre une expérience ou 
 
 Vous n’avez pas à reproduire une définition mot à mot. Une formulation provenant des diapositives, du texte du manuel ou du glossaire sera acceptée si elle exprime correctement les éléments essentiels. Une paraphrase exacte dans vos propres mots sera également acceptée. Chaque réponse vaudra trois points. Chaque consigne précisera combien d’éléments sont attendus et combien de points vaut chaque élément. Lorsqu’une consigne demande explicitement des composantes ou une distinction, ces éléments font partie de la réponse attendue.
 
-Les huit questions à développement très court seront réparties entre les trois blocs ci-dessous. Elles demanderont des réponses de quelques phrases. Le partage de 50 % des points pour le cours et de 50 % pour le manuel s’applique à l’ensemble de l’examen.
+Les huit questions à développement très court seront réparties entre les quatre blocs ci-dessous. Elles demanderont des réponses de quelques phrases. Le partage de 50 % des points pour le cours et de 50 % pour le manuel s’applique à l’ensemble de l’examen.
 
 
 ## Bloc 1 — Les comportements d’aide
 
-**Cours 9 et chapitre 10**
+**[Cours 9](../../cours/09/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 10**
 
 - Comportement d’aide, altruisme, motivations altruiste et égoïste.
 - Normes de réciprocité, d’équité, de responsabilité sociale et de justice. Modèles, modelage et messages.
@@ -71,7 +71,7 @@ Les huit questions à développement très court seront réparties entre les tro
 
 ## Bloc 2 — L’influence sociale et le conformisme
 
-**Cours 10 et chapitre 11**
+**[Cours 10](../../cours/10/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 11**
 
 - Influence sociale, conformisme, acquiescement et obéissance.
 - Réponses face au groupe : conformisme, uniformité, indépendance, déviance et anticonformisme.
@@ -98,30 +98,27 @@ Les huit questions à développement très court seront réparties entre les tro
 
 ## Bloc 3 — Les processus de groupe
 
-**[Cours 11](../../cours/11/index.qmd) et chapitre 12**
+**[Cours 11](../../cours/11/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 12**
 
-### En classe — Objectifs prévus
-
-- Groupe, interdépendance, types de groupes et entitativité. Rôles, normes, statut et contrôle social.
-- Modèles de formation des groupes, appartenance, cohésion et rendement. Autocatégorisation et identité sociale.
-- Désindividuation et normes de la situation.
-- Inclusion, appartenance et résilience. Étude du rappel d’appartenances et de l’endurance. Comparaison, mesure et résultat général.
-- Ostracisme, besoins menacés et principe de Cyberball.
-- Leadership, autorité et pouvoir. Approches classiques, modèle contingent, styles de commandement et leadership fondé sur l’identité sociale.
-- Facilitation et inhibition sociales, réponse dominante et coaction. Paresse sociale, effort, rendement et coordination.
-- Partage de l’information, pensée groupale et polarisation de groupe. Théorie de l’impact social dynamique.
-
-### À approfondir dans le chapitre 12
-
-- Approches de l’étude des groupes. Groupes formels et informels, primaires et secondaires, d’appartenance et de référence. Groupe restreint, catégorie sociale et foule.
-- Besoin d’affiliation, cohésion, autocatégorisation, effet brebis galeuse, socialisation et socialisation organisationnelle.
-- Perspective de la cure sociale et effets du rejet. Comparaisons et résultats généraux des études d’inclusion et d’exclusion.
-- Grille managériale, dimensions du leadership, styles de commandement et formes de participation à la décision. Genre et leadership.
-- Études sur la présence d’autrui, la cohésion et l’effort individuel. Conditions et signes de la pensée groupale, déplacement vers l’audace, anticipation de l’interaction.
+- Approches de l’étude des groupes. Groupe, interdépendance et entitativité.
+- Groupes formels et informels, primaires et secondaires, d’appartenance et de référence. Groupe restreint, catégorie sociale et foule.
+- Rôles, normes, statut et contrôle social. Désindividuation et normes de la situation.
+- Modèles de formation des groupes. Modèle fonctionnaliste, modèle de la cohésion sociale et théorie de l’autocatégorisation. Besoin d’affiliation.
+- Cohésion et rendement. Études sur la cohésion et l’effort individuel.
+- Identité personnelle et identité sociale, effet brebis galeuse, socialisation et socialisation organisationnelle.
+- Inclusion, appartenance, résilience et cure sociale. Étude du rappel d’appartenances et de l’endurance. Comparaison, mesure et résultat général.
+- Ostracisme, besoins menacés et effets du rejet. Paradigme de Cyberball. Comparaison et résultats généraux.
+- Leadership, autorité et pouvoir. Approches personnaliste, situationniste et interactionniste. Modèle contingent.
+- Dimensions du leadership, grille managériale, styles de commandement et participation à la décision. Genre et leadership.
+- Leadership fondé sur l’identité sociale et ses quatre principes.
+- Facilitation sociale, inhibition sociale, réponse dominante et coaction. Études sur la présence d’autrui et le rendement.
+- Paresse sociale, effort, rendement et coordination.
+- Partage de l’information et anticipation de l’interaction. Pensée groupale, conditions et signes. Polarisation de groupe et déplacement vers l’audace.
+- Théorie de l’impact social dynamique.
 
 ## Bloc 4 — Les relations intergroupes
 
-**Cours 12 et chapitre 13**
+**[Cours 12](../../cours/12/diapositives.qmd){target="_blank" rel="noopener noreferrer"} et chapitre 13**
 
 Comme annoncé en classe, aucune question ne vous demandera de choisir entre « stéréotype » et « préjugé » pour obtenir la bonne réponse.
 

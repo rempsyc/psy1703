@@ -21,7 +21,7 @@ La durée habituelle maximale des examens est de 180 minutes (3 heures). Avec un
 | 16 novembre | [Examen 2](examens/02/guide.qmd) | — | Évaluation |
 | 23 novembre | [Les comportements d’aide — cours 9](cours/09/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 10 | Diapositives 2026 · à actualiser |
 | 30 novembre | [L’influence sociale — cours 10](cours/10/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 11 | Diapositives 2026 · à actualiser |
-| 7 décembre | [Les groupes — cours 11](cours/11/index.qmd){#cours-11} | Chapitre 12 | Diapositives en préparation |
+| 7 décembre | [Les groupes — cours 11](cours/11/diapositives.qmd){#cours-11 target="_blank" rel="noopener noreferrer"} | Chapitre 12 | Diapositives en préparation |
 | 14 décembre | [Les relations intergroupes — cours 12](cours/12/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 13 | Diapositives 2026 · à actualiser |
 | 21 décembre | [Examen 3](examens/03/guide.qmd) | — | Évaluation |
 

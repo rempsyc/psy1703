@@ -10,7 +10,7 @@ La session d’automne 2027 est en préparation. Horaire provisoire : le mardi d
 
 ## Consignes générales
 
-Le [calendrier](calendrier.qmd) et le menu « Séances » donnent accès au matériel de cours. La [page du cours 11 sur les groupes](cours/11/index.qmd) donne accès à ses diapositives en préparation. Les diapositives s’ouvrent dans un nouvel onglet.
+Le [calendrier](calendrier.qmd) et le menu « Séances » donnent accès au matériel de cours. Les [diapositives du cours 11 sur les groupes](cours/11/diapositives.qmd){target="_blank" rel="noopener noreferrer"} sont en préparation. Les diapositives s’ouvrent dans un nouvel onglet.
 
 Apportez un appareil chargé pour les activités Wooclap et les quiz évalués. Les accès sont communiqués en classe et les consignes propres à chaque séance figurent dans les diapositives.
 
