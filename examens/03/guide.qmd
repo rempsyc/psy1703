@@ -1,25 +1,20 @@
 ---
 title: "Guide d’étude — Examen 3"
-subtitle: "Cours 9, 10 et 12 et chapitres 10, 11 et 13"
-date: "2026-12-09"
-date-format: "D MMMM YYYY"
+subtitle: "Cours 9 à 12 et chapitres 10 à 13"
 ---
 
 [Consignes de l’examen pour 2027](../consignes.qmd) · Durée maximale : 180 minutes (3 heures).
 
-## Repères — Automne 2026
+## Repères — Automne 2027
 
-**Version finale du guide d’étude.**
-
-- Date : 15 décembre 2026.
-- Durée maximale : 180 minutes (3 heures). Vous pourrez remettre votre copie plus tôt.
+- Date provisoire : 21 décembre 2027.
 - Pondération : 35 % de la note finale.
-- Matière : cours 9, 10 et 12 et chapitres 10, 11 et 13 du manuel.
+- Matière : cours 9 à 12 et chapitres 10 à 13 du manuel.
 - L’examen comportera 32 questions à choix multiples et 8 questions à développement très court.
 - 50 % des points proviendront du matériel du cours et 50 % du manuel. Une notion peut se trouver dans les deux sources.
 - Les liens externes et les articles cités pour approfondir ne constituent pas de la matière supplémentaire à étudier.
 
-Le programme est adapté à la suite de la grève. Le cours 11 sur les groupes est annulé. Le cours 12 du 8 décembre porte sur les relations intergroupes et inclut une sélection de notions sur les groupes. **Le chapitre 12 est facultatif et ne constitue pas une lecture évaluée.** Les notions de ce thème effectivement présentées en classe et inscrites au guide pourront être évaluées comme matière du cours.
+Les objectifs détaillés ci-dessous proviennent de l’édition 2026 et seront actualisés pour 2027. Les objectifs du cours 11 et du chapitre 12 seront ajoutés après validation.
 
 ## Ce que vous devriez pouvoir faire
 

@@ -2,29 +2,28 @@
 title: "Calendrier"
 ---
 
-Le calendrier de l’automne 2026 donne accès aux diapositives et aux guides d’étude. Les adaptations liées à la grève sont précisées sous le tableau. Consultez aussi le [plan de cours officiel de l’automne 2026 (PDF)](documents/plan-de-cours-psy1703-a2026_v2.pdf){target="_blank" rel="noopener noreferrer"}.
+Les dates de l’automne 2027 sont provisoires. Les séances sont prévues le mardi à 13 h 15. Le [plan de cours original de 2026 (PDF)](documents/plan-de-cours-psy1703-a2026.pdf){target="_blank" rel="noopener noreferrer"} est fourni à titre de référence.
+
+Les examens durent au maximum 180 minutes. Avec un début à 13 h 15, la fin est prévue à 16 h 15.
 
 | Date | Cours ou examen | Lecture associée au thème du cours | État |
 |---|---|---|---|
-| 1er septembre | [Introduction à la psychologie sociale](cours/01/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 1 | Version finale |
-| 8 septembre | [Méthodes de recherche](cours/02/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 2 | Version finale |
-| 15 septembre | [Le soi](cours/03/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 3 | Version finale |
-| 22 septembre | [La cognition sociale](cours/04/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 4 | Version finale |
-| 29 septembre | [Examen 1](examens/01/guide.qmd) | — | Version finale |
-| 6 octobre | [L’attribution](cours/05/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 5 | Version finale |
-| 13 octobre | [Les attitudes](cours/06/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 6 | Version finale |
-| 20 octobre | [Les relations interpersonnelles](cours/07/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 8 | Version finale |
-| 27 octobre | Semaine de lecture | Chapitre 7 facultatif | Pas de cours |
-| 3 novembre | [L'agression](cours/08/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 9 | Version finale |
-| 10 novembre | Grève | — | Pas de cours |
-| 17 novembre | [Examen 2](examens/02/guide.qmd) | — | Évaluation reportée |
-| 24 novembre | [Les comportements d’aide — cours 9](cours/09/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 10 | Version finale |
-| 1er décembre | [L’influence sociale — cours 10](cours/10/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 11 | Version finale |
-| Annulé | ~~Les groupes — cours 11~~ | Chapitre 12 facultatif | Annulé en raison de la grève |
-| 8 décembre | [Les relations intergroupes — cours 12](cours/12/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 13 | Version finale |
-| 15 décembre | [Examen 3](examens/03/guide.qmd) | — | Évaluation |
-
-À la suite de la grève, le programme de fin de trimestre est adapté : le cours 11 consacré aux groupes est annulé. Certaines notions sur les groupes, dont l’identité sociale, seront intégrées au cours 12 du 8 décembre sur les relations intergroupes; la polarisation de groupe sera abordée le 1er décembre dans le cours sur l’influence sociale. **Le chapitre 12 est facultatif et ne constitue pas une lecture évaluée.** Les notions de ce thème présentées en classe pourront être évaluées et seront précisées dans le guide de l’examen 3. Ces ajustements remplacent les dates et les lectures correspondantes du plan de cours initial.
+| 7 septembre | [Introduction à la psychologie sociale](cours/01/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 1 | Diapositives 2026 · à actualiser |
+| 14 septembre | [Méthodes de recherche](cours/02/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 2 | Diapositives 2026 · à actualiser |
+| 21 septembre | [Le soi](cours/03/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 3 | Diapositives 2026 · à actualiser |
+| 28 septembre | [La cognition sociale](cours/04/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 4 | Diapositives 2026 · à actualiser |
+| 5 octobre | [Examen 1](examens/01/guide.qmd) | — | Évaluation |
+| 12 octobre | [L’attribution](cours/05/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 5 | Diapositives 2026 · à actualiser |
+| 19 octobre | [Les attitudes](cours/06/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 6 | Diapositives 2026 · à actualiser |
+| 26 octobre | [Les relations interpersonnelles](cours/07/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 8 | Diapositives 2026 · à actualiser |
+| 2 novembre | Semaine de lecture | Chapitre 7 facultatif | Pas de cours |
+| 9 novembre | [L'agression](cours/08/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 9 | Diapositives 2026 · à actualiser |
+| 16 novembre | [Examen 2](examens/02/guide.qmd) | — | Évaluation |
+| 23 novembre | [Les comportements d’aide — cours 9](cours/09/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 10 | Diapositives 2026 · à actualiser |
+| 30 novembre | [L’influence sociale — cours 10](cours/10/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 11 | Diapositives 2026 · à actualiser |
+| 7 décembre | [Les groupes — cours 11]{#cours-11} | Chapitre 12 | Diapositives en préparation |
+| 14 décembre | [Les relations intergroupes — cours 12](cours/12/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 13 | Diapositives 2026 · à actualiser |
+| 21 décembre | [Examen 3](examens/03/guide.qmd) | — | Évaluation |
 
 ## Quiz : quelle matière préparer?
 
@@ -32,19 +31,15 @@ Le numéro du quiz ne correspond pas au numéro du chapitre. Le tableau indique 
 
 | Quiz | Passation | Matière évaluée au quiz |
 |---|---|---|
-| Quiz 1 | 15 septembre | **Cours 1–2 et chapitres 1–2** |
-| Quiz 2 | 22 septembre | **Cours 3 et chapitre 3** |
-| Quiz 3 | 6 octobre | **Cours 4 et chapitre 4** |
-| Quiz 4 | 13 octobre | **Cours 5 et chapitre 5** |
-| Quiz 5 | 20 octobre | **Cours 6 et chapitre 6** |
-| Quiz 6 | 3 novembre | **Cours 7 et chapitre 8** |
-| Quiz 7 | 24 novembre · cours 9 | **Cours 8 et chapitre 9** |
-| Quiz 8 | 1er décembre · cours 10 | **Cours 9 et chapitre 10** |
-| Quiz 9 | 8 décembre · cours 12 | **Cours 10 et chapitre 11** |
+| Quiz 1 | 21 septembre | **Cours 1–2 et chapitres 1–2** |
+| Quiz 2 | 28 septembre | **Cours 3 et chapitre 3** |
+| Quiz 3 | 12 octobre | **Cours 4 et chapitre 4** |
+| Quiz 4 | 19 octobre | **Cours 5 et chapitre 5** |
+| Quiz 5 | 26 octobre | **Cours 6 et chapitre 6** |
+| Quiz 6 | 9 novembre | **Cours 7 et chapitre 8** |
+| Quiz 7 | 23 novembre · cours 9 | **Cours 8 et chapitre 9** |
+| Quiz 8 | 30 novembre · cours 10 | **Cours 9 et chapitre 10** |
+| Quiz 9 | 7 décembre · cours 11 | **Cours 10 et chapitre 11** |
+| Quiz 10 | 14 décembre · cours 12 | **Cours 11 et chapitre 12** |
 
-
-Le cours 11 sur les groupes est annulé. Le quiz 9 est maintenu le 8 décembre, au début du cours 12.
-
-**Le quiz 10 est supprimé en raison de la grève. Les 8 meilleurs quiz sur 9 comptent pour 10 % de la note finale (1,25 % chacun).**
-
-Cette structure vise à vous permettre d'avoir une semaine de temps d'étude entre la matière vu dans un cours / chapitre et le quiz en question. Ainsi, un chapitre ne sera jamais évalué dans un quiz la même journée où il est assigné.
+Les huit meilleurs résultats sur dix comptent pour 10 % de la note finale (1,25 % chacun).

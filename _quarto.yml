@@ -26,7 +26,7 @@ website:
       - text: "Calendrier"
         href: calendrier.qmd
       - text: "Plan de cours (PDF)"
-        href: documents/plan-de-cours-psy1703-a2026_v2.pdf
+        href: documents/plan-de-cours-psy1703-a2026.pdf
         target: _blank
         rel: noopener noreferrer
       - text: "Examens"
@@ -44,7 +44,7 @@ website:
       - index.qmd
       - calendrier.qmd
       - text: "Plan de cours (PDF)"
-        href: documents/plan-de-cours-psy1703-a2026_v2.pdf
+        href: documents/plan-de-cours-psy1703-a2026.pdf
         target: _blank
         rel: noopener noreferrer
       - section: "Séances"
@@ -65,7 +65,7 @@ website:
             href: cours/04/diapositives.qmd
             target: _blank
             rel: noopener noreferrer
-          - text: "Examen 1 — 29 septembre"
+          - text: "Examen 1 — 5 octobre"
             href: examens/01/guide.qmd
           - text: "5 · L’attribution"
             href: cours/05/diapositives.qmd
@@ -83,7 +83,7 @@ website:
             href: cours/08/diapositives.qmd
             target: _blank
             rel: noopener noreferrer
-          - text: "Examen 2 — 17 novembre"
+          - text: "Examen 2 — 16 novembre"
             href: examens/02/guide.qmd
           - text: "9 · Les comportements d’aide"
             href: cours/09/diapositives.qmd
@@ -93,14 +93,16 @@ website:
             href: cours/10/diapositives.qmd
             target: _blank
             rel: noopener noreferrer
+          - text: "11 · Les groupes"
+            href: calendrier.qmd#cours-11
           - text: "12 · Les relations intergroupes"
             href: cours/12/diapositives.qmd
             target: _blank
             rel: noopener noreferrer
-          - text: "Examen 3 — 15 décembre"
+          - text: "Examen 3 — 21 décembre"
             href: examens/03/guide.qmd
   page-footer:
-    left: "PSY1703 · UQAR · Automne 2026"
+    left: "PSY1703 · UQAR · Automne 2027"
     right: "Matériel évolutif — vérifiez la date de mise à jour."
 
 format:

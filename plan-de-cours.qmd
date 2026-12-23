@@ -3,22 +3,6 @@ title: "Plan de cours"
 toc: false
 ---
 
-Le plan de cours officiel de **PSY1703 — Psychologie sociale**, automne 2026, est disponible ci-dessous.
+[Ouvrir le plan de cours original de l’automne 2026 (PDF)](documents/plan-de-cours-psy1703-a2026.pdf){target="_blank" rel="noopener noreferrer"}
 
-::: {.callout-important title="Adaptations liées à la grève — automne 2026"}
-Le cours du 10 novembre est annulé et l’examen 2 est reporté au 17 novembre. Le cours 9 aura lieu le 24 novembre, le cours 10 le 1er décembre et le cours 12 le 8 décembre. Le cours 11 sur les groupes est annulé. Certaines notions sur les groupes sont intégrées aux cours 10 et 12. Les lectures obligatoires de ce dernier bloc sont les chapitres 10, 11 et 13; le chapitre 12 est facultatif. Le quiz 10 est supprimé : les **8 meilleurs quiz sur 9** comptent pour **10 %** de la note finale. L’examen 3 reste prévu le 15 décembre et porte sur les cours 9, 10 et 12 et les chapitres 10, 11 et 13. Consultez le [calendrier adapté](calendrier.qmd) et le [guide cumulatif de l’examen 3](examens/03/guide.qmd).
-:::
-
-::: {.callout-note title="Durée de l’examen final"}
-L’examen 3 du 15 décembre durera **180 minutes (3 heures) au maximum** et comportera **32 QCM et 8 réponses courtes**. Vous pourrez remettre votre copie et quitter plus tôt. Les mesures d’accommodement applicables sont maintenues.
-:::
-
-[Ouvrir ou télécharger le plan de cours (PDF)](documents/plan-de-cours-psy1703-a2026_v2.pdf){.btn .btn-primary target="_blank"}
-
-<iframe
-  src="documents/plan-de-cours-psy1703-a2026_v2.pdf"
-  title="Plan de cours PSY1703 — Automne 2026"
-  style="width: 100%; height: 78vh; min-height: 760px; border: 1px solid #d9e2ea; border-radius: 0.35rem;"
-></iframe>
-
-Si l'aperçu ne s'affiche pas dans votre navigateur, utilisez le bouton ci-dessus pour ouvrir le PDF dans un nouvel onglet.
+Consultez le [calendrier provisoire de l’automne 2027](calendrier.qmd).

@@ -1,20 +1,19 @@
 ---
 title: "Guide d’étude — Examen 1"
 subtitle: "Cours 1–4 et chapitres 1–4"
-date: "2026-09-23"
-date-format: "D MMMM YYYY"
 ---
 [Consignes de l’examen pour 2027](../consignes.qmd) · Durée maximale : 180 minutes (3 heures).
 
-## Repères — Automne 2026
+## Repères — Automne 2027
 
-- Date : 29 septembre 2026.
-- Durée : 90 minutes.
+- Date provisoire : 5 octobre 2027.
 - Pondération : 25 % de la note finale.
 - Matière : cours 1 à 4 et chapitres 1 à 4 du manuel.
 - L’examen comportera 32 questions à choix multiples et 8 questions à développement très court.
 - 50 % des points proviendront du matériel du cours et 50 % du manuel. Une notion peut se trouver dans les deux sources.
 - Les liens externes et les articles cités pour approfondir ne constituent pas de la matière supplémentaire à étudier.
+
+Les objectifs détaillés ci-dessous proviennent de l’édition 2026 et seront actualisés pour 2027.
 
 ## Ce que vous devriez pouvoir faire
 
