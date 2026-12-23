@@ -4,7 +4,7 @@ title: "Calendrier"
 
 Les dates de l’automne 2027 sont provisoires. Les séances sont prévues le mardi à 13 h 15. Le [plan de cours original de 2026 (PDF)](documents/plan-de-cours-psy1703-a2026.pdf){target="_blank" rel="noopener noreferrer"} est fourni à titre de référence.
 
-Les examens durent au maximum 180 minutes. Avec un début à 13 h 15, la fin est prévue à 16 h 15.
+La durée habituelle maximale des examens est de 180 minutes (3 heures). Avec un début à 13 h 15, la fin est prévue à 16 h 15.
 
 | Date | Cours ou examen | Lecture associée au thème du cours | État |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Les examens durent au maximum 180 minutes. Avec un début à 13 h 15, la fin est
 | 16 novembre | [Examen 2](examens/02/guide.qmd) | — | Évaluation |
 | 23 novembre | [Les comportements d’aide — cours 9](cours/09/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 10 | Diapositives 2026 · à actualiser |
 | 30 novembre | [L’influence sociale — cours 10](cours/10/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 11 | Diapositives 2026 · à actualiser |
-| 7 décembre | [Les groupes — cours 11]{#cours-11} | Chapitre 12 | Diapositives en préparation |
+| 7 décembre | [Les groupes — cours 11](cours/11/index.qmd){#cours-11} | Chapitre 12 | Diapositives en préparation |
 | 14 décembre | [Les relations intergroupes — cours 12](cours/12/diapositives.qmd){target="_blank" rel="noopener noreferrer"} | Chapitre 13 | Diapositives 2026 · à actualiser |
 | 21 décembre | [Examen 3](examens/03/guide.qmd) | — | Évaluation |
 

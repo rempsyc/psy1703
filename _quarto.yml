@@ -94,7 +94,7 @@ website:
             target: _blank
             rel: noopener noreferrer
           - text: "11 · Les groupes"
-            href: calendrier.qmd#cours-11
+            href: cours/11/index.qmd
           - text: "12 · Les relations intergroupes"
             href: cours/12/diapositives.qmd
             target: _blank

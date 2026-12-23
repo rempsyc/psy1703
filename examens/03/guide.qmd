@@ -14,7 +14,7 @@ subtitle: "Cours 9 à 12 et chapitres 10 à 13"
 - 50 % des points proviendront du matériel du cours et 50 % du manuel. Une notion peut se trouver dans les deux sources.
 - Les liens externes et les articles cités pour approfondir ne constituent pas de la matière supplémentaire à étudier.
 
-Les objectifs détaillés ci-dessous proviennent de l’édition 2026 et seront actualisés pour 2027. Les objectifs du cours 11 et du chapitre 12 seront ajoutés après validation.
+Les objectifs des cours 9, 10 et 12 reprennent ceux de 2026 et seront actualisés pour 2027. Pour le cours 11, les objectifs du chapitre 12 ont été vérifiés. Les objectifs de la séance sont prévisionnels et seront ajustés après le cours.
 
 ## Ce que vous devriez pouvoir faire
 
@@ -96,7 +96,30 @@ Les huit questions à développement très court seront réparties entre les tro
 - Polarisation idéologique et polarisation affective. Endogroupe et exogroupe.
 - Étude sur les lectures susceptibles de réduire la polarisation affective. Rôle des simulations dans la présélection de chapitres, mesure de la polarisation affective et résultats généraux des classements par profil politique.
 
-## Bloc 3 — Les relations intergroupes
+## Bloc 3 — Les processus de groupe
+
+**[Cours 11](../../cours/11/index.qmd) et chapitre 12**
+
+### En classe — Objectifs prévus
+
+- Groupe, interdépendance, types de groupes et entitativité. Rôles, normes, statut et contrôle social.
+- Modèles de formation des groupes, appartenance, cohésion et rendement. Autocatégorisation et identité sociale.
+- Désindividuation et normes de la situation.
+- Inclusion, appartenance et résilience. Étude du rappel d’appartenances et de l’endurance. Comparaison, mesure et résultat général.
+- Ostracisme, besoins menacés et principe de Cyberball.
+- Leadership, autorité et pouvoir. Approches classiques, modèle contingent, styles de commandement et leadership fondé sur l’identité sociale.
+- Facilitation et inhibition sociales, réponse dominante et coaction. Paresse sociale, effort, rendement et coordination.
+- Partage de l’information, pensée groupale et polarisation de groupe. Théorie de l’impact social dynamique.
+
+### À approfondir dans le chapitre 12
+
+- Approches de l’étude des groupes. Groupes formels et informels, primaires et secondaires, d’appartenance et de référence. Groupe restreint, catégorie sociale et foule.
+- Besoin d’affiliation, cohésion, autocatégorisation, effet brebis galeuse, socialisation et socialisation organisationnelle.
+- Perspective de la cure sociale et effets du rejet. Comparaisons et résultats généraux des études d’inclusion et d’exclusion.
+- Grille managériale, dimensions du leadership, styles de commandement et formes de participation à la décision. Genre et leadership.
+- Études sur la présence d’autrui, la cohésion et l’effort individuel. Conditions et signes de la pensée groupale, déplacement vers l’audace, anticipation de l’interaction.
+
+## Bloc 4 — Les relations intergroupes
 
 **Cours 12 et chapitre 13**
 

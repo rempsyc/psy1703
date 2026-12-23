@@ -1,0 +1,34 @@
+---
+title: "Cours 11 — Les groupes"
+description: "Formation, inclusion, leadership et efficacité du travail en groupe."
+open-graph:
+  title: "PSY1703 — Psychologie sociale — Cours 11 — Les groupes"
+  image: "../09/assets/titre-adobe-487071213.jpg"
+twitter-card:
+  title: "PSY1703 — Psychologie sociale — Cours 11 — Les groupes"
+  image: "../09/assets/titre-adobe-487071213.jpg"
+---
+
+**7 décembre 2027 (date provisoire)** · Lecture du chapitre 12, « Les processus de groupe ».
+
+::: {.callout-note title="En préparation"}
+Vous pouvez consulter les diapositives. Elles seront peaufinées au fil de la préparation de la séance.
+:::
+
+[Ouvrir les diapositives](diapositives.qmd){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+
+## À retenir
+
+- Expliquer pourquoi les personnes forment des groupes et comment les rôles, les normes et le statut organisent les échanges.
+- Expliquer comment l’inclusion, le rejet et le leadership influencent la participation.
+- Distinguer les effets du groupe sur le rendement, l’effort et la prise de décision.
+
+## Pour participer
+
+Apportez un appareil chargé pour le quiz et les rondes de questions. L’accès Wooclap sera communiqué en classe. Le quiz 9 porte sur le cours 10 et le chapitre 11.
+
+## Après le cours
+
+Le quiz 10 du 14 décembre porte sur le cours 11 et le chapitre 12. La lecture associée au cours 12 est le chapitre 13.
+
+[Consulter le guide d’étude de l’examen 3](../../examens/03/guide.qmd)
