@@ -1,0 +1,2282 @@
+<!DOCTYPE html>
+<html lang="fr-CA"><head>
+<link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
+
+  <meta name="author" content="Rémi Thériault">
+  <title>PSY1703 — Psychologie sociale – Cours 11 — Les groupes</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-ecf95ce5bef098ae4da9162d76d7af87.css">
+  <link rel="stylesheet" href="../../_themes/title-photo.css">
+  <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <script>
+  // Conserver le lien demandé avant l’activation automatique du mode défilement.
+  (() => {
+    const initialHash = window.location.hash;
+    if (!initialHash || initialHash === '#' || initialHash === '#/') return;
+    let interacted = false;
+    for (const event of ['pointerdown', 'touchstart', 'wheel', 'keydown']) {
+      window.addEventListener(event, () => { interacted = true; }, { once: true, passive: true });
+    }
+    function restoreRequestedSlide() {
+      const deck = window.Reveal;
+      if (interacted || !deck || !deck.isScrollView()) return;
+      let indices;
+      let target;
+      const numeric = initialHash.match(/^#\/(\d+)(?:\/(\d+))?(?:\/(\d+))?$/);
+      if (numeric) {
+        const base = deck.getConfig().hashOneBasedIndex ? 1 : 0;
+        indices = { h: Number(numeric[1]) - base, v: Number(numeric[2] || base) - base };
+        target = Array.from(document.querySelectorAll('.slides section[data-index-h]')).find(
+          slide => Number(slide.dataset.indexH) === indices.h && Number(slide.dataset.indexV || 0) === indices.v
+        );
+      } else {
+        let id;
+        try { id = decodeURIComponent(initialHash.replace(/^#\/?/, '').split('/')[0]); }
+        catch (_) { return; }
+        target = document.getElementById(id)?.closest('.slides section');
+        if (!target) return;
+        indices = deck.getIndices(target);
+      }
+      const page = target?.closest('.scroll-page');
+      const viewport = deck.getViewportElement();
+      if (!page || !viewport) return;
+      // Viser la page réelle : le calcul proportionnel de Reveal peut tomber
+      // dans la page précédente après l’arrondi et le scroll-snap.
+      viewport.scrollTop += page.getBoundingClientRect().top - viewport.getBoundingClientRect().top;
+    }
+    window.addEventListener('load', () => {
+      // Attendre le layout final et la restauration de position de Reveal.
+      const restore = () => requestAnimationFrame(() => requestAnimationFrame(restoreRequestedSlide));
+      if (window.Reveal?.isReady()) restore();
+      else window.Reveal?.on('ready', restore);
+    }, { once: true });
+  })();
+  </script>
+<meta property="og:title" content="PSY1703 — Psychologie sociale — Cours 11 — Les groupes">
+<meta property="og:description" content="Formation, inclusion, leadership et efficacité du travail en groupe.">
+<meta property="og:image" content="https://rempsyc.github.io/psy1703/cours/09/assets/titre-adobe-487071213.jpg">
+<meta property="og:site_name" content="PSY1703 — Psychologie sociale">
+<meta property="og:image:height" content="1067">
+<meta property="og:image:width" content="1600">
+<meta name="twitter:title" content="PSY1703 — Psychologie sociale — Cours 11 — Les groupes">
+<meta name="twitter:description" content="Formation, inclusion, leadership et efficacité du travail en groupe.">
+<meta name="twitter:image" content="https://rempsyc.github.io/psy1703/cours/09/assets/titre-adobe-487071213.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="image-title center">
+  <div class="cover-copy">
+  <h1 class="title">Psychologie sociale</h1>
+  <p class="subtitle">Cours 11 — Les groupes</p>
+  <p class="author">Rémi Thériault</p>
+  <p class="institute">UQAR — PSY1703</p>
+  <p class="date">7 décembre 2027</p>
+  </div>
+  <figure class="cover-photo">
+    <img src="../09/assets/titre-adobe-487071213.jpg" alt="Des bénévoles préparent et distribuent des dons dans un centre communautaire." style="object-position:50% 50%;object-fit:contain;">
+    <figcaption><a href="https://stock.adobe.com/ca/487071213" target="_blank" rel="noopener noreferrer">Adobe Stock · 487071213</a></figcaption>
+  </figure>
+</section>
+<section id="quiz" class="slide level2">
+<h2>Quiz de lecture 9 — 1,25 %</h2>
+<p><strong>Cours 10 et chapitre 11 · 8 questions · 10 minutes · Travail individuel</strong></p>
+<p>L’accès Wooclap sera communiqué en classe.</p>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<aside class="notes">
+<p>Prévoir trois minutes de connexion, puis lancer les dix minutes après les consignes.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="evaluations-debut" class="slide level2">
+<h2>Quiz et examen — quoi préparer?</h2>
+<p><strong>Quiz 10 · 14 décembre · 1,25 % s’il est retenu</strong><br>
+Cours 11 et chapitre 12 · 8 questions · 10 minutes.<br>
+Les huit meilleurs résultats sur dix comptent pour 10 %.</p>
+<p><strong>Examen 3 · 21 décembre · 35 % · maximum de 180 minutes</strong><br>
+Cours 9 à 12 et chapitres 10 à 13 · 32 QCM et 8 réponses courtes.</p>
+<p><a href="../../examens/03/guide.html">Guide d’étude de l’examen 3</a></p>
+<aside class="notes">
+<p>Distinguer le quiz 9, qui porte sur la séance précédente, du quiz 10, qui porte sur les groupes. Inviter à poser les questions de compréhension en classe ou au forum Moodle du cours.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="plan" class="slide level2">
+<h2>Plan de la séance</h2>
+<ol type="1">
+<li><strong>La nature et la formation des groupes</strong> — structure, appartenance et cohésion.</li>
+<li><strong>L’inclusion et le leadership</strong> — effets de l’appartenance, du rejet et de l’influence.</li>
+<li><strong>L’efficacité du travail en groupe</strong> — performance, décisions et désaccord.</li>
+</ol>
+<p><strong>Pour commencer :</strong> pourquoi quatre personnes compétentes peuvent-elles produire un travail décevant?</p>
+<aside class="notes">
+<p>Annoncer le fil conducteur : une équipe prépare un kiosque d’accueil. Nous suivrons la même équipe pour passer du constat « ces personnes travaillent mal » à l’analyse des conditions de travail. Tous les cas sont fictifs; aucune confidence personnelle n’est demandée. Présenter une possibilité de réflexion écrite avant la prise de parole.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="groupe" class="slide level2">
+<h2>Le groupe et l’interdépendance</h2>
+<p>Un <strong>groupe</strong> est un « ensemble d’individus interdépendants qui s’influencent mutuellement et se perçoivent comme membres de la même entité sociale ».</p>
+<p>Quatre personnes attendent le même autobus. Quatre autres préparent ensemble un kiosque d’accueil.</p>
+<p><strong>Dans quel cas le travail d’une personne change-t-il ce que les autres peuvent faire?</strong></p>
+<aside class="notes">
+<p>Glossaire p.&nbsp;442; chapitre p.&nbsp;362–363. Faire relever l’objectif partagé et l’interdépendance du kiosque : sans horaire, impossible d’annoncer la présence. Demander ce qui transformerait la file en groupe : par exemple, un arrêt supprimé qui conduit les personnes à organiser un trajet commun. Dans une grande catégorie sociale, le sentiment d’appartenance ne nécessite pas de connaitre tous les membres.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="roles-normes" class="slide level2">
+<h2>Les rôles et les normes</h2>
+<p><strong>Rôle :</strong> ensemble des comportements attendus et jugés appropriés d’un individu occupant une certaine position dans un groupe.</p>
+<p><strong>Norme :</strong> valeur, opinion ou règle de conduite implicite qui reflète des standards d’approbation ou de désapprobation sociale.</p>
+<p>Au kiosque, Noor coordonne l’horaire. Tout le monde doit signaler une absence avant 8 h.</p>
+<aside class="notes">
+<p>Glossaire p.&nbsp;445 (norme) et 447 (rôle), chapitre p.&nbsp;364–365. Distinguer l’attente liée à la position de coordination de celle qui s’applique à toute l’équipe. Le signalement peut rester implicite : lorsqu’une personne donne un préavis, les autres l’en remercient. En stage, demander à la fois qui confirme les présences et ce que l’équipe attend d’une personne absente.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="normes-implicites" class="slide level2">
+<h2>Les normes implicites</h2>
+<p>Au premier échange, chaque proposition reçoit une blague. Peu à peu, les membres gardent leurs idées pour soi.</p>
+<p><strong>Une règle peut orienter les conduites sans avoir été annoncée.</strong></p>
+<p>Quel geste rendrait possible une première proposition incomplète?</p>
+<aside class="notes">
+<p>Faire distinguer l’observation (les blagues suivent les propositions, puis les prises de parole diminuent) de l’explication envisagée. Une norme de dérision peut rendre l’essai coûteux. Proposer deux minutes d’écriture sans commentaire, puis un tour où l’on demande d’abord ce qui est utile dans chaque idée. Faire le lien avec le cours 10 : on étudie ici l’organisation des échanges plutôt que de refaire la typologie des influences.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="cohesion" class="slide level2">
+<h2>La cohésion du groupe</h2>
+<p>La <strong>cohésion</strong> est la « force des liens unissant les membres d’un groupe ».</p>
+<p>Les membres du kiosque aiment se retrouver, mais ne vérifient pas les réservations.</p>
+<p><strong>Aimer son équipe et accomplir la tâche ne sont pas la même chose.</strong></p>
+<aside class="notes">
+<p>Glossaire p.&nbsp;439, chapitre p.&nbsp;369–370. Faire comparer une équipe chaleureuse où la vérification est valorisée et la même équipe où vérifier passe pour de la méfiance. La cohésion peut amplifier la norme dans les deux cas. Schachter : dans les groupes à forte cohésion, l’effet sur le rendement allait dans le sens de la norme d’effort encouragée. En colocation, préserver le lien et expliciter les tâches peuvent aller ensemble.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="pont-stanford" class="slide level2">
+<h2>Les rôles : retour sur Stanford</h2>
+<p><strong>Un rôle assigné ne décrit pas à lui seul toute la situation.</strong></p>
+<p>Pour comprendre une conduite, examiner aussi les consignes reçues, les attentes et les réactions des autres.</p>
+<p>Au kiosque : que signifie concrètement « être responsable »?</p>
+<aside class="notes">
+<p>Renvoi bref au cours 10, sans vidéo ni nouveau récit de Stanford. Faire préciser : peut-on demander une vérification? Qui décide en cas d’absence? Ne pas réintroduire le récit d’une transformation automatique par le rôle. Rappeler comment les consignes et les attentes modifient les conduites possibles dans le rôle.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="types-groupes" class="slide level2">
+<h2>Les types de groupes et l’entitativité</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Distinction</th>
+<th>Au kiosque ou autour du kiosque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Formel / informel</strong></td>
+<td>Comité mandaté par l’établissement / groupe qui s’organise spontanément</td>
+</tr>
+<tr class="even">
+<td><strong>Primaire / secondaire</strong></td>
+<td>Cercle intime / comité formé pour une tâche</td>
+</tr>
+<tr class="odd">
+<td><strong>Appartenance / référence</strong></td>
+<td>Mon équipe / une autre équipe dont je prends les pratiques comme modèle</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Entitativité</strong> : degré auquel plusieurs personnes sont perçues comme une entité réelle et cohérente.</p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;362–364 et glossaire p.&nbsp;441–442. Ces distinctions posent des questions différentes : formation, type de lien, norme de comparaison. Comparer le petit groupe, la catégorie sociale et la foule. Les chandails identiques du kiosque peuvent donner une impression d’unité sans révéler comment les personnes travaillent ensemble. Pour une foule anonyme, les normes saillantes peuvent guider les conduites, y compris l’entraide. La désindividuation ne prédit pas à elle seule une conduite agressive (p.&nbsp;363–364 et glossaire p.&nbsp;440). Conserver les trois traditions théoriques en lecture, p.&nbsp;360–362; le cours passe de l’interaction dans le petit groupe à la façon dont une appartenance devient saillante.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="statut" class="slide level2">
+<h2>Le statut et le contrôle social</h2>
+<p><strong>Statut</strong> : différences relativement stables de prestige entre les membres d’un groupe.</p>
+<p>La personne qui tient l’horaire a un rôle précis. La remarque d’une personne très respectée peut peser davantage dans la discussion.</p>
+<p><strong>Contrôle social</strong> : les réactions du groupe encouragent le respect de ses normes.</p>
+<aside class="notes">
+<p>Statut : glossaire p.&nbsp;448, chapitre p.&nbsp;366–367. Contrôle social p.&nbsp;365. Demander qui reçoit un rappel lorsqu’une consigne est enfreinte. Une personne de statut élevé peut disposer de plus de latitude. Préciser qu’un statut peut tenir au rôle ou à un prestige acquis dans le groupe. En stage, recueillir l’avis de chaque personne avant que la plus influente s’exprime.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="formation" class="slide level2">
+<h2>La formation des groupes</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Modèle</th>
+<th>Pourquoi la personne rejoint le kiosque ou s’y attache</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Fonctionnaliste</strong></td>
+<td>Le groupe répond à un besoin, par exemple trouver du soutien.</td>
+</tr>
+<tr class="even">
+<td><strong>Cohésion sociale</strong></td>
+<td>Les liens avec les autres donnent envie de faire partie de l’équipe.</td>
+</tr>
+<tr class="odd">
+<td><strong>Autocatégorisation</strong></td>
+<td>Se définir comme membre de l’équipe peut faire naitre le sentiment de proximité.</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Chapitre p.&nbsp;367–371. Faire expliquer le sens de la relation dans les deux dernières lignes : l’attirance peut précéder l’adhésion, ou se développer après s’être défini comme membre. Faire distinguer identité personnelle et identité sociale (p.&nbsp;370, glossaire p.&nbsp;443). Ouvrir la question du transfert : pour faciliter l’arrivée de quelqu’un, proposer un rôle, des contacts et un objectif auquel cette personne peut s’identifier. En lecture : besoin d’affiliation et expérience d’attente de Schachter (p.&nbsp;368), effet brebis galeuse et socialisation (p.&nbsp;371–372). En stage, la socialisation organisationnelle inclut l’apprentissage des normes, des rôles et des valeurs du milieu.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="desindividuation" class="slide level2">
+<h2>La désindividuation et les normes</h2>
+<p>La <strong>désindividuation</strong> est une diminution de la conscience de soi, notamment dans des conditions d’anonymat.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Deux clavardages anonymes du kiosque</th>
+<th>Quelle conduite est encouragée?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Les premières réponses aident les nouvelles personnes.</td>
+<td>Proposer de l’aide</td>
+</tr>
+<tr class="even">
+<td>Les premières réponses se moquent des questions.</td>
+<td>Tourner les questions en ridicule</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Même anonymat, deux normes visibles.</strong></p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;363–364 et glossaire p.&nbsp;440. Avant de projeter, nommer les deux situations et faire prédire les réactions à une nouvelle question. Les réponses déjà visibles indiquent ce que le groupe tolère ou valorise. L’anonymat peut rendre la personne plus sensible à ces indices, qui peuvent favoriser des conduites prosociales ou nuisibles. Dans un forum de cours ou de stage, donner un premier exemple de réponse utile. Les deux fils sont fictifs.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde1" class="slide level2">
+<h2>Ronde 1 — Consolidation</h2>
+<p><strong>Trois questions :</strong> rôles, normes et cohésion.</p>
+<p>L’accès Wooclap sera communiqué en classe.</p>
+<p>Répondre d’abord individuellement; comparer ensuite les indices du cas.</p>
+<p><a href="#/pause1">Reprendre à la pause 1</a></p>
+<aside class="notes">
+<p>Recueillir un premier choix individuel. Demander quel détail de la situation justifie chaque réponse. Au besoin, utiliser les diapositives pour un vote en classe.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="r1q1" class="slide level2">
+<h2>Ronde 1 — Q1. « Tout le monde prévient avant de manquer un quart. » Quel concept décrit le mieux cette attente partagée?</h2>
+<p>A. Un rôle de coordination<br>
+B. Une norme du groupe<br>
+C. Une perte de coordination<br>
+D. Une diminution de l’effort</p>
+<aside class="notes">
+<p>Réponse attendue B. L’indice est « tout le monde ». Pour illustrer le rôle, réserver une responsabilité à une position précise.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="r1q2" class="slide level2">
+<h2>Ronde 1 — Q2. Jade rejoint le kiosque pour trouver du soutien à son arrivée au cégep. Quel modèle explique son adhésion par le besoin auquel l’équipe répond?</h2>
+<p>A. Le modèle fonctionnaliste<br>
+B. Le modèle de la cohésion sociale<br>
+C. La théorie de l’autocatégorisation<br>
+D. La socialisation organisationnelle</p>
+<aside class="notes">
+<p>Réponse A. L’indice est le soutien recherché. Pour illustrer la cohésion sociale, faire dire à Jade qu’elle adhère parce qu’elle aime déjà passer du temps avec les membres.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="r1q3" class="slide level2">
+<h2>Ronde 1 — Q3. Les membres aiment rester ensemble, mais oublient les réservations. Quel aspect du groupe le premier indice illustre-t-il?</h2>
+<p>A. Un rôle de coordination<br>
+B. Une norme de ponctualité<br>
+C. Une cohésion du groupe<br>
+D. Une répartition des tâches</p>
+<aside class="notes">
+<p>Réponse C. L’attrait qui maintient les personnes ensemble ne garantit pas l’organisation des réservations. Faire proposer une norme de travail compatible avec cette cohésion.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="pause1" class="slide level2">
+<h2>Pause — 10 minutes</h2>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<aside class="notes">
+<p>Annoncer l’heure de retour. Au retour, l’atelier ouvre le bloc sur les relations et la conduite du groupe.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="atelier" class="slide level2">
+<h2>Atelier — Organiser le kiosque</h2>
+<p><strong>Équipes de trois ou quatre · 10 minutes de travail après les consignes</strong></p>
+<p>Le kiosque ouvre demain. Deux affiches ont été produites, mais aucun horaire. Noor dit : « Quelqu’un s’en occupera. » Les autres évitent de contredire cette personne.</p>
+<ol type="1">
+<li>Relever <strong>deux problèmes différents</strong>, avec un indice pour chacun.</li>
+<li>Écrire <strong>deux changements observables</strong> dans la répartition ou les échanges.</li>
+<li>Prévoir <strong>un signe à vérifier demain</strong> pour savoir si chaque changement a aidé.</li>
+</ol>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<aside class="notes">
+<p>Consignes trois minutes hors minuteur : lire le cas; préciser qu’un problème peut concerner les responsabilités et l’autre la prise de parole. Demander un court tableau problème–geste–signe observable; pas de dessin. Une personne porte-parole, avec réflexion écrite ou travail en duo possible. Lancer ensuite dix minutes pleines. À cinq minutes, inviter à passer aux gestes et aux signes. Ne pas demander de reconnaitre la paresse sociale avant sa définition, ni d’inférer la motivation des personnes à partir du seul retard.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="atelier-debreffage" class="slide level2">
+<h2>Atelier — Débreffage</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Indice</th>
+<th>Changement proposé</th>
+<th>Signe à vérifier</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Deux affiches, aucun horaire</td>
+<td>Attribuer une tâche et une échéance à chaque personne</td>
+<td>Horaire prêt avant l’ouverture</td>
+</tr>
+<tr class="even">
+<td>Les objections restent tues</td>
+<td>Écrire les risques avant le tour de table</td>
+<td>Un risque concret est discuté et traité</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Une intention vague devient une action que l’équipe peut vérifier.</strong></p>
+<aside class="notes">
+<p>Ne révéler cette diapo qu’après le travail et le premier partage. Neuf minutes : deux propositions d’équipes (4), comparaison des indices (3), transfert au stage (2). Accepter d’autres changements cohérents, notamment demander qui confirme les tâches. Distinguer résultat observable et mécanisme : un horaire prêt ne prouve pas quelle motivation a changé. Faire formuler une phrase utilisable : « Qui confirme cet horaire, et à quelle heure faisons-nous le point? » Ne pas transformer le partage en jugement des personnes du cas.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="cure-sociale" class="slide level2">
+<h2>L’appartenance et la résilience</h2>
+<p>Les appartenances peuvent offrir du soutien, donner un sentiment de continuité et faciliter les transitions.</p>
+<p>Une personne débute un stage. Garder des liens avec ses anciens groupes et nouer de nouveaux liens lui donne plusieurs sources de soutien.</p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;372–374. Présenter la « cure sociale » comme une perspective sur les ressources des liens et de l’identité sociale. Les groupes ne sont pas interchangeables : l’appui, la qualité des liens et le sens de l’appartenance comptent. Demander quelle action du milieu aiderait : présenter une personne de référence et donner l’accès aux échanges d’équipe. Les exemples sont fictifs et n’appellent aucune confidence.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="appartenances-prediction" class="slide level2">
+<h2>Appartenances sociales et endurance — Prédiction</h2>
+<p>Des personnes réfléchissent à <strong>1, 3 ou 5 groupes</strong> dont elles font partie.</p>
+<p>Ensuite, les chercheurs mesurent combien de temps elles maintiennent leur main dans l’eau glacée.</p>
+<p><strong>Dans quelle condition la durée moyenne sera-t-elle la plus longue?</strong></p>
+<aside class="notes">
+<p>Jones et Jetten (2011), étude 2, manuel p.&nbsp;373. Les personnes sont réparties dans les conditions de réflexion. Faire voter individuellement avant de montrer le graphique. Préciser qu’on teste le rappel des appartenances et que leur nombre réel dans la vie des personnes n’a pas été modifié. Présenter uniquement le protocole publié; ne pas reproduire l’immersion en classe.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="appartenances-resultats" class="slide level2">
+<h2>Appartenances sociales et endurance — Résultats</h2>
+
+<img data-src="assets/figure-appartenances.png" style="width:94.0%" class="r-stretch quarto-figure-center"><p class="caption">Durée moyenne, d’environ 23, 30 et 44 secondes après réflexion sur respectivement un, trois et cinq groupes.</p><p><em>Jones et Jetten (2011), étude 2, moyennes publiées.</em></p>
+<aside class="notes">
+<p>Lire d’abord les axes. La comparaison la plus nette est cinq contre un. L’étude ne permet pas de conclure que chaque pas de un à trois puis de trois à cinq augmente l’endurance. La figure montre les moyennes, sans intervalles. Discuter de la mesure précise : endurance lors d’une tâche brève. Appliquer l’idée des appartenances comme ressources à un changement de milieu sans assimiler cette mesure à la santé à long terme. Voir <a href="https://doi.org/10.1177/1948550610386806" target="_blank" rel="noopener noreferrer">article primaire</a>, p.&nbsp;242, et manuel fig.&nbsp;12.3.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ostracisme" class="slide level2">
+<h2>L’ostracisme et Cyberball</h2>
+<p>L’<strong>ostracisme</strong> consiste à ignorer ou à exclure une personne.</p>
+<p>Dans Cyberball, la personne reçoit quelques passes. Dans la condition d’exclusion, les deux autres joueurs virtuels cessent ensuite de lui lancer la balle.</p>
+<p><strong>Au kiosque, comment réintégrer quelqu’un que la discussion a laissé de côté?</strong></p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;374–376. Menaces aux besoins d’appartenance, d’estime de soi, de contrôle et d’existence significative. Dans le jeu de laboratoire, les autres personnes sont simulées dans la version décrite. Raconter la scène et demander une prédiction sur les besoins touchés. Aucun rejet mis en scène aux dépens d’une personne de la classe. Transfert : rétablir l’accès au dossier, solliciter l’avis, attribuer une tâche réelle. L’encadré sur la radicalisation reste en lecture et ne sert pas à diagnostiquer une personne exclue.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="leadership" class="slide level2">
+<h2>Le leadership</h2>
+<p>Le <strong>leadership</strong> regroupe les activités, surtout les communications, par lesquelles une personne influence le groupe pour qu’il poursuive volontairement des objectifs communs.</p>
+<p>Au kiosque, Noor propose un horaire, demande les objections, puis répartit les vérifications.</p>
+<p><strong>Diriger : rendre une décision et son suivi possibles.</strong></p>
+<aside class="notes">
+<p>Glossaire p.&nbsp;444 et chapitre p.&nbsp;376–377. L’autorité s’appuie sur une position sociale. Le pouvoir repose notamment sur l’accès à des ressources. Le leadership mise sur l’influence et l’adhésion à l’objectif. Demander qui peut faire avancer l’équipe même sans titre officiel. Dans une réunion de stage, une personne qui fait émerger un but commun peut exercer une influence sans décider par décret.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="approches-leadership" class="slide level2">
+<h2>Les approches du leadership</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Approche</th>
+<th>Question posée au sujet de Noor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Personnaliste</strong></td>
+<td>Quelles qualités l’aident à mobiliser l’équipe?</td>
+</tr>
+<tr class="even">
+<td><strong>Situationniste</strong></td>
+<td>Qu’est-ce que la situation rend possible ou nécessaire?</td>
+</tr>
+<tr class="odd">
+<td><strong>Interactionniste</strong></td>
+<td>Dans quelle situation son style fonctionne-t-il le mieux?</td>
+</tr>
+</tbody>
+</table>
+<p>Le <strong>modèle contingent de Fiedler</strong> relie l’efficacité d’un style aux caractéristiques de la situation.</p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;377, glossaire p.&nbsp;449. Faire comparer une panne urgente et la planification d’un nouvel accueil avec un délai d’un mois. Distinguer orientation vers la tâche et vers les relations : on peut travailler sur les deux. La grille managériale illustre cette distinction (glossaire p.&nbsp;442). En lecture : place du genre et du leadership transformationnel, p.&nbsp;378.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="styles-commandement" class="slide level2">
+<h2>Les styles de commandement</h2>
+<p><strong>Autoritaire</strong> : « Voici la répartition. Commencez maintenant. »<br>
+<strong>Démocratique</strong> : « Proposez une répartition et comparons les options. »<br>
+<strong>Laisser-faire</strong> : « Organisez-vous. Je répondrai si vous avez besoin d’un renseignement. »</p>
+<p><strong>Que risque-t-il de se passer quand Noor quitte la salle?</strong></p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;378–380, Lewin et collègues : des garçons de 10–11 ans réalisaient des tâches sous différents styles. Contraster maintien du travail après le départ et quantité de travail en présence du leader. Interpréter ces observations avec le contexte de l’étude; ne pas en tirer un classement universel. Pour la décision, Vroom et Yetton distinguent décider seul, consulter puis décider ou décider en groupe (p.&nbsp;382). Appliquer au kiosque : un fait manquant invite à consulter avant de choisir.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="leadership-identite" class="slide level2">
+<h2>Le leadership fondé sur l’identité sociale</h2>
+<p>Pour susciter l’adhésion, Noor peut :</p>
+<ol type="1">
+<li>incarner ce que l’équipe valorise;</li>
+<li>défendre ses intérêts communs;</li>
+<li>façonner un « nous » auquel les membres adhèrent;</li>
+<li>donner corps à cette identité dans des pratiques concrètes.</li>
+</ol>
+<aside class="notes">
+<p>Chapitre p.&nbsp;380–381. Faire distinguer les quatre gestes sur le kiosque : démontrer l’accueil, protéger les moyens de l’équipe, formuler ensemble ce qu’est un accueil réussi et créer un rituel de retour d’expérience. L’identité peut faciliter l’adhésion, y compris lorsque la direction encourage des conduites nuisibles. Faire le lien avec le bref rappel de Stanford et avec l’étude résumée dans la figure 12.4, sans ajouter une seconde figure de résultats au créneau.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="identite-pont" class="slide level2">
+<h2>L’identité sociale — Pont vers le cours 12</h2>
+<p>L’<strong>identité sociale</strong> renvoie à la part de la définition de soi liée à l’appartenance à des groupes.</p>
+<p>« Notre équipe du kiosque » peut devenir une façon de se définir.</p>
+<p>Au cours 12 : comment les appartenances orientent-elles les rapports entre groupes?</p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;370–371, glossaire p.&nbsp;443. Reprendre l’autocatégorisation : dans l’équipe du kiosque, je peux me décrire à partir de ce que nous partageons. Le cours 12 développera les conséquences pour les rapports entre groupes. Garder ce pont bref et adapter le rappel à la matière effectivement présentée.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="presence" class="slide level2">
+<h2>La facilitation et l’inhibition sociales</h2>
+<p>La <strong>présence des autres</strong> peut améliorer ou détériorer la performance selon la tâche et les conditions.</p>
+<p><strong>Facilitation sociale :</strong> amélioration du rendement d’une personne lorsqu’elle travaille en présence d’autrui.<br>
+<strong>Inhibition sociale :</strong> détérioration de cette performance.</p>
+<p>Comparer une présentation bien répétée à une procédure découverte aujourd’hui.</p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;382–383, facilitation au glossaire p.&nbsp;442. Coaction : effectuer une tâche en présence d’autres personnes qui effectuent aussi cette tâche, sans résoudre ensemble le problème. Présenter l’explication de Zajonc : la présence peut favoriser la réponse dominante, utile pour une tâche maitrisée et parfois inadaptée pour une tâche nouvelle. En stage, prévoir un essai accompagné avant d’effectuer une nouvelle procédure devant tout le service.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="demo" class="slide level2">
+<h2>La présence des autres — Démonstration</h2>
+<p><strong>Prédiction individuelle.</strong> Pour chaque tâche, prévoyez un effet favorable, défavorable ou peu marqué si un public arrive pendant que vous travaillez.</p>
+<ul>
+<li>Énumérer les jours de la semaine dans l’ordre.</li>
+<li>Les énumérer en ordre alphabétique.</li>
+</ul>
+<p><strong>Après l’essai</strong>, repérez la réponse qui vient spontanément et dites si elle aide à accomplir la tâche.</p>
+<aside class="notes">
+<p>Faire noter les deux prédictions avant d’essayer les tâches silencieusement. Je peux jouer moi-même les deux essais ou inviter une personne volontaire, avec droit de passer. Débreffage : « lundi, mardi… » vient facilement dans l’ordre habituel, mais peut s’imposer au mauvais moment dans l’ordre alphabétique. Relier cet automatisme à la réponse dominante (p.&nbsp;383). Faire décrire une comparaison entre deux groupes assignés au hasard, avec ou sans public, sur la même tâche. Le petit essai illustre une difficulté et ne mesure pas l’effet du public. Le transfert au stage consiste à répéter une procédure jusqu’à ce que la réponse utile devienne plus familière.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="pause2" class="slide level2">
+<h2>Pause — 10 minutes</h2>
+<div class="quiz-timer" role="timer" aria-live="polite">
+  <div class="quiz-timer-display">10:00</div>
+  <div class="quiz-timer-controls">
+    <button class="quiz-timer-start" type="button">Démarrer</button>
+    <button class="quiz-timer-pause" type="button" disabled="">Pause</button>
+    <button class="quiz-timer-reset" type="button">Réinitialiser</button>
+  </div>
+</div>
+<style>
+/* Reserve room for the timer on quiz and workshop slides. */
+.reveal section:has(.quiz-timer) > h2 {max-width:calc(100% - 430px);min-height:125px;}
+
+.quiz-timer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 390px;
+  text-align: center;
+  padding: 0.28rem 0.45rem 0.35rem;
+  border: 2px solid #123b5d;
+  border-radius: 0.35rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  z-index: 10;
+}
+
+.quiz-timer-display {
+  color: #123b5d;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.quiz-timer-controls button {
+  margin: 0;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #123b5d;
+  border-radius: 0.2rem;
+  background: #fff;
+  color: #123b5d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+.quiz-timer-controls button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.quiz-timer.warning {
+  border-color: #c62828;
+}
+
+.quiz-timer.warning .quiz-timer-display {
+  color: #c62828;
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const duration = 10 * 60 * 1000;
+  document.querySelectorAll(".quiz-timer").forEach((timer, index) => {
+    if (timer.dataset.initialized === "true") return;
+    timer.dataset.initialized = "true";
+    const storageKey = `psy1703-quiz-timer-v1:${window.location.pathname}:${index}`;
+    const display = timer.querySelector(".quiz-timer-display");
+    const startButton = timer.querySelector(".quiz-timer-start");
+    const pauseButton = timer.querySelector(".quiz-timer-pause");
+    const resetButton = timer.querySelector(".quiz-timer-reset");
+    let state = { running: false, remaining: duration, end: null };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.remaining === "number") state = saved;
+    } catch (_) {}
+
+    function remainingNow() {
+      return state.running && state.end
+        ? Math.max(0, state.end - Date.now())
+        : Math.max(0, state.remaining);
+    }
+
+    function save() {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    }
+
+    function render() {
+      const remaining = remainingNow();
+      const totalSeconds = Math.ceil(remaining / 1000);
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      display.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      timer.classList.toggle("warning", remaining <= 2 * 60 * 1000);
+      startButton.disabled = state.running || remaining === 0;
+      startButton.textContent = remaining < duration ? "Reprendre" : "Démarrer";
+      pauseButton.disabled = !state.running;
+
+      if (state.running && remaining === 0) {
+        state = { running: false, remaining: 0, end: null };
+        save();
+      }
+    }
+
+    startButton.addEventListener("click", () => {
+      const remaining = remainingNow();
+      state = { running: true, remaining, end: Date.now() + remaining };
+      save();
+      render();
+    });
+
+    pauseButton.addEventListener("click", () => {
+      state = { running: false, remaining: remainingNow(), end: null };
+      save();
+      render();
+    });
+
+    resetButton.addEventListener("click", () => {
+      state = { running: false, remaining: duration, end: null };
+      save();
+      render();
+    });
+
+    render();
+    window.setInterval(render, 250);
+  });
+});
+</script>
+<aside class="notes">
+<p>Garder les dix minutes. Au retour : comparer effort et coordination, puis examiner les décisions collectives.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="effort-coordination" class="slide level2">
+<h2>La performance — Effort et coordination</h2>
+<p><strong>Paresse sociale :</strong> tendance chez les individus à faire moins d’effort pour accomplir une tâche lorsqu’ils l’effectuent avec d’autres personnes plutôt que seuls.</p>
+<p><strong>Perte de coordination :</strong> efforts présents, mais mal agencés.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Même kiosque</th>
+<th>Indice à examiner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chacun prépare ses propres affiches devant les autres.</td>
+<td>Le <strong>rendement individuel</strong> change-t-il?</td>
+</tr>
+<tr class="even">
+<td>Les affiches de l’équipe sont mises en commun.</td>
+<td>L’<strong>effort individuel</strong> baisse-t-il ou les tâches se répètent-elles?</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Paresse sociale : glossaire p.&nbsp;445, chapitre p.&nbsp;383. Comparer la même tâche avec une production attribuable à chacun ou mise en commun. Dans le premier cas, mesurer la performance par personne et comparer avec le travail seul. Dans le second, vérifier l’effort avant d’expliquer le résultat global. Deux personnes peuvent faire deux fois le même travail avec beaucoup d’effort. Pour trancher, demander quelle information manque : tâches attribuées, temps consacré et production de chacun.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="contribution" class="slide level2">
+<h2>La contribution individuelle</h2>
+<p>Au kiosque, remplacer « tout le monde fait un peu de tout » par :</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Tâche</th>
+<th>Contribution attendue</th>
+<th>Point de suivi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Horaire</td>
+<td>Une proposition complète</td>
+<td>Demain à 9 h</td>
+</tr>
+<tr class="even">
+<td>Affiche</td>
+<td>Un seul fichier partagé</td>
+<td>Aujourd’hui à 16 h</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rendre l’apport utile et visible, puis vérifier les obstacles.</strong></p>
+<aside class="notes">
+<p>Demander ce que chaque changement vise : clarifier la contribution, éviter un doublon, permettre de signaler un blocage. Ne pas prescrire la surveillance publique ni prétendre que l’identification supprime toute réduction d’effort. Dans une équipe d’intervention, les obstacles peuvent venir du temps, des ressources ou d’informations manquantes. L’application doit aider à diagnostiquer avant de moraliser.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="decision" class="slide level2">
+<h2>Les décisions collectives</h2>
+<p><strong>Décider ensemble</strong>, c’est mettre en commun des informations et choisir une action.</p>
+<p>Le kiosque doit choisir entre deux salles. Chaque personne détient une partie du dossier.</p>
+<p><strong>Une discussion peut répéter ce que tout le monde sait et laisser de côté l’information décisive.</strong></p>
+<aside class="notes">
+<p>Transition : la bonne volonté et l’effort ne garantissent pas l’utilisation de toute l’information. La scène des salles applique le principe de consultation (chapitre p.&nbsp;382). Faire le lien avec l’anticipation de l’interaction p.&nbsp;384 : dans les études d’Augustinova et collègues, la performance individuelle était meilleure lorsque les personnes s’attendaient à discuter et pensaient disposer de plus d’information que leurs partenaires. La scène des salles illustre une autre situation, celle où les informations sont réparties et doivent circuler.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="information-scene" class="slide level2">
+<h2>Le partage de l’information — Mise en scène</h2>
+<p><strong>Salle A :</strong> grande et près de l’entrée.<br>
+<strong>Salle B :</strong> plus petite et plus éloignée.</p>
+<p>Avant de choisir, chaque personne écrit ce qu’il faut savoir de plus.</p>
+<p>Puis révéler les cartes une à une.</p>
+<aside class="notes">
+<p>Scène fictive, pas reproduction d’une étude. Distribuer oralement ou sur trois papiers : A est déjà réservée; B a une entrée accessible indépendante; 20 personnes sont attendues et B offre 30 places. Les informations initiales favorisent intuitivement A; les cartes rendent B praticable. Recueillir une première préférence privée, laisser 60 secondes de discussion, puis faire le tour des cartes. Sans distribution préalable, lire les cartes progressivement. Débreffage : quelle information a changé la décision? A-t-elle été demandée spontanément? Même si le groupe choisit bien dès le début, examiner le processus. Ne pas conclure à un biais démontré par cette scène.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="information-debreffage" class="slide level2">
+<h2>Le partage de l’information — Débreffage</h2>
+<p><strong>Trois questions avant de choisir :</strong></p>
+<ol type="1">
+<li>Qu’est-ce que chaque personne sait que les autres n’ont pas encore entendu?</li>
+<li>Quel fait ferait abandonner notre premier choix?</li>
+<li>Qui vérifie l’information manquante avant la décision?</li>
+</ol>
+<p><strong>En stage : faire circuler les faits avant de chercher l’accord.</strong></p>
+<aside class="notes">
+<p>Faire relier chaque question à la scène : disponibilité, accès et capacité. Distinguer la quantité de paroles de l’apport d’informations nouvelles. Transfert : réunion fictive de service, une personne connait l’horaire et une autre les besoins d’accès. Demander une phrase concrète qui invite la seconde personne à apporter son fait. Ne pas demander de raconter une réunion vécue.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="pensee-groupale" class="slide level2">
+<h2>La pensée groupale</h2>
+<p>Dans la <strong>pensée groupale</strong>, la recherche de l’unanimité l’emporte sur l’évaluation réaliste des options.</p>
+<p>L’équipe annonce la salle A pour montrer son unité. Personne ne vérifie si elle est libre.</p>
+<p><strong>Avant de confirmer, quelle objection l’équipe devrait-elle examiner?</strong></p>
+<aside class="notes">
+<p>Le terme est « pensée groupale » au glossaire (p.&nbsp;445) et « pensée de groupe » dans la section (p.&nbsp;383). Janis distingue cohésion, isolement, direction partiale et stress de décision. Faire jouer une objection qui exprime un engagement envers le but commun : « Je veux qu’on puisse ouvrir demain. Est-ce que quelqu’un peut confirmer que la salle est libre? » Demander à Noor de remercier la personne, puis de faire vérifier le fait. Le groupe peut tenir à son unité tout en valorisant ce type de vérification. Transférer la réplique à une réunion de stage.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="polarisation-rappel" class="slide level2">
+<h2>La polarisation et la pensée groupale</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phénomène</th>
+<th>Ce qu’il faut observer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Polarisation de groupe</strong></td>
+<td>Les jugements individuels se déplacent en moyenne dans le sens déjà privilégié par le groupe</td>
+</tr>
+<tr class="even">
+<td><strong>Pensée groupale</strong></td>
+<td>La recherche d’accord réduit l’examen critique de la décision</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Pour repérer le déplacement, chacun donne son avis avant et après la discussion.</strong></p>
+<aside class="notes">
+<p>Rappel bref du cours 10. Chapitre p.&nbsp;383–384, glossaire p.&nbsp;441. Demander ce qui a changé. L’équipe qui refuse de vérifier et conserve sa préférence illustre l’absence d’examen critique. Celle qui devient plus prudente après discussion illustre le déplacement vers le pôle initial. Faire préciser que le glissement peut aller vers la prudence ou le risque. Dans l’étude de Mackie et Cooper, l’effet dépendait de l’appartenance que les personnes anticipaient.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ronde2" class="slide level2">
+<h2>Ronde 2 — Consolidation</h2>
+<p><strong>Trois questions :</strong> performance, décision et transfert.</p>
+<p>L’accès Wooclap sera communiqué en classe.</p>
+<p><a href="#/impact-social">Reprendre au dernier concept</a></p>
+<aside class="notes">
+<p>Huit minutes pour les trois questions et le débreffage. Faire expliquer l’indice décisif et changer un détail du cas.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="r2q4" class="slide level2">
+<h2>Ronde 2 — Q4. Quand les productions sont regroupées sans apport identifiable, une personne fournit moins d’effort qu’en travail individuel. Quel concept décrit ce changement?</h2>
+<p>A. La perte de coordination<br>
+B. La facilitation sociale<br>
+C. La paresse sociale<br>
+D. La polarisation de groupe</p>
+<aside class="notes">
+<p>Réponse C. L’indice est la diminution de l’effort individuel dans la production collective. Pour A, garder l’effort et faire doubler la même tâche. Pour B, changer la performance en présence d’autres personnes.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="r2q5" class="slide level2">
+<h2>Ronde 2 — Q5. Pour préserver l’accord de l’équipe, personne ne vérifie une objection à la salle A. Les préférences restent stables. Quel concept correspond au problème décrit?</h2>
+<p>A. La polarisation de groupe<br>
+B. La pensée groupale<br>
+C. L’inhibition sociale<br>
+D. La paresse sociale</p>
+<aside class="notes">
+<p>Réponse B dans ce cas construit. L’accord est préservé aux dépens de l’examen critique. La stabilité des préférences écarte la polarisation dans cette comparaison; ne pas insinuer qu’il faut observer un seul symptôme dans une équipe réelle pour établir tout le modèle. Demander quel détail changer pour illustrer A : positions devenant plus extrêmes après discussion.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="r2q6" class="slide level2">
+<h2>Ronde 2 — Q6. Chaque membre du service détient une contrainte différente pour organiser l’accueil. Quelle première action permet le mieux de réunir ces informations?</h2>
+<p>A. Faire un premier tour des préférences.<br>
+B. Demander à chaque personne son fait encore non partagé.<br>
+C. Demander à chaque personne de classer les deux options.<br>
+D. Présenter les arguments déjà connus en faveur de chaque option.</p>
+<aside class="notes">
+<p>Réponse B. Application du débreffage de la scène. Demander un exemple de fait à partager et distinguer fait nouveau et préférence répétée.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="impact-social" class="slide level2">
+<h2>La théorie de l’impact social dynamique</h2>
+<p>Selon Latané, l’influence dépend du <strong>nombre</strong>, de la <strong>force</strong> et de la <strong>proximité</strong> des sources.</p>
+<p>Des échanges répétés peuvent stabiliser des façons de faire localement. Deux équipes du même service peuvent alors adopter des habitudes différentes.</p>
+<aside class="notes">
+<p>Chapitre p.&nbsp;385. Exemple : les personnes du même quart discutent souvent de l’accueil et renforcent graduellement une règle commune. Un autre quart a moins de contacts avec elles et stabilise une autre règle. Faire donner un changement qui ferait circuler les pratiques entre les quarts. Traiter ce cas en une minute si le temps manque.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="synthese" class="slide level2">
+<h2>Les groupes — Synthèse</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Avant de conclure…</th>
+<th>Examiner…</th>
+<th>Agir concrètement…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>« Personne ne fait sa part »</td>
+<td>Effort, répartition et coordination</td>
+<td>Nommer les contributions et le suivi</td>
+</tr>
+<tr class="even">
+<td>« L’équipe est d’accord »</td>
+<td>Informations et objections examinées</td>
+<td>Recueillir les faits avant le vote</td>
+</tr>
+<tr class="odd">
+<td>« Une bonne équipe s’entend toujours »</td>
+<td>Normes de discussion</td>
+<td>Autoriser un désaccord précis</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Faire revenir au cas initial : qu’est-ce qui change dans notre interprétation de quatre personnes compétentes qui produisent un travail décevant? Demander un transfert à une équipe de stage fictive. Réponse attendue : examiner l’organisation et les informations, puis proposer une action observable plutôt qu’un jugement global sur les personnes. Aucune promesse de résoudre tous les conflits par ces outils.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="evaluations-fin" class="slide level2">
+<h2>Quiz et examen — quoi préparer?</h2>
+<p><strong>Quiz 10 · 14 décembre · 1,25 % s’il est retenu</strong><br>
+Cours 11 et chapitre 12 · 8 questions · 10 minutes.<br>
+Les huit meilleurs résultats sur dix comptent pour 10 %.</p>
+<p><strong>Examen 3 · 21 décembre · 35 % · maximum de 180 minutes</strong><br>
+Cours 9 à 12 et chapitres 10 à 13 · 32 QCM et 8 réponses courtes.</p>
+<p><a href="../../examens/03/guide.html">Guide d’étude de l’examen 3</a> · Questions en classe ou sur Moodle.</p>
+<aside class="notes">
+<p>Inviter à refaire le cas de la salle avec une autre information manquante et à expliquer comment la vérifier.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<p>PSY1703 · Automne 2027</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Menu des diapositives"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1600,
+
+        height: 900,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 8.0e-2,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copié");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copié");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp("https:\/\/rempsyc\.github\.io\/psy1703\/");
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+              if (!link.classList.contains('no-external-icon')) {
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
